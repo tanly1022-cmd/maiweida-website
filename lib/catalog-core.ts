@@ -95,6 +95,9 @@ export function filterProducts(products: Product[], query: string, category: str
 export type ProductGroup = { key: string; product: Product; variants: Product[] };
 
 function productGroupKey(product: Product): string | undefined {
+  // End-mill cards already contain their model variants. A shared representative
+  // image must not hide other series or their separate dimension selectors.
+  if (product.endMill) return undefined;
   // Explicitly reviewed appearance families only, scoped to their application category.
   // Different dimension columns/drawings remain on the source geometry records.
   if (product.miningTool) return product.image && product.miningTool.appearanceId

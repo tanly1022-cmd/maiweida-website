@@ -1,0 +1,91 @@
+{
+  "usage": "Representative geometry only, not exact model photography. No source dimensions, grades, coatings or performance claims are adopted.",
+  "authorization": "User stated authorization to extract and reuse SUNDI images, then approved replacement on 2026-11-23.",
+  "images": [
+    {
+      "geometry": "Square",
+      "flutes": 4,
+      "path": "/images/end-mills/representative/square-4-flute.webp",
+      "series": [
+        "JGM-4P",
+        "JGM-4PL",
+        "JPM-4P",
+        "JPM-4PL",
+        "JHM-4P",
+        "JHM-4PL"
+      ],
+      "sourcePage": "https://www.sundicuttingtools.com/products/carbide-milling-cutter/carbide-flat-square-end-mill/",
+      "sourceImage": "https://www.sundicuttingtools.com/wp-content/uploads/2023/02/Flat-end-mill.jpg",
+      "sourceSha256": "cc26871031359a87a3c72b16c754db7b4882c4db77f2dc6f1f6f035b8d9a0f89",
+      "sourceWidth": 160,
+      "sourceHeight": 600,
+      "width": 600,
+      "height": 160,
+      "sha256": "93334a6769e656606cf25a58f1de1c12326ce81cf9607b61896ef4925885a4c3",
+      "transformation": "Lossless quarter-turn for horizontal presentation, saved as lossless WebP. No crop or enlargement.",
+      "match": "Representative geometry and flute count; no exact model match. Length, grade and coating are not inferred."
+    },
+    {
+      "geometry": "Corner Radius",
+      "flutes": 4,
+      "path": "/images/end-mills/representative/corner-radius-4-flute.webp",
+      "series": [
+        "JGM-4R",
+        "JGM-4RL",
+        "JPM-4R",
+        "JPM-4RL",
+        "JHM-4R"
+      ],
+      "sourcePage": "https://www.sundicuttingtools.com/products/carbide-milling-cutter/carbide-corner-radius-bull-nose-end-mill/",
+      "sourceImage": "https://www.sundicuttingtools.com/wp-content/uploads/2023/02/coner.jpg",
+      "sourceSha256": "71471bd83d2ab68bf4698bae670b1463c62c0d9e06d2ea49d043683bb2ce94f6",
+      "sourceWidth": 160,
+      "sourceHeight": 600,
+      "width": 600,
+      "height": 160,
+      "sha256": "3254300641c7a2561b676e725616036ac2dd32094950f56d99b9fcc1a8d7578f",
+      "transformation": "Lossless quarter-turn for horizontal presentation, saved as lossless WebP. No crop or enlargement.",
+      "match": "Representative geometry and flute count; no exact model match. Length, grade and coating are not inferred."
+    },
+    {
+      "geometry": "Ball Nose",
+      "flutes": 2,
+      "path": "/images/end-mills/representative/ball-nose-2-flute.webp",
+      "series": [
+        "JGM-2B",
+        "JGM-2BL",
+        "JPM-2B",
+        "JHM-2B",
+        "JHM-2BL"
+      ],
+      "sourcePage": "https://www.sundicuttingtools.com/products/carbide-milling-cutter/carbide-ball-nose-end-mill/",
+      "sourceImage": "https://www.sundicuttingtools.com/wp-content/uploads/2023/02/999-1.jpg",
+      "sourceSha256": "643dfaf358d885b171d2bfe9bb592163d5b22c1c958095fa609da7d3ac2d2b34",
+      "sourceWidth": 160,
+      "sourceHeight": 600,
+      "width": 600,
+      "height": 160,
+      "sha256": "55a5f01bdd19f6178735dd5a23fc42b8f8acf3ca80410bd212a4cf8c842e095c",
+      "transformation": "Lossless quarter-turn for horizontal presentation, saved as lossless WebP. No crop or enlargement.",
+      "match": "Representative geometry and flute count; no exact model match. Length, grade and coating are not inferred."
+    },
+    {
+      "geometry": "Aluminum",
+      "flutes": 3,
+      "path": "/images/end-mills/representative/aluminum-3-flute.webp",
+      "series": [
+        "JNM-3P"
+      ],
+      "sourcePage": "https://www.sundicuttingtools.com/products/carbide-end-mills/standard-aluminum-end-mills/",
+      "sourceImage": "https://www.sundicuttingtools.com/wp-content/uploads/2025/11/end-mill-for-aluminum.webp",
+      "sourceSha256": "979333d0cde67170f29591d365a10d65d6729b4c32a61a0680de48046e7a3b6b",
+      "sourceWidth": 800,
+      "sourceHeight": 600,
+      "width": 800,
+      "height": 600,
+      "sha256": "979333d0cde67170f29591d365a10d65d6729b4c32a61a0680de48046e7a3b6b",
+      "transformation": "Unmodified original image.",
+      "match": "Representative geometry and flute count; no exact model match. Length, grade and coating are not inferred."
+    }
+  ]
+}

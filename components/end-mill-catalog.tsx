@@ -53,7 +53,7 @@ export function EndMillCatalog({ products }: { products: Product[] }) {
           <Link href="/products/#product-catalogs" className="mt-5 block text-sm underline decoration-silver underline-offset-4">View / download product catalogs</Link>
         </div>
       </section>
-      <p className="border-t border-line py-6 text-xs leading-6 text-muted">Catalog photographs show a representative tool for each series. Exact appearance, dimensions and availability depend on the selected model. <Link href="/products/" className="underline underline-offset-4">Browse all cutting tools and toolholding</Link>.</p>
+      <p className="border-t border-line py-6 text-xs leading-6 text-muted">Images illustrate the tool geometry, not the exact model, length or coating. Use the selected model's dimension table and confirm the configuration and availability before ordering. <Link href="/products/" className="underline underline-offset-4">Browse all cutting tools and toolholding</Link>.</p>
     </Container>
   </>;
 }

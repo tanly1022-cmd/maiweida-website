@@ -296,10 +296,11 @@
         "objectIndex": 878,
         "width": 69,
         "height": 189,
-        "sha256": "adddcb1dc183d34c7a77179fe26a97471c45347cdf3f0ba833032983f44b6f5c"
+        "sha256": "adddcb1dc183d34c7a77179fe26a97471c45347cdf3f0ba833032983f44b6f5c",
+        "path": "/images/end-mills/jgm-4p.png"
       }
     },
-    "image": "/images/end-mills/jgm-4p.png"
+    "image": "/images/end-mills/representative/square-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jgm-4pl",
@@ -528,10 +529,11 @@
         "objectIndex": 879,
         "width": 119,
         "height": 198,
-        "sha256": "6c0546060ffd577a19a84f845690e96a27fd0b62bbd4401c69d183274518e9e4"
+        "sha256": "6c0546060ffd577a19a84f845690e96a27fd0b62bbd4401c69d183274518e9e4",
+        "path": "/images/end-mills/jgm-4pl.png"
       }
     },
-    "image": "/images/end-mills/jgm-4pl.png"
+    "image": "/images/end-mills/representative/square-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jgm-4r",
@@ -872,10 +874,11 @@
         "objectIndex": 1018,
         "width": 102,
         "height": 195,
-        "sha256": "1e0f40ee9a9c1a9e267c751c15f5826d64422e3b09f02da47a6e47305ecc8e12"
+        "sha256": "1e0f40ee9a9c1a9e267c751c15f5826d64422e3b09f02da47a6e47305ecc8e12",
+        "path": "/images/end-mills/jgm-4r.png"
       }
     },
-    "image": "/images/end-mills/jgm-4r.png"
+    "image": "/images/end-mills/representative/corner-radius-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jgm-4rl",
@@ -1160,10 +1163,11 @@
         "objectIndex": 1019,
         "width": 50,
         "height": 192,
-        "sha256": "8528975513cc567b008314d714487c715c5f23ba4750373e8c4c79a9850ad4e8"
+        "sha256": "8528975513cc567b008314d714487c715c5f23ba4750373e8c4c79a9850ad4e8",
+        "path": "/images/end-mills/jgm-4rl.png"
       }
     },
-    "image": "/images/end-mills/jgm-4rl.png"
+    "image": "/images/end-mills/representative/corner-radius-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jgm-2b",
@@ -1462,10 +1466,11 @@
         "objectIndex": 900,
         "width": 100,
         "height": 200,
-        "sha256": "9e133669488471f103fdc8108398f1244bf17acd49ac27d66c11db2ff00d5356"
+        "sha256": "9e133669488471f103fdc8108398f1244bf17acd49ac27d66c11db2ff00d5356",
+        "path": "/images/end-mills/jgm-2b.png"
       }
     },
-    "image": "/images/end-mills/jgm-2b.png"
+    "image": "/images/end-mills/representative/ball-nose-2-flute.webp"
   },
   {
     "id": "mwd-endmill-jgm-2bl",
@@ -1737,10 +1742,11 @@
         "objectIndex": 901,
         "width": 91,
         "height": 196,
-        "sha256": "dc62c3279fcd6b35f610410d861630a074020997ec21ee4e91d6608834bc51f0"
+        "sha256": "dc62c3279fcd6b35f610410d861630a074020997ec21ee4e91d6608834bc51f0",
+        "path": "/images/end-mills/jgm-2bl.png"
       }
     },
-    "image": "/images/end-mills/jgm-2bl.png"
+    "image": "/images/end-mills/representative/ball-nose-2-flute.webp"
   },
   {
     "id": "mwd-endmill-jpm-4p",
@@ -2113,10 +2119,11 @@
         "objectIndex": 964,
         "width": 105,
         "height": 186,
-        "sha256": "bc36ae9caf1a8502633572253c99dbef5061ddbba836b391ea0a36bf847e12fa"
+        "sha256": "bc36ae9caf1a8502633572253c99dbef5061ddbba836b391ea0a36bf847e12fa",
+        "path": "/images/end-mills/jpm-4p.png"
       }
     },
-    "image": "/images/end-mills/jpm-4p.png"
+    "image": "/images/end-mills/representative/square-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jpm-4pl",
@@ -2349,10 +2356,11 @@
         "objectIndex": 962,
         "width": 105,
         "height": 186,
-        "sha256": "bc36ae9caf1a8502633572253c99dbef5061ddbba836b391ea0a36bf847e12fa"
+        "sha256": "bc36ae9caf1a8502633572253c99dbef5061ddbba836b391ea0a36bf847e12fa",
+        "path": "/images/end-mills/jpm-4pl.png"
       }
     },
-    "image": "/images/end-mills/jpm-4pl.png"
+    "image": "/images/end-mills/representative/square-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jpm-4r",
@@ -2697,10 +2705,11 @@
         "objectIndex": 433,
         "width": 118,
         "height": 187,
-        "sha256": "f24bb71f014c94a93510c9b778ce3fb279259eb166610479532367e7408d4ae6"
+        "sha256": "f24bb71f014c94a93510c9b778ce3fb279259eb166610479532367e7408d4ae6",
+        "path": "/images/end-mills/jpm-4r.png"
       }
     },
-    "image": "/images/end-mills/jpm-4r.png"
+    "image": "/images/end-mills/representative/corner-radius-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jpm-4rl",
@@ -3003,10 +3012,11 @@
         "objectIndex": 1065,
         "width": 75,
         "height": 194,
-        "sha256": "0bdf1b594492f4500c21624e7972b2f771a5ca0bb9b52236e0be925a1a4c1e9f"
+        "sha256": "0bdf1b594492f4500c21624e7972b2f771a5ca0bb9b52236e0be925a1a4c1e9f",
+        "path": "/images/end-mills/jpm-4rl.png"
       }
     },
-    "image": "/images/end-mills/jpm-4rl.png"
+    "image": "/images/end-mills/representative/corner-radius-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jpm-2b",
@@ -3365,10 +3375,11 @@
         "objectIndex": 263,
         "width": 51,
         "height": 186,
-        "sha256": "0888c9134cbdd9ff9bd91682c655f746c50d9ab9c0e3cd161358483d0dc80f5b"
+        "sha256": "0888c9134cbdd9ff9bd91682c655f746c50d9ab9c0e3cd161358483d0dc80f5b",
+        "path": "/images/end-mills/jpm-2b.png"
       }
     },
-    "image": "/images/end-mills/jpm-2b.png"
+    "image": "/images/end-mills/representative/ball-nose-2-flute.webp"
   },
   {
     "id": "mwd-endmill-jhm-4p",
@@ -3826,10 +3837,11 @@
         "objectIndex": 886,
         "width": 118,
         "height": 196,
-        "sha256": "e4ddd70e6cf65af3941ec5729d33c51dbba4724c679b8d9c02493b6ab01c942c"
+        "sha256": "e4ddd70e6cf65af3941ec5729d33c51dbba4724c679b8d9c02493b6ab01c942c",
+        "path": "/images/end-mills/jhm-4p.png"
       }
     },
-    "image": "/images/end-mills/jhm-4p.png"
+    "image": "/images/end-mills/representative/square-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jhm-4pl",
@@ -4062,10 +4074,11 @@
         "objectIndex": 745,
         "width": 108,
         "height": 199,
-        "sha256": "181420093b8ef0ab6e62975e79cde515a4c3d386c2d0b930a0e993c9b1406a5e"
+        "sha256": "181420093b8ef0ab6e62975e79cde515a4c3d386c2d0b930a0e993c9b1406a5e",
+        "path": "/images/end-mills/jhm-4pl.png"
       }
     },
-    "image": "/images/end-mills/jhm-4pl.png"
+    "image": "/images/end-mills/representative/square-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jhm-4r",
@@ -4425,10 +4438,11 @@
         "objectIndex": 318,
         "width": 118,
         "height": 187,
-        "sha256": "f24bb71f014c94a93510c9b778ce3fb279259eb166610479532367e7408d4ae6"
+        "sha256": "f24bb71f014c94a93510c9b778ce3fb279259eb166610479532367e7408d4ae6",
+        "path": "/images/end-mills/jhm-4r.png"
       }
     },
-    "image": "/images/end-mills/jhm-4r.png"
+    "image": "/images/end-mills/representative/corner-radius-4-flute.webp"
   },
   {
     "id": "mwd-endmill-jhm-2b",
@@ -4860,10 +4874,11 @@
         "objectIndex": 996,
         "width": 119,
         "height": 191,
-        "sha256": "32ee64a15b347f87acdd95db1b62d8e1b27f0e155b1cf0241df1d14bd0bcc87b"
+        "sha256": "32ee64a15b347f87acdd95db1b62d8e1b27f0e155b1cf0241df1d14bd0bcc87b",
+        "path": "/images/end-mills/jhm-2b.png"
       }
     },
-    "image": "/images/end-mills/jhm-2b.png"
+    "image": "/images/end-mills/representative/ball-nose-2-flute.webp"
   },
   {
     "id": "mwd-endmill-jhm-2bl",
@@ -5223,10 +5238,11 @@
         "objectIndex": 902,
         "width": 119,
         "height": 191,
-        "sha256": "32ee64a15b347f87acdd95db1b62d8e1b27f0e155b1cf0241df1d14bd0bcc87b"
+        "sha256": "32ee64a15b347f87acdd95db1b62d8e1b27f0e155b1cf0241df1d14bd0bcc87b",
+        "path": "/images/end-mills/jhm-2bl.png"
       }
     },
-    "image": "/images/end-mills/jhm-2bl.png"
+    "image": "/images/end-mills/representative/ball-nose-2-flute.webp"
   },
   {
     "id": "mwd-endmill-jnm-3p",
@@ -5491,9 +5507,10 @@
         "objectIndex": 112,
         "width": 226,
         "height": 194,
-        "sha256": "99ae718df614a0d4a367cf0e693176d13138ec699fcb8eaeb2b9069088b8f0a7"
+        "sha256": "99ae718df614a0d4a367cf0e693176d13138ec699fcb8eaeb2b9069088b8f0a7",
+        "path": "/images/end-mills/jnm-3p.png"
       }
     },
-    "image": "/images/end-mills/jnm-3p.png"
+    "image": "/images/end-mills/representative/aluminum-3-flute.webp"
   }
 ]
