@@ -79,7 +79,8 @@ export function normalizeCatalog(raw: unknown, categories: Category[]): Product[
       image: realImage, pdf: localAsset(row.pdf, "pdf"),
       insertFamily: englishValue(row.insert_family), insertSeries: englishValue(row.insert_series),
       drawing: localAsset(row.drawing, "image"), endMill: normalizeEndMill(row.end_mill), miningTool: normalizeMiningTool(row.mining_tool),
-      sourcePage: Number.isInteger(row.source_printed_page) && Number(row.source_printed_page) > 0 ? Number(row.source_printed_page) : undefined,
+      sourcePage: Number.isInteger(row.source_printed_page) && Number(row.source_printed_page) > 0 ? Number(row.source_printed_page)
+        : Number.isInteger(row.source_page) && Number(row.source_page) > 0 ? Number(row.source_page) : undefined,
       gradeRecommendations: Array.isArray(row.grade_recommendations) ? row.grade_recommendations.flatMap((entry): GradeRecommendation[] => {
         const item = record(entry), grade = englishValue(item.grade), recommendation = item.recommendation;
         return grade && grades.includes(grade) && (recommendation === "main" || recommendation === "general" || recommendation === "available") ? [{ grade, recommendation }] : [];
@@ -92,9 +93,12 @@ export function filterProducts(products: Product[], query: string, category: str
   return products.filter(p => (!category || p.category === category || p.categoryParent === category || p.categoryId === category || p.categoryParentId === category) && words.every(word =>
     [p.model, p.name, p.miningTool?.appearanceName, p.categoryParent, p.category, p.material, p.coating, p.application, ...(p.grades ?? []), ...(p.endMill?.variants.map(v => v.model) ?? []), ...(p.miningTool?.variants.map(v => v.model) ?? []), ...(p.miningTool?.referenceGrades ?? [])].filter(Boolean).join(" ").toLocaleLowerCase("en").includes(word)));
 }
-export type ProductGroup = { key: string; product: Product; variants: Product[] };
+type GroupableProduct = Pick<Product, "id" | "name" | "categoryId" | "category" | "image" | "insertFamily"> & {
+  endMill?: unknown; miningTool?: Pick<MiningTool, "appearanceId">;
+};
+export type ProductGroup<T extends GroupableProduct = Product> = { key: string; product: T; variants: T[] };
 
-function productGroupKey(product: Product): string | undefined {
+function productGroupKey(product: GroupableProduct): string | undefined {
   // End-mill cards already contain their model variants. A shared representative
   // image must not hide other series or their separate dimension selectors.
   if (product.endMill) return undefined;
@@ -109,9 +113,9 @@ function productGroupKey(product: Product): string | undefined {
   return JSON.stringify([product.image, product.categoryId ?? product.category, product.name]);
 }
 
-export function groupProducts(products: Product[]): ProductGroup[] {
-  const groups = new Map<string, ProductGroup>();
-  const ordered: ProductGroup[] = [];
+export function groupProducts<T extends GroupableProduct>(products: T[]): ProductGroup<T>[] {
+  const groups = new Map<string, ProductGroup<T>>();
+  const ordered: ProductGroup<T>[] = [];
   for (const product of products) {
     const familyKey = productGroupKey(product);
     if (!familyKey) {

@@ -46,10 +46,14 @@ export function productMetadata(product: Product): Metadata {
   // Only use existing catalog facts; never invent stock, prices, coatings or performance.
   const description = [
     product.model + (category ? " - " + category : "") + ".",
+    // Exact transcribed dimensions distinguish repeated model codes. Source page
+    // is provenance, not a new specification; truly identical records may remain duplicates.
+    product.specs.length ? product.specs.map(spec => `${spec.label} ${spec.value}${spec.unit ? ` ${spec.unit}` : ""}`).join("; ") + "." : undefined,
+    product.isFamilyReference && product.sourcePage ? `Catalog page ${product.sourcePage}.` : undefined,
     product.isFamilyReference
       ? "Catalog family reference. Explore sizes and configurations with Maivida Tech."
       : "View catalog details and request a model-specific quote from Maivida Tech.",
-  ].join(" ");
+  ].filter(Boolean).join(" ");
   return pageMetadata(title, description, productPath(product.id), product.image);
 }
 

@@ -49,6 +49,6 @@ test("non-exempt banner provenance uses supplied material, not the reference sit
   assert.doesNotMatch(JSON.stringify([sources.homepageImage, ...sources.carouselImages]), /sundi/i);
   assert.doesNotMatch(read("app/page.tsx"), /HeroCarousel|id="industries"/);
   assert.match(read("app/page.tsx"), /<HomeHero \/>/);
-  assert.ok(read("app/page.tsx").indexOf('id="how-to-start"') < read("app/page.tsx").indexOf('id="terms"'));
-  assert.ok(read("app/page.tsx").indexOf('id="terms"') < read("app/page.tsx").indexOf('id="featured-models"'));
+  assert.ok(read("app/page.tsx").indexOf('id="terms"') < read("app/page.tsx").indexOf('id="how-to-start"'));
+  assert.ok(read("app/page.tsx").indexOf('id="how-to-start"') < read("app/page.tsx").indexOf('id="featured-models"'));
 });

@@ -2,24 +2,66 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
+import { useEffect, useState } from "react";
 import { Container, PageIntro, Arrow } from "./ui";
 import { ProductCard } from "./product-card";
 import { CategorySidebar } from "./category-sidebar";
 import { Icon } from "./icon";
 import { END_MILLS_PATH } from "@/lib/end-mill-catalog";
 import { InsertsReference } from "./inserts-reference";
-import { englishValue, filterProducts, groupProducts, type PopulatedCategory, type Product } from "@/lib/catalog-core";
+import { englishValue, groupProducts, type PopulatedCategory } from "@/lib/catalog-core";
+import { filterPublicCards, type PublicCard } from "@/lib/catalog-public";
+import { decodeCardShard, type CardShard, type CatalogDelivery } from "@/lib/catalog-card-shards";
 
-type Props = { products: Product[]; categories: PopulatedCategory[] };
+type Props = { products: PublicCard[]; categories: PopulatedCategory[]; summary?: Pick<CatalogDelivery, "totalGroups" | "totalProducts">; paged?: boolean; loading?: boolean; error?: string; onRetry?: () => void };
 const PAGE_SIZE = 24;
-
-// Only normalized English public fields are passed here, never raw source rows.
-export function CatalogBrowser(props: Props) {
-  const params = useSearchParams();
-  return <CatalogView {...props} params={params} />;
+const shardCache = new Map<string, Promise<PublicCard[]>>();
+function loadShard(url: string): Promise<PublicCard[]> {
+  let pending = shardCache.get(url);
+  if (!pending) {
+    pending = fetch(url).then(response => {
+      if (!response.ok) throw new Error(`Catalog request failed (${response.status}).`);
+      return response.json() as Promise<CardShard>;
+    }).then(decodeCardShard).catch(error => { shardCache.delete(url); throw error; });
+    shardCache.set(url, pending);
+  }
+  return pending;
 }
 
-export function CatalogView({ products, categories, params = new URLSearchParams() }: Props & { params?: Pick<URLSearchParams, "get"> }) {
+// Only normalized English public fields are passed here, never raw source rows.
+export function CatalogBrowser({ initialCards, categories, manifest }: { initialCards: PublicCard[]; categories: PopulatedCategory[]; manifest: CatalogDelivery }) {
+  const params = useSearchParams();
+  const query = englishValue(params.get("q"))?.slice(0, 120) ?? "";
+  const category = params.get("category") ?? "";
+  const unfiltered = !query && !category;
+  const page = Math.min(manifest.pages.length || 1, Math.max(1, Math.trunc(Number(params.get("page")) || 1)));
+  const key = `${category}\n${query}\n${page}`;
+  const firstPage = unfiltered && page === 1;
+  const [loaded, setLoaded] = useState<{ key: string; products: PublicCard[]; error?: string } | null>(null);
+  const [attempt, retry] = useState(0);
+  useEffect(() => { performance.mark("catalog-interactive"); }, []);
+  useEffect(() => {
+    if (firstPage) return;
+    let current = true;
+    const aliases: Record<string, string> = { Inserts: "cnc-inserts", inserts: "cnc-inserts", "Hole Machining Inserts": "cnc-inserts", "hole-machining-inserts": "cnc-inserts" };
+    const selected = aliases[category] ?? category;
+    const categoryId = categories.flatMap(parent => [parent, ...parent.children]).find(item => item.id === selected || item.name.toLowerCase() === selected.toLowerCase())?.id;
+    const pageData = manifest.pages[page - 1];
+    const requested = unfiltered ? (pageData?.shards ?? []) : manifest.shards.flatMap((shard, index) => !categoryId || shard.categoryIds.includes(categoryId) ? [index] : []);
+    const rows = unfiltered ? new Set(pageData?.rows ?? []) : null;
+    Promise.all(requested.map(async index => {
+      const shard = manifest.shards[index], products = await loadShard(shard.url);
+      if (products.length !== shard.count) throw new Error("Incomplete catalog shard. Please reload the page.");
+      return rows ? products.filter((_, offset) => rows.has(shard.start + offset)) : products;
+    })).then(chunks => { if (current) setLoaded({ key, products: chunks.flat() }); })
+      .catch(error => { if (current) setLoaded({ key, products: [], error: error instanceof Error ? error.message : "Unable to load the catalog." }); });
+    return () => { current = false; };
+  }, [key, firstPage, unfiltered, category, page, categories, manifest, attempt]);
+  const ready = firstPage || loaded?.key === key;
+  return <CatalogView products={firstPage ? initialCards : ready ? loaded!.products : []} categories={categories} params={params} summary={unfiltered ? manifest : { totalProducts: manifest.totalProducts, totalGroups: -1 }} paged={unfiltered} loading={!ready} error={!firstPage && ready ? loaded?.error : undefined} onRetry={() => { setLoaded(null); retry(value => value + 1); }} />;
+}
+
+export function CatalogView({ products, categories, params = new URLSearchParams(), summary, paged = false, loading = false, error, onRetry }: Props & { params?: Pick<URLSearchParams, "get"> }) {
   const query = englishValue(params.get("q"))?.slice(0, 120) ?? "";
   const rawCategoryParam = params.get("category") ?? "";
   // Preserve the previous local preview links after renaming the insert taxonomy.
@@ -27,7 +69,7 @@ export function CatalogView({ products, categories, params = new URLSearchParams
   const categoryParam = legacyCategories[rawCategoryParam] ?? rawCategoryParam;
   const available = categories.flatMap(parent => [parent, ...parent.children]);
   const category = available.find(item => item.name.toLowerCase() === categoryParam.toLowerCase() || item.id === categoryParam)?.name ?? "";
-  const results = filterProducts(products, query, category);
+  const results = filterPublicCards(products, query, category);
   const insertCategory = categories.find(parent => parent.id === "cnc-inserts");
   const showInsertReference = !category || category === insertCategory?.name || !!insertCategory?.children.some(child => child.name === category);
   const categoryPending = available.some(item => item.name === category && item.count === 0);
@@ -36,9 +78,10 @@ export function CatalogView({ products, categories, params = new URLSearchParams
   const miningCategory = categories.find(parent => parent.id === "mining-construction-tools");
   const showMining = category === miningCategory?.name || !!miningCategory?.children.some(child => child.name === category);
   const resultGroups = groupProducts(results);
-  const maxPage = Math.max(1, Math.ceil(resultGroups.length / PAGE_SIZE));
+  const groupCount = paged && summary ? summary.totalGroups : resultGroups.length;
+  const maxPage = Math.max(1, Math.ceil(groupCount / PAGE_SIZE));
   const page = Math.min(maxPage, Math.max(1, Math.trunc(Number(params.get("page")) || 1)));
-  const shown = resultGroups.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
+  const shown = paged ? resultGroups : resultGroups.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
 
   function url(values: { category?: string; page?: number; q?: string }) {
     const search = new URLSearchParams();
@@ -54,7 +97,7 @@ export function CatalogView({ products, categories, params = new URLSearchParams
     .filter(number => number >= 1 && number <= maxPage)
     .sort((a, b) => a - b);
   const firstShown = (page - 1) * PAGE_SIZE + 1;
-  const lastShown = Math.min(page * PAGE_SIZE, resultGroups.length);
+  const lastShown = Math.min(page * PAGE_SIZE, groupCount);
 
   return <>
     <PageIntro label="Model catalog" title="Carbide cutting tools & CNC toolholding">
@@ -81,13 +124,13 @@ export function CatalogView({ products, categories, params = new URLSearchParams
       </form>
 
       <div className="mt-9 grid gap-9 lg:grid-cols-[260px_1fr]">
-        <CategorySidebar categories={categories} selected={category} query={query} total={products.length} />
-        <section id="results" aria-label="Product results" className="min-w-0 scroll-mt-6">
+        <CategorySidebar categories={categories} selected={category} query={query} total={summary?.totalProducts ?? products.length} />
+        <section id="results" aria-label="Product results" aria-busy={loading} className="min-w-0 scroll-mt-6">
           <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
             <div>
               <h2 className="text-xl">{query ? `Results for "${query}"` : "Product catalog"}</h2>
               <p className="mt-3 text-xs text-muted" role="status">
-                {resultGroups.length ? ((showEndMills || showMining) ? `${firstShown}-${lastShown} of ${resultGroups.length} ${showMining ? "appearances" : "series"} - ${results.reduce((sum, p) => sum + (p.endMill?.variants.length ?? p.miningTool?.variants.length ?? 0), 0)} catalog options` : `${firstShown}-${lastShown} of ${resultGroups.length} image groups - ${results.length} model references`) : "No model-level references found"}
+                {loading ? "Loading catalog…" : error ? "Catalog could not be loaded." : groupCount ? ((showEndMills || showMining) ? `${firstShown}-${lastShown} of ${groupCount} ${showMining ? "appearances" : "series"} - ${results.reduce((sum, p) => sum + (p.endMill?.count ?? p.miningTool?.count ?? 0), 0)} catalog options` : `${firstShown}-${lastShown} of ${groupCount} image groups - ${paged && summary ? summary.totalProducts : results.length} model references`) : "No model-level references found"}
               </p>
             </div>
             {(category || query) && <Link href="/products#results" className="text-xs underline underline-offset-4">Clear filters</Link>}
@@ -96,7 +139,7 @@ export function CatalogView({ products, categories, params = new URLSearchParams
           {category && <p className="mb-5 inline-block max-w-full border border-line bg-paper px-3 py-2 text-[10px] break-anywhere">{category}</p>}
           {showEndMills && <p className="mb-6 max-w-3xl text-sm leading-7 text-muted">Browse square, ball nose, corner radius and aluminum end mills. Open a series to select an exact catalog model and compare diameter, radius, flute length and shank dimensions. Images illustrate tool geometry; exact length, dimensions and coating vary by selected model.</p>}
           {showMining && <p className="mb-6 max-w-3xl text-sm leading-7 text-muted">Browse mining, construction and oilfield carbide buttons, plus PDC substrates. Each shared appearance is shown once. Open a product to choose its geometry and exact catalog model; the corresponding drawing and dimensions stay together. Images are catalog renderings, not product photographs. Section grade tables show the applications listed in the source catalog.</p>}
-          {shown.length ? <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+          {loading ? <p role="status" className="border border-line bg-paper px-7 py-14 text-sm">Loading the matching catalog records…</p> : error ? <div role="alert" className="border border-line bg-paper p-7"><p>{error}</p><button type="button" className="button button-outline mt-5" onClick={onRetry}>Try again</button></div> : shown.length ? <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
             {shown.map(group => <ProductCard key={group.key} product={group.product} variants={group.variants} />)}
           </div> : <div className="border border-line bg-paper px-7 py-14">
             <h3 className="text-xl">{categoryPending ? "Catalog entries coming soon." : "No matching models."}</h3>
