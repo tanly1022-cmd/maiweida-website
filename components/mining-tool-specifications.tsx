@@ -24,6 +24,6 @@ export function MiningToolSpecifications({ product, selectedVariantId }: { produ
         </tr>)}</tbody>
       </table>
     </div>
-    <p className="mt-5 text-xs leading-6 text-muted">Source discrepancies are flagged rather than silently corrected. Confirm the complete model, dimensions, grade and application before ordering.</p>
+    <p className="mt-5 text-xs leading-6 text-muted">Source discrepancies are flagged alongside the affected model rows.</p>
   </section>;
 }

@@ -1,7 +1,7 @@
 import { Container, Eyebrow } from "./ui";
 
 const priorities = [
-  { title: "Fast Global Shipping", description: "Share your destination and required delivery date. Shipping options and timing need confirmation for your order.", icon: "shipping" },
+  { title: "Fast Global Shipping", description: "Share your destination and required delivery date. We include shipping options and timing in your quotation.", icon: "shipping" },
   { title: "Strict Quality Control", description: "Specify critical dimensions, acceptance criteria and required inspection records with your enquiry.", icon: "quality" },
   { title: "Custom Tooling Solutions", description: "Send a drawing and application brief to request a review of custom tooling feasibility.", icon: "custom" },
   { title: "Engineering Support", description: "Include the workpiece, machine interface and operation to define the technical review you need.", icon: "support" },
@@ -20,7 +20,7 @@ export function TrustSection() {
   return <section className="section-space border-y border-line" aria-labelledby="trust-heading"><Container>
     <Eyebrow>Built around your requirements</Eyebrow>
     <h2 id="trust-heading" className="mt-4 text-3xl md:text-4xl">Why Choose MAIVIDA</h2>
-    <p className="mt-5 max-w-2xl text-sm leading-7 text-muted">Four priorities for your tooling enquiry. Shipping arrangements, inspection scope, custom tooling feasibility and technical support must be confirmed for the selected product.</p>
+    <p className="mt-5 max-w-2xl text-sm leading-7 text-muted">Start with the drawing, workpiece and machine interface. We review the job with our partner workshops in Zhuzhou.</p>
     <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">{priorities.map(item => <div key={item.icon} className="border-t border-line pt-6">
       <PriorityIcon type={item.icon} /><span className="mt-5 block h-0.5 w-6 bg-orange" aria-hidden="true" />
       <h3 className="mt-5 font-sans text-base font-semibold tracking-normal">{item.title}</h3>

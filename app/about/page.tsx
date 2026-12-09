@@ -1,44 +1,24 @@
+import Image from "next/image";
 import type { Metadata } from "next";
-import { Container } from "@/components/ui";
+import { ContactLinks } from "@/components/contact-links";
+import { Icon } from "@/components/icon";
+import { Container, Eyebrow } from "@/components/ui";
+import { aboutParagraphs } from "@/lib/positioning";
 import { pageMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 
-export const metadata: Metadata = pageMetadata(
-  "About Maivida Tech",
-  "Learn about Maivida Tech, a China-based carbide cutting tool supplier drawing on Zhuzhou's supply chain, serving distributors and machining workshops.",
-  "/about/",
-);
+export const metadata: Metadata = pageMetadata("About Maivida Tech", "Meet Kian, founder of Maivida Tech in Zhuzhou. Learn how partner workshops organise U drills, CNC toolholding and specials made to drawing.", "/about/");
 
 export default function About() {
-  return (
-    <>
-      <section className="border-b border-line bg-white">
-        <Container className="py-14 md:py-20">
-          <h1 className="max-w-4xl text-4xl text-steel md:text-6xl">
-            Precision Carbide Tools, Matched to Your Application
-          </h1>
-          <p className="mt-6 max-w-3xl text-base leading-7 text-muted">
-            End mills, drills and inserts from Zhuzhou, with grade, geometry and coating selected for your workpiece — reliable quality, competitive pricing, global delivery.
-          </p>
-        </Container>
-      </section>
-      <section aria-labelledby="about-maivida" className="section-space border-b border-line bg-white">
-        <Container className="grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:gap-12">
-          <h2 id="about-maivida" className="text-3xl text-steel md:text-4xl">
-            About Maivida Tech
-          </h2>
-          <div className="max-w-3xl space-y-6 text-sm leading-7 text-muted md:text-base">
-            <p>
-              Maivida Tech Co., Ltd. is a China-based supplier of cemented carbide cutting tools, including end mills, drills and inserts, together with portable spindle balancers and mining equipment. We serve distributors, machining workshops and industrial buyers across Russia, Southeast Asia, Türkiye, Kazakhstan and other overseas markets.
-            </p>
-            <p>
-              We focus on matching the right grade, geometry and coating to your application, rather than supplying catalog stock only. Our team supports you from product selection to after-sales follow-up, aiming for stable machining results and dependable delivery.
-            </p>
-            <p>
-              With direct access to Zhuzhou's carbide supply chain, we keep quality consistent, pricing competitive and lead times reliable. Whether you need standard tools, custom specifications or long-term distributor supply, we are ready to build a partnership that fits your market.
-            </p>
-          </div>
-        </Container>
-      </section>
-    </>
-  );
+  return <>
+    <section className="border-b border-line bg-white"><Container className="py-14 md:py-20"><Eyebrow>About / Maivida Tech</Eyebrow><h1 className="mt-5 max-w-4xl text-4xl text-steel md:text-6xl">A cutting tool supplier based in Zhuzhou.</h1></Container></section>
+
+    <section id="quality" aria-labelledby="about-heading" className="section-space border-b border-line bg-white scroll-mt-6"><Container className="grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:gap-12"><div><h2 id="about-heading" className="text-3xl text-steel md:text-4xl">About Maivida Tech</h2><div className="mt-8 border border-line bg-paper p-6"><figure><Image src="/images/home/kian-zhuzhou.webp" alt="Kian, founder of Maivida Tech Co., Ltd., photographed in Zhuzhou" width={1000} height={1250} unoptimized loading="lazy" sizes="(min-width: 1024px) 360px, 100vw" className="aspect-[4/5] w-full object-cover" /><figcaption className="mt-4 text-sm leading-6 text-muted">Kian, founder. The person who quotes your order is the person who follows it through.</figcaption></figure><div className="mt-6"><p className="text-sm font-semibold text-steel">{site.company}</p><div className="mt-4"><ContactLinks /></div><address className="mt-5 flex items-start gap-2 text-xs leading-6 not-italic text-muted"><Icon name="pin" className="mt-1 text-steel" /><span>{site.address}</span></address></div></div></div><div className="max-w-3xl space-y-6 text-sm leading-7 text-muted md:text-base">{aboutParagraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div></Container></section>
+
+    <section aria-labelledby="workshop-gallery" className="section-space"><Container><div className="mb-9"><Eyebrow>Partner workshop context</Eyebrow><h2 id="workshop-gallery" className="mt-4 text-3xl md:text-4xl">The work behind a drawing-led enquiry.</h2></div><div className="grid gap-5 md:grid-cols-3">{[
+      ["/media/图_05_塑盒阵列_1200.jpg", "Finished tools packed in trays before shipment", "Tools prepared for dispatch"],
+      ["/media/图_06_塑盒特写_1200.jpg", "Tool bodies arranged in packing trays", "Packing details"],
+      ["/media/图_07_激光打标_1200.jpg", "Laser marking a tool holder for traceability", "Marking at a partner workshop"],
+    ].map(([src, alt, caption]) => <figure key={src} className="border border-line bg-white"><Image src={src} alt={alt} width={1200} height={676} loading="lazy" unoptimized className="aspect-[1200/676] h-auto w-full object-cover" /><figcaption className="p-5 text-sm text-muted">{caption}</figcaption></figure>)}</div></Container></section>
+  </>;
 }

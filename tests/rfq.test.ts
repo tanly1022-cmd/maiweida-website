@@ -6,17 +6,17 @@ import { readFileSync } from "node:fs";
 import { rfqFields, rfqModel, validateRfq, type RfqField } from "../lib/rfq";
 import { RfqForm } from "../components/rfq-form";
 
-const valid: Record<RfqField, string> = { name: "Alex Example", company: "Example Manufacturing", email: "alex@example.com", country: "United States", model: "MRGNR/L", quantity: "10", message: "Preview enquiry for a turning operation." };
+const valid: Record<RfqField, string> = { name: "Alex Example", company: "Example Manufacturing", email: "alex@example.com", country: "United States", model: "MRGNR/L", material: "Steel", machineInterface: "BT40", deliveryDate: "January 2027", quantity: "10", message: "Preview enquiry for a turning operation." };
 
-test("RFQ form contains exactly the seven requested fields and a model prefill", () => {
-  assert.deepEqual(rfqFields.map(field => field.label), ["Name", "Company", "Email", "Country", "Product Model", "Quantity", "Message"]);
+test("RFQ form leads with the five application fields and retains model prefill", () => {
+  assert.deepEqual(rfqFields.map(field => field.label), ["Drawing or model", "Workpiece material", "Machine interface", "Quantity", "Required delivery date", "Name", "Company", "Email", "Country", "Message"]);
   const html = renderToStaticMarkup(createElement(RfqForm, { initialModel: "PCBNR/L" }));
   for (const field of rfqFields) {
     assert.ok(html.includes(`name="${field.name}"`));
     assert.ok(html.includes(`for="rfq-${field.name}"`));
   }
   assert.match(html, /value="PCBNR\/L"/);
-  assert.match(html, /Request a Quote/);
+  assert.match(html, /email it to us/);
   assert.match(html, /action="https:\/\/formspree\.io\/f\/xjywkpzg"/);
   assert.match(html, /method="POST"/);
   assert.match(html, /name="_subject"/);

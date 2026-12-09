@@ -27,7 +27,7 @@ test("end mill collection exposes all catalog series and four real families with
     assert.ok(html.includes(`src="${product.image}"`), product.id);
   }
   assert.doesNotMatch(html, /unrelated-holder|source_reference|sha256|sourcePdfPage/);
-  assert.match(html, /href="\/products\/?#product-catalogs"/);
+  assert.match(html, /href="\/catalogs\/?"/);
   assert.match(html, /href="\/contact\/?"/);
 });
 

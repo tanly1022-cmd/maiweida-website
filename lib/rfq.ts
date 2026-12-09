@@ -1,12 +1,15 @@
 import { englishValue } from "./catalog-core";
 
 export const rfqFields = [
+  { name: "model", label: "Drawing or model", required: false, maxLength: 200, autoComplete: "off" },
+  { name: "material", label: "Workpiece material", required: false, maxLength: 200, autoComplete: "off" },
+  { name: "machineInterface", label: "Machine interface", required: false, maxLength: 200, autoComplete: "off" },
+  { name: "quantity", label: "Quantity", required: false, maxLength: 10, autoComplete: "off" },
+  { name: "deliveryDate", label: "Required delivery date", required: false, maxLength: 100, autoComplete: "off" },
   { name: "name", label: "Name", required: true, maxLength: 100, autoComplete: "name" },
   { name: "company", label: "Company", required: true, maxLength: 160, autoComplete: "organization" },
   { name: "email", label: "Email", required: true, maxLength: 254, autoComplete: "email" },
   { name: "country", label: "Country", required: true, maxLength: 100, autoComplete: "country-name" },
-  { name: "model", label: "Product Model", required: false, maxLength: 200, autoComplete: "off" },
-  { name: "quantity", label: "Quantity", required: false, maxLength: 10, autoComplete: "off" },
   { name: "message", label: "Message", required: true, maxLength: 5000, autoComplete: "off" },
 ] as const;
 

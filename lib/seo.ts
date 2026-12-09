@@ -1,10 +1,11 @@
 import type { Metadata, MetadataRoute } from "next";
 import type { Product } from "./catalog-core";
 import { absoluteUrl, site } from "./site";
+import { CATALOGS_PATH } from "./catalog-downloads";
 import { END_MILLS_PATH, endMillHeading, endMillSummary } from "./end-mill-catalog";
 
-export const STATIC_PAGE_PATHS = ["/", "/products/", END_MILLS_PATH, "/about/", "/industries/", "/contact/"] as const;
-export const DEFAULT_SEO_TITLE = "MAIVIDA | Solid Carbide End Mills & Cutting Tools Supplier";
+export const STATIC_PAGE_PATHS = ["/", "/products/", END_MILLS_PATH, CATALOGS_PATH, "/about/", "/industries/", "/contact/"] as const;
+export const DEFAULT_SEO_TITLE = "MAIVIDA | Indexable U Drills, CNC Toolholders & Specials Made to Drawing";
 
 export function canonicalUrl(path: string): string {
   if (/[?#]/.test(path)) throw new Error("Canonical page paths must not contain query strings or fragments.");
@@ -46,8 +47,8 @@ export function productMetadata(product: Product): Metadata {
   const description = [
     product.model + (category ? " - " + category : "") + ".",
     product.isFamilyReference
-      ? "Catalog family reference. Confirm exact size and configuration with Maivida Tech before ordering."
-      : "View catalog details and request a model-specific quote from Maivida Tech. Confirm machining requirements before ordering.",
+      ? "Catalog family reference. Explore sizes and configurations with Maivida Tech."
+      : "View catalog details and request a model-specific quote from Maivida Tech.",
   ].join(" ");
   return pageMetadata(title, description, productPath(product.id), product.image);
 }

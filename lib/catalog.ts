@@ -2,6 +2,7 @@ import "server-only";
 import { readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { normalizeCatalog, normalizeCategories, populatedCategories } from "./catalog-core";
+
 // Read on the server only, including private catalog image provenance. Never import raw source rows on the client.
 const rawCategories: unknown = JSON.parse(readFileSync(join(process.cwd(), "data/categories.json"), "utf8").replace(/^\uFEFF/, ""));
 const rawProducts: unknown = JSON.parse(readFileSync(join(process.cwd(), "data/products.json"), "utf8").replace(/^\uFEFF/, ""));
@@ -19,6 +20,14 @@ export const navigationCategories = populatedCategories(categories, products);
 export const categoryCounts: Record<string, number> = Object.fromEntries(navigationCategories.flatMap(p => [[p.name, p.count], ...p.children.map(c => [c.name, c.count])]));
 export function getProduct(id: string) { return products.find(p => p.id === id); }
 export function getFeaturedProducts() {
-  const seen = new Set<string>();
-  return products.filter(p => { if (!p.category || seen.has(p.category)) return false; seen.add(p.category); return true; }).slice(0, 4);
+  // Deliberate category/model picks, never whichever records happen to come first.
+  const picks = [
+    { category: "drilling-tools", id: "mwd-p123-family-01", model: "UD20" },
+    { category: "tooling-systems", id: "mwd-p143-t01-r002-c01", model: "BT30-ER16-70" },
+  ];
+  return picks.map(pick => {
+    const product = products.find(item => item.categoryParentId === pick.category && item.id === pick.id && item.model === pick.model && item.image);
+    if (!product) throw new Error("Missing featured catalog model: " + pick.model);
+    return product;
+  });
 }

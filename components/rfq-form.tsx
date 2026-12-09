@@ -73,12 +73,9 @@ export function RfqForm({ initialModel = "" }: { initialModel?: string }) {
   );
 
   return (
-    <form action={FORMSPREE_ENDPOINT} method="POST" onSubmit={submit} aria-labelledby="rfq-form-title" aria-describedby="rfq-provider-note rfq-required-note">
+    <form action={FORMSPREE_ENDPOINT} method="POST" onSubmit={submit} aria-labelledby="rfq-form-title" aria-describedby="rfq-required-note">
       <h2 id="rfq-form-title" className="text-2xl">Your enquiry details</h2>
-      <p id="rfq-required-note" className="mt-3 text-sm text-muted">Fields marked * are required. Product model and quantity are optional.</p>
-      <div id="rfq-provider-note" className="my-7 border border-line border-l-2 border-l-orange bg-paper p-5 text-sm leading-6">
-        <strong className="font-semibold">Request a Quote</strong> - Your details will be sent to the MAIVIDA sales team through Formspree.
-      </div>
+      <p id="rfq-required-note" className="mb-6 mt-3 text-sm leading-6 text-muted">Start with a drawing reference or model. Fields marked * are required. To attach a drawing, <a href="mailto:sales@maivida.com?subject=Tooling%20drawing%20enquiry" className="underline underline-offset-4">email it to us</a>.</p>
       <noscript><p className="mb-6 text-sm">JavaScript is required for inline validation and confirmation. The form will still submit to Formspree.</p></noscript>
       {Object.keys(errors).length > 0 && <p role="alert" className="mb-6 text-sm text-steel">Please check the highlighted fields below.</p>}
       {submitError && <p role="alert" className="mb-6 border border-orange p-4 text-sm leading-6 text-steel">{submitError}</p>}
@@ -89,9 +86,9 @@ export function RfqForm({ initialModel = "" }: { initialModel?: string }) {
           const error = errors[field.name];
           const id = `rfq-${field.name}`;
           const shared = { id, name: field.name, required: field.required, maxLength: field.maxLength, autoComplete: field.autoComplete, className: "input", "aria-invalid": error ? true as const : undefined, "aria-describedby": error ? `${id}-error` : undefined };
-          return <div key={field.name} className={field.name === "message" ? "sm:col-span-2" : "min-w-0"}>
+          return <div key={field.name} className={field.name === "message" || field.name === "model" ? "sm:col-span-2" : "min-w-0"}>
             <label htmlFor={id} className="field-label">{field.label}{field.required && <span aria-hidden="true"> *</span>}</label>
-            {field.name === "message" ? <textarea {...shared} rows={6} className="input resize-y" placeholder="Describe the workpiece, machining operation, and any requirements." /> : <input {...shared} ref={field.name === "name" ? nameRef : undefined} type={field.name === "email" ? "email" : "text"} inputMode={field.name === "quantity" ? "numeric" : undefined} defaultValue={field.name === "model" ? initialModel : undefined} placeholder={field.name === "model" ? "Model or family reference, if known" : field.name === "quantity" ? "e.g. 10" : undefined} />}
+            {field.name === "message" ? <textarea {...shared} rows={6} className="input resize-y" placeholder="Describe the workpiece, machining operation, and any requirements." /> : <input {...shared} ref={field.name === "name" ? nameRef : undefined} type={field.name === "email" ? "email" : "text"} inputMode={field.name === "quantity" ? "numeric" : undefined} defaultValue={field.name === "model" ? initialModel : undefined} placeholder={field.name === "model" ? "Drawing reference or catalog model, if known" : field.name === "quantity" ? "e.g. 10" : field.name === "material" ? "e.g. 42CrMo4 steel" : field.name === "machineInterface" ? "e.g. BT40 / HSK-A63" : field.name === "deliveryDate" ? "Date or target week" : undefined} />}
             {error && <p id={`${id}-error`} className="field-error">{error}</p>}
           </div>;
         })}

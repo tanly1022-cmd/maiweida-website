@@ -1,0 +1,71 @@
+[browser] Image with src "/images/mining-tools/pdc-mining-rendering.webp" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[browser] Image with src "/images/mining-tools/pdc-oilfield-rendering.webp" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+⨯ ./app/products/[id]/page.tsx:7:1
+Error: Module not found: Can't resolve '@/components/mining-tool-detail'
+  [90m 5 |[0m [36mimport[0m [36mtype[0m { [33mMetadata[0m } [36mfrom[0m [32m"next"[0m;
+  [90m 6 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+[31m[1m>[0m [90m 7 |[0m [36mimport[0m { [33mMiningToolDetail[0m } [36mfrom[0m [32m"@/components/mining-tool-detail"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m [36mimport[0m { [33mInsertOptions[0m } [36mfrom[0m [32m"@/components/insert-options"[0m;
+  [90m 9 |[0m [36mimport[0m { recommendationSymbols } [36mfrom[0m [32m"@/lib/insert-options"[0m;
+  [90m10 |[0m [36mimport[0m { [33mProductImage[0m } [36mfrom[0m [32m"@/components/product-card"[0m;
+
+Import map: aliased to relative './components/mining-tool-detail' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/products/[id]/page.tsx:7:1
+Error: Module not found: Can't resolve '@/components/mining-tool-detail'
+  [90m 5 |[0m [36mimport[0m [36mtype[0m { [33mMetadata[0m } [36mfrom[0m [32m"next"[0m;
+  [90m 6 |[0m [36mimport[0m [33mImage[0m [36mfrom[0m [32m"next/image"[0m;
+[31m[1m>[0m [90m 7 |[0m [36mimport[0m { [33mMiningToolDetail[0m } [36mfrom[0m [32m"@/components/mining-tool-detail"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m 8 |[0m [36mimport[0m { [33mInsertOptions[0m } [36mfrom[0m [32m"@/components/insert-options"[0m;
+  [90m 9 |[0m [36mimport[0m { recommendationSymbols } [36mfrom[0m [32m"@/lib/insert-options"[0m;
+  [90m10 |[0m [36mimport[0m { [33mProductImage[0m } [36mfrom[0m [32m"@/components/product-card"[0m;
+
+Import map: aliased to relative './components/mining-tool-detail' inside of [project]/
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[browser] Image with src "/images/mining-tools/spherical-01-rendering.webp" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[browser] ./app/products/page.tsx:19:58
+Error: Unexpected token `no substitution template literal`. Expected identifier, string literal, numeric literal or [ for the computed key
+  17 | ...prehensive Product Catalog",
+  18 | ...: "An overview of MAIVIDA product categories and solutions.",
+> 19 | ...equest the comprehensive product catalog",`r`n    url: process.env.NEXT_PUBLIC_CATALOG_...
+     |                                              ^^^
+  20 | ...
+  21 | ...
+  22 | ...bide Cutting Tools",
+
+Parsing ecmascript source code failed 
+[browser] ./app/products/page.tsx:19:58
+Error: Unexpected token `no substitution template literal`. Expected identifier, string literal, numeric literal or [ for the computed key
+  17 | ...prehensive Product Catalog",
+  18 | ...: "An overview of MAIVIDA product categories and solutions.",
+> 19 | ...equest the comprehensive product catalog",`r`n    url: process.env.NEXT_PUBLIC_CATALOG_...
+     |                                              ^^^
+  20 | ...
+  21 | ...
+  22 | ...bide Cutting Tools",
+
+Parsing ecmascript source code failed 
+[browser] ./app/products/page.tsx:19:58
+Error: Unexpected token `no substitution template literal`. Expected identifier, string literal, numeric literal or [ for the computed key
+  17 | ...prehensive Product Catalog",
+  18 | ...: "An overview of MAIVIDA product categories and solutions.",
+> 19 | ...equest the comprehensive product catalog",`r`n    url: process.env.NEXT_PUBLIC_CATALOG_...
+     |                                              ^^^
+  20 | ...
+  21 | ...
+  22 | ...bide Cutting Tools",
+
+Parsing ecmascript source code failed 

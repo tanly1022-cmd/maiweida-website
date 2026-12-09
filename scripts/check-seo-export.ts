@@ -92,6 +92,13 @@ for(const [variable,id] of [["NEXT_PUBLIC_CATALOG_COMPREHENSIVE_URL","1ypTsaZkS6
   const expected=(process.env[variable]||id).replaceAll("&","&amp;");
   assert.ok(catalog.includes(expected),"Product catalog link missing: "+variable);
 }
+const catalogCenter = read(join(root,"catalogs/index.html"));
+for (const id of ["comprehensive", "cutting-tools", "mining", "rods"]) assert.ok(catalogCenter.includes(`id="catalog-${id}"`), "Catalog center entry missing: " + id);
+const home = read(join(root,"index.html"));
+for (const phrase of ["Indexable U drills", "CNC toolholders", "Specials made to drawing"]) {
+  assert.ok(home.includes(phrase), `Homepage product-line positioning missing: ${phrase}`);
+}
+assert.ok(home.includes('href="/catalogs"') || home.includes('href="/catalogs/"'), "Catalog navigation missing.");
 // Product routes not in the data are not generated; both error export pages remain noindex.
 for(const file of ["404.html","404/index.html"]){
   const html=read(join(root,file));

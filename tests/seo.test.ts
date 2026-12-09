@@ -51,7 +51,7 @@ test("product snippets identify the actual model without inventing stock or pric
 test("family references remain qualified as references, not verified SKUs", () => {
   const metadata=productMetadata({...sample,isFamilyReference:true});
   assert.match(metadata.description!, /Catalog family reference/);
-  assert.match(metadata.description!, /Confirm exact size/);
+  assert.match(metadata.description!, /Explore sizes and configurations/);
 });
 test("sitemap includes exactly the public static pages and supplied product routes", () => {
   const entries=buildSitemapEntries([sample,{id:sample.id},{id:"another-model"}]);

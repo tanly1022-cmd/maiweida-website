@@ -1,29 +1,67 @@
-import { HeroImage } from "@/components/hero-image";
+import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Arrow, Container, Eyebrow, QuoteCTA } from "@/components/ui";
+import { Arrow, Container, Eyebrow } from "@/components/ui";
+import { ContactLinks } from "@/components/contact-links";
+import { HomeHero } from "@/components/home-hero";
+import { Icon } from "@/components/icon";
 import { ProductCard } from "@/components/product-card";
-import { TrustSection } from "@/components/trust-section";
-import { navigationCategories, getFeaturedProducts } from "@/lib/catalog";
-import { faqs, industries, site } from "@/lib/site";
+import { getFeaturedProducts } from "@/lib/catalog";
 import { DEFAULT_SEO_TITLE, pageMetadata } from "@/lib/seo";
-import { END_MILLS_PATH } from "@/lib/end-mill-catalog";
+import { drawingEmailHref, productLines } from "@/lib/positioning";
+import { faqs, site } from "@/lib/site";
+
 export const metadata: Metadata = {
-  ...pageMetadata("Solid Carbide End Mills & Cutting Tools Supplier", site.description, "/"),
+  ...pageMetadata("Indexable U Drills, CNC Toolholders & Specials Made to Drawing", site.description, "/"),
   title: { absolute: DEFAULT_SEO_TITLE },
-  openGraph: { ...pageMetadata("Solid Carbide End Mills & Cutting Tools Supplier", site.description, "/").openGraph, title: DEFAULT_SEO_TITLE },
-  twitter: { ...pageMetadata("Solid Carbide End Mills & Cutting Tools Supplier", site.description, "/").twitter, title: DEFAULT_SEO_TITLE },
 };
+
 export default function Home() {
-  const entries = navigationCategories;
+  const featuredProducts = getFeaturedProducts();
   return <>
-    <section className="border-b border-line"><Container className="grid gap-10 py-12 md:py-17 lg:grid-cols-[1.05fr_1fr] lg:gap-12 lg:py-20"><div className="self-center"><Eyebrow>MAIVIDA / Tooling enquiries</Eyebrow><h1 className="mt-7 max-w-xl text-[clamp(2.2rem,4vw,3.5rem)] leading-[1.04]">Solid Carbide End Mills<br />&amp; Cutting Tools<br /><span className="text-muted">Matched to Your Application.</span></h1><p className="mt-7 max-w-md text-base leading-7 text-muted">Browse solid carbide end mills, CNC inserts and toolholding from Zhuzhou, China. Compare catalog dimensions and send your workpiece and machine details for selection support.</p><div className="mt-8 flex flex-wrap gap-3"><Link href="/contact" className="button button-dark">Request a Quote <Arrow /></Link><Link href={END_MILLS_PATH} className="button button-outline">Explore end mills <Arrow diagonal /></Link></div><div className="mt-12 flex items-center gap-4 text-[10px] font-medium uppercase tracking-[.13em] text-muted"><span className="h-px w-10 bg-silver" aria-hidden="true" />Model-led selection. Requirement-led discussion.</div></div><div className="technical-panel flex min-h-85 flex-col justify-between border border-line p-6 md:min-h-120"><div className="flex items-start justify-between gap-6 pl-5 text-[9px] uppercase tracking-[.15em] text-muted"><span>MRGNR/L / Turning toolholder</span><span>MW / 01</span></div><div className="relative aspect-[6/5] bg-white"><HeroImage /></div><div className="flex justify-between border-t border-line pt-4 text-[9px] uppercase tracking-[.12em] text-muted"><span>Catalog photograph / Family reference</span><span>Define → Confirm → Enquire</span></div></div></Container></section>
-    <section className="border-b border-line"><Container className="grid md:grid-cols-3">{[{ n: "01", t: "Find a model", d: "Browse the available catalog references." }, { n: "02", t: "Define the requirement", d: "Share the workpiece, interface and operation." }, { n: "03", t: "Start an enquiry", d: "Confirm the specification before ordering." }].map(item => <div key={item.n} className="flex gap-5 border-b border-line py-7 last:border-0 md:border-r md:border-b-0 md:px-7 md:first:pl-0"><span className="pt-1 font-mono text-[10px] text-muted">{item.n}</span><div><h2 className="font-sans text-sm font-semibold tracking-normal">{item.t}</h2><p className="mt-2 text-xs leading-5 text-muted">{item.d}</p></div></div>)}</Container></section>
-    <section className="section-space"><Container><div className="mb-9 flex flex-wrap items-end justify-between gap-6"><div><Eyebrow>Product categories</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">A clear route to the catalog.</h2></div><Link href="/products" className="flex items-center gap-4 text-sm font-medium">All categories <Arrow /></Link></div><div className="grid border-t border-l border-line sm:grid-cols-2 lg:grid-cols-3">{entries.map((category, i) => <Link key={category.id} href={category.id === "solid-carbide-end-mills" ? END_MILLS_PATH : `/products?category=${encodeURIComponent(category.name)}`} className="group flex min-h-42 flex-col border-r border-b border-line p-6 hover:bg-paper"><div className="flex items-center justify-between text-[10px] text-muted"><span className="font-mono">0{i + 1}</span><Arrow diagonal /></div><h3 className="mt-6 max-w-xs break-anywhere text-sm leading-6 tracking-normal">{category.name}</h3><p className="mt-3 text-[11px] text-muted">{category.count} catalog references</p></Link>)}</div></Container></section>
-    <TrustSection />
-    <section className="section-space border-y border-line bg-paper"><Container><div className="mb-9 flex flex-wrap items-end justify-between gap-6"><div><Eyebrow>Selected catalog references</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">Start with a model.</h2></div><Link href="/products" className="flex items-center gap-4 text-sm font-medium">Browse products <Arrow /></Link></div><div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">{getFeaturedProducts().map(p => <ProductCard key={p.id} product={p} />)}</div><p className="mt-5 text-xs leading-5 text-muted">Catalog references are not order confirmations. Model configurations and specifications require confirmation.</p></Container></section>
-    <section className="section-space"><Container className="grid gap-12 lg:grid-cols-[.8fr_1.2fr]"><div><Eyebrow>Industry conversations</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">Every application<br />has its own brief.</h2><p className="mt-6 max-w-sm text-sm leading-7 text-muted">Start with what you need to machine, not a general product claim. Define the conditions that matter for your application.</p><Link href="/industries" className="mt-7 inline-flex items-center gap-6 text-sm font-medium">Explore application briefs <Arrow /></Link></div><div className="border-t border-line">{industries.map(industry => <Link href={`/industries#${industry.id}`} key={industry.id} className="flex items-center justify-between gap-6 border-b border-line py-5 hover:bg-paper"><span className="font-mono text-[10px] text-muted">{industry.number}</span><h3 className="flex-1 text-xl">{industry.title}</h3><Arrow diagonal /></Link>)}</div></Container></section>
-    <section className="section-space bg-paper"><Container className="grid gap-12 lg:grid-cols-2"><div><Eyebrow>Quality & inspection</Eyebrow><h2 className="mt-4 max-w-lg text-3xl md:text-4xl">Define what needs<br />to be checked.</h2><p className="mt-6 max-w-md text-sm leading-7 text-muted">Dimensions, interfaces and documentation belong in the enquiry. Inspection methods and acceptance criteria should be confirmed for the selected product.</p><Link href="/about#quality" className="mt-7 inline-flex items-center gap-6 text-sm font-medium">Our approach to confirmation <Arrow /></Link></div><div className="border border-line bg-white p-7 md:p-9"><div className="mb-7 flex justify-between border-b border-line pb-5"><p className="eyebrow text-muted">Enquiry checklist</p><span className="font-mono text-[10px] text-muted">QC / SCOPE</span></div>{["Exact model and configuration", "Critical dimensions and units", "Machine and tool interfaces", "Requested checks and documentation"].map((t, i) => <div key={t} className="flex gap-5 border-b border-line py-4 last:border-0"><span className="font-mono text-[10px] text-muted">0{i + 1}</span><p className="text-sm">{t}</p></div>)}<p className="mt-6 text-xs leading-6 text-muted">Specific inspection capability, equipment and records are subject to confirmation. No certification is implied.</p></div></Container></section>
-    <section id="faq" className="section-space scroll-mt-6"><Container className="grid gap-10 lg:grid-cols-[.8fr_1.2fr]"><div><Eyebrow>Frequently asked questions</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">Before you enquire.</h2><p className="mt-5 max-w-xs text-sm leading-7 text-muted">A few practical details to help you prepare a useful tooling brief.</p></div><div className="border-t border-line">{faqs.map(faq => <details className="faq" key={faq.question}><summary>{faq.question}</summary><p className="max-w-2xl pb-6 pr-8 text-sm leading-7 text-muted">{faq.answer}</p></details>)}</div></Container></section><QuoteCTA />
+    <HomeHero />
+
+    <section id="product-lines" className="section-space border-y border-line scroll-mt-6">
+      <Container>
+        <div className="mb-9 flex flex-wrap items-end justify-between gap-6">
+          <div><Eyebrow>Product lines</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">Three ways to start.</h2></div>
+          <Link href="/products" className="flex items-center gap-4 text-sm font-medium">View product catalog <Arrow /></Link>
+        </div>
+        <div className="grid gap-5 lg:grid-cols-3">
+          {productLines.map(line => <Link key={line.id} href={line.href} className="group border border-line bg-white hover:bg-paper">
+            <Image src={line.image} alt={line.alt} width={1200} height={676} loading="lazy" unoptimized className="aspect-[1200/676] h-auto w-full object-cover" />
+            <div className="flex min-h-36 flex-col justify-between p-6"><div><h3 className="break-anywhere text-xl">{line.title}</h3><p className="mt-3 text-sm leading-6 text-muted">{line.description}</p></div><span className="mt-6 inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[.12em]">Explore line <Arrow diagonal /></span></div>
+          </Link>)}
+        </div>
+      </Container>
+    </section>
+
+    <section id="about-summary" className="section-space bg-paper scroll-mt-6"><Container className="grid gap-10 lg:grid-cols-[.8fr_1.2fr]"><div><Image src="/images/home/kian-zhuzhou-square.webp" alt="Kian, founder of Maivida Tech Co., Ltd." width={800} height={800} unoptimized loading="lazy" className="mb-6 aspect-square w-[132px] border border-line object-cover" /><Eyebrow>About Maivida Tech</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">A practical supplier for specific machining work.</h2></div><div><p className="max-w-3xl text-base leading-8 text-muted">Maivida Tech is a cutting tool supplier based in Zhuzhou, China. We organise production with partner workshops for indexable U drills, CNC toolholders including damped boring bars, and specials made to drawing. Send us the job and the machine interface; we first tell you whether it is a fit.</p><Link href="/about/" className="mt-7 inline-flex items-center gap-6 text-sm font-medium">Read about Maivida Tech <Arrow /></Link></div></Container></section>
+
+    <section id="how-to-start" className="section-space border-y border-line scroll-mt-6"><Container><div className="mb-9"><Eyebrow>How to start</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">A short technical brief is enough.</h2></div><div className="grid border-t border-line md:grid-cols-3">{[
+      ["Send a drawing or model", "Share the workpiece material, machine interface and quantity."],
+      ["We review the fit", "Partner workshops review the drawing, interface and production route."],
+      ["Receive price and lead time", "We return the proposed tooling, timing and shipping basis."],
+    ].map(([title, text]) => <div key={title} className="border-b border-line py-7 md:border-r md:px-7 md:first:pl-0 md:last:border-r-0"><h3 className="text-xl">{title}</h3><p className="mt-3 max-w-xs text-sm leading-7 text-muted">{text}</p></div>)}</div></Container></section>
+
+    <section id="terms" className="section-space border-y border-line bg-paper scroll-mt-6"><Container>
+      <div className="mb-9"><Eyebrow>Terms at a glance</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">What you can expect before the first order.</h2></div>
+      <dl className="grid border-t border-line md:grid-cols-3">
+        {[
+          ["Reply to a drawing", "Within 2 working days, with a fit / no-fit answer before any price."],
+          ["Minimum order", "10 pcs per standard model. One piece for a trial cut."],
+          ["Lead time", "15-25 days after drawing approval, standard models from stock where available."],
+          ["Incoterms", "FOB, CIF or DDP - quoted against your forwarder and destination, not fixed in advance."],
+          ["Payment", "Written on the quotation and fixed before the order. Trial orders are welcome."],
+          ["Packing", "Individual tube, then export carton. Neutral packing on request."],
+        ].map(([term, value]) => <div key={term} className="border-b border-line py-6 md:px-6 md:[&:nth-child(3n+1)]:pl-0 md:[&:not(:nth-child(3n))]:border-r"><dt className="text-xs font-semibold uppercase tracking-[.12em] text-muted">{term}</dt><dd className="mt-2 text-sm leading-6">{value}</dd></div>)}
+      </dl>
+    </Container></section>
+
+    <section id="featured-models" className="section-space bg-paper scroll-mt-6"><Container><div className="mb-9 flex flex-wrap items-end justify-between gap-6"><div><Eyebrow>Featured models</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">U drills, toolholding and drawing-led work.</h2></div><Link href="/products/" className="flex items-center gap-4 text-sm font-medium">See the product catalog <Arrow /></Link></div><div className="grid gap-5 md:grid-cols-3">{featuredProducts.map(product => <ProductCard key={product.id} product={product} />)}<article className="product-card flex min-w-0 flex-col border border-line bg-white"><Link href="/contact/" aria-label="Enquire about specials made to drawing" className="block border-b border-line"><Image src="/media/图_03_磨削冷却_1200.jpg" alt="Tool grinding with coolant at a partner workshop" width={1200} height={676} unoptimized loading="lazy" className="aspect-[4/3] w-full object-cover" /></Link><div className="flex flex-1 flex-col p-6"><p className="mb-3 text-[10px] font-semibold uppercase tracking-wider text-muted">Capability / not a catalog model</p><h3 className="text-lg">Specials made to drawing</h3><p className="mt-3 text-sm leading-6 text-muted">Share the drawing, workpiece material and machine interface. We review the fit before quoting.</p><Link href="/contact/" className="mt-auto flex items-center justify-between gap-3 border-t border-line pt-5 text-xs font-semibold" style={{ marginTop: "1.5rem" }}>Send a drawing <Arrow diagonal /></Link></div></article></div></Container></section>
+
+    <section id="faq" className="section-space scroll-mt-6"><Container className="grid gap-10 lg:grid-cols-[.8fr_1.2fr]"><div><Eyebrow>Frequently asked questions</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">Before you enquire.</h2><p className="mt-5 max-w-xs text-sm leading-7 text-muted">A few practical details to help you prepare a useful tooling brief.</p></div><div className="border-t border-line">{faqs.map(faq => <details className="faq" key={faq.question}><summary>{faq.question}</summary><p className="max-w-2xl pb-6 pr-8 text-sm leading-7 text-muted">{faq.answer}</p></details>)}</div></Container></section>
+
+    <section id="contact" className="section-space border-t border-line bg-paper scroll-mt-6"><Container className="grid gap-10 lg:grid-cols-[1fr_1fr]"><div><Eyebrow>Contact</Eyebrow><h2 className="mt-4 text-3xl md:text-4xl">Send the job details.</h2><p className="mt-5 max-w-xl text-sm leading-7 text-muted">Email your drawing or model to sales@maivida.com. Include the machine interface, workpiece material, quantity and required delivery date.</p><div className="mt-7 flex flex-wrap gap-4"><a href={drawingEmailHref} className="button button-dark"><span className="inline-flex items-center gap-2"><Icon name="mail" />Send a drawing</span><Arrow /></a><Link href="/contact/" className="button button-outline"><span className="inline-flex items-center gap-2"><Icon name="quote" />Use the enquiry form</span><Arrow /></Link></div></div><div className="border-t border-line pt-6 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"><p className="text-sm font-semibold text-steel">{site.company}</p><div className="mt-4"><ContactLinks /></div><address className="mt-5 flex items-start gap-2 text-xs leading-6 not-italic text-muted"><Icon name="pin" className="mt-1 text-steel" /><span>{site.address}</span></address></div></Container></section>
   </>;
 }

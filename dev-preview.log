@@ -1,0 +1,109 @@
+
+> maiweida-b2b@1.0.0 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.7:3000
+✓ Ready in 662ms
+✓ Running next.config.ts took 63ms
+
+○ Compiling /products ...
+ GET /products/?category=Inserts 200 in 7.9s (next.js: 4.6s, application-code: 3.3s)
+ GET /products/?category=Inserts 200 in 214ms (next.js: 2ms, application-code: 211ms)
+ GET /products/mwd-insert-turning-cnma120404/ 200 in 901ms (next.js: 16ms, generate-params: 787ms, application-code: 98ms)
+[browser] Image with src "/images/inserts/general-turning-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ HEAD /products/?category=Inserts 200 in 202ms (next.js: 1.5ms, application-code: 200ms)
+ HEAD /products/mwd-insert-turning-cnma120404/ 200 in 77ms (next.js: 1.4ms, generate-params: 6ms, application-code: 69ms)
+ GET /products/?category=Inserts 200 in 239ms (next.js: 4ms, application-code: 235ms)
+ GET /products/?category=Turning+Tools 200 in 70ms (next.js: 9ms, application-code: 61ms)
+ GET /products/mwd-insert-turning-cnma120404/ 200 in 113ms (next.js: 2.0ms, generate-params: 8ms, application-code: 102ms)
+[browser] Image with src "/images/inserts/general-turning-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /products/?category=Turning+Inserts 200 in 60ms (next.js: 1.5ms, application-code: 59ms)
+ GET /products/?category=M+style+external+turning+toolholders 200 in 54ms (next.js: 1.8ms, application-code: 52ms)
+ GET / 200 in 73ms (next.js: 10ms, application-code: 64ms)
+ GET /products/?category=Tooling+Systems 200 in 64ms (next.js: 2ms, application-code: 62ms)
+ GET /products/?category=Turning+Tools 200 in 50ms (next.js: 1.1ms, application-code: 49ms)
+ GET /products/?category=Inserts 200 in 57ms (next.js: 1.2ms, application-code: 55ms)
+ GET /products/?category=Milling+Inserts 200 in 54ms (next.js: 1.7ms, application-code: 53ms)
+ GET /products/?category=Hole+Machining+Inserts 200 in 53ms (next.js: 1.7ms, application-code: 52ms)
+ GET /products/?category=Parting+and+Grooving+Inserts 200 in 58ms (next.js: 1.2ms, application-code: 56ms)
+ GET /products/?category=Turning+Inserts 200 in 61ms (next.js: 1.1ms, application-code: 60ms)
+ GET /products/?category=Milling+Inserts 200 in 57ms (next.js: 1.7ms, application-code: 55ms)
+ GET /products/mwd-insert-milling-rckt1013tmo-ds3/ 200 in 71ms (next.js: 1.1ms, generate-params: 5ms, application-code: 65ms)
+[browser] Image with src "/images/inserts/milling-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /products/?category=Milling+Inserts 200 in 168ms (next.js: 0.9ms, application-code: 167ms)
+[browser] Image with src "/images/inserts/milling-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /products/mwd-insert-milling-rckt1204mo-ds3/ 200 in 66ms (next.js: 1.1ms, generate-params: 7ms, application-code: 59ms)
+[browser] Image with src "/images/inserts/milling-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /products/?category=Milling+Inserts 200 in 161ms (next.js: 1.0ms, application-code: 160ms)
+[browser] Image with src "/images/inserts/milling-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[browser] Image with src "/images/products/BT_ER.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /products/?category=Tooling+Systems 200 in 74ms (next.js: 2ms, application-code: 72ms)
+ GET /products/?category=Parting+and+Grooving+Inserts 200 in 59ms (next.js: 1.5ms, application-code: 58ms)
+ GET /products/mwd-insert-parting-js150-04-n1/ 200 in 73ms (next.js: 1.4ms, generate-params: 8ms, application-code: 63ms)
+[browser] Image with src "/images/inserts/parting-grooving-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /products/?category=Parting+and+Grooving+Inserts 200 in 212ms (next.js: 1.2ms, application-code: 211ms)
+[browser] Image with src "/images/inserts/parting-grooving-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /products/?category=Tooling+Systems 200 in 81ms (next.js: 1.8ms, application-code: 80ms)
+ GET /products/?category=Milling+Tools 200 in 44ms (next.js: 1.1ms, application-code: 43ms)
+ GET /products/?category=M+style+external+turning+toolholders 200 in 64ms (next.js: 1.3ms, application-code: 62ms)
+ GET /products/?category=P+style+external+turning+toolholders 200 in 58ms (next.js: 1.5ms, application-code: 57ms)
+ GET /products/?category=Tooling+Systems 200 in 64ms (next.js: 1.2ms, application-code: 62ms)
+ GET /products/?category=Arbors 200 in 65ms (next.js: 1.1ms, application-code: 64ms)
+ GET /products/ 200 in 10ms (next.js: 3ms, application-code: 7ms)
+ GET /products/ 200 in 58ms (next.js: 2ms, application-code: 55ms)
+ GET /products/?category=Turning+Tools 200 in 55ms (next.js: 1.1ms, application-code: 54ms)
+ GET /products/?category=Parting+and+Grooving+Inserts 200 in 64ms (next.js: 1.5ms, application-code: 62ms)
+✓ Compiled in 122ms
+ GET /products/mwd-insert-turning-cnma120404/ 200 in 632ms (next.js: 7ms, generate-params: 10ms, application-code: 615ms)
+ GET /products/?category=Inserts 200 in 318ms (next.js: 7ms, application-code: 311ms)
+ GET /products/?category=Inserts 200 in 112ms (next.js: 3ms, application-code: 109ms)
+✓ Compiled in 103ms
+✓ Compiled in 58ms
+ GET /products/?category=cnc-inserts 200 in 207ms (next.js: 1.4ms, application-code: 205ms)
+✓ Compiled in 68ms
+ GET /products/?category=Inserts 200 in 992ms (next.js: 19ms, application-code: 973ms)
+ GET /products/mwd-insert-turning-cnma120404/ 200 in 1273ms (next.js: 5ms, generate-params: 6ms, application-code: 1262ms)
+ GET /products/?category=Inserts 200 in 752ms (next.js: 6ms, application-code: 746ms)
+ GET /products/?category=cnc-inserts 200 in 528ms (next.js: 9ms, application-code: 519ms)
+ GET /products/?category=U+drill+inserts 200 in 70ms (next.js: 4ms, application-code: 66ms)
+ GET /products/?category=Threading+inserts 200 in 72ms (next.js: 1.9ms, application-code: 70ms)
+ GET /products/?category=cnc-inserts 200 in 312ms (next.js: 3ms, application-code: 308ms)
+ GET /products/?category=cnc-inserts 200 in 273ms (next.js: 2ms, application-code: 271ms)
+ GET /products/mwd-insert-turning-cnma120404/ 200 in 97ms (next.js: 1.3ms, generate-params: 9ms, application-code: 87ms)
+[browser] Image with src "/images/inserts/general-turning-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /products/?category=cnc-inserts 200 in 189ms (next.js: 1.0ms, application-code: 188ms)
+[browser] Image with src "/images/inserts/milling-inserts.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+✓ Compiled in 1222ms
+ GET /products/?category=Inserts 200 in 1466ms (next.js: 665ms, application-code: 801ms)
+ GET /products/?category=Inserts 200 in 515ms (next.js: 17ms, application-code: 499ms)
+ GET /products/mwd-insert-turning-cnma120404/ 200 in 1591ms (next.js: 128ms, generate-params: 32ms, application-code: 1431ms)
+ GET /products/?category=cnc-inserts 200 in 648ms (next.js: 6ms, application-code: 642ms)
+ GET /products/?category=cnc-inserts 200 in 411ms (next.js: 55ms, application-code: 356ms)
+✓ Compiled in 448ms
+ GET /products/?category=Inserts 200 in 1254ms (next.js: 34ms, application-code: 1220ms)
+ GET /products/?category=Inserts 200 in 1251ms (next.js: 347ms, application-code: 904ms)
+ GET /products/mwd-insert-turning-cnma120404/ 200 in 555ms (next.js: 21ms, generate-params: 34ms, application-code: 500ms)
+ GET /products/?category=cnc-inserts 200 in 339ms (next.js: 11ms, application-code: 328ms)
+ GET /products/?category=cnc-inserts 200 in 499ms (next.js: 10ms, application-code: 489ms)
+✓ Compiled in 225ms
+ GET /products/mwd-insert-turning-cnma120404/ 200 in 1447ms (next.js: 96ms, generate-params: 27ms, application-code: 1324ms)
+ GET /products/?category=Inserts 200 in 718ms (next.js: 14ms, application-code: 704ms)
+ GET /products/?category=cnc-inserts 200 in 470ms (next.js: 24ms, application-code: 446ms)
+ GET /products/?category=Inserts 200 in 1205ms (next.js: 41ms, application-code: 1164ms)
+ GET /products/?category=cnc-inserts 200 in 513ms (next.js: 17ms, application-code: 496ms)
+✓ Compiled in 133ms
+
+C:\Users\Administrator\Documents\Codex\2026-11-12\you-are-working-on-an-english\outputs>

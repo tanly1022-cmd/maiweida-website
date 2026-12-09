@@ -57,7 +57,7 @@ export function ProductCard({ product, variants = [product] }: { product: Produc
         </select>
       </div>}
       <GradeOptions product={product} />
-      {(product.material || product.coating || product.application || product.grades?.length) && <dl className="mt-4 space-y-2 text-xs leading-5">
+      {!!(product.material || product.coating || product.application || product.grades?.length) && <dl className="mt-4 space-y-2 text-xs leading-5">
         {product.material && <div className="flex gap-3"><dt className="w-18 shrink-0 text-muted">Material</dt><dd>{product.material}</dd></div>}
         {product.coating && <div className="flex gap-3"><dt className="w-18 shrink-0 text-muted">Coating</dt><dd>{product.coating}</dd></div>}
         {product.grades?.length ? <div className="flex gap-3"><dt className="w-18 shrink-0 text-muted">Grades</dt><dd className="break-anywhere">{product.grades.join(" / ")}</dd></div> : null}

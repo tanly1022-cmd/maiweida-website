@@ -3,21 +3,22 @@ import { site } from "@/lib/site";
 import { Container } from "./ui";
 import { ContactLinks } from "./contact-links";
 import { Icon } from "./icon";
-import { END_MILLS_PATH } from "@/lib/end-mill-catalog";
+import { CATALOGS_PATH } from "@/lib/catalog-downloads";
 
 export function Footer() {
   return <footer className="border-t border-line bg-white">
     <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.4fr]">
       <div>
         <Link href="/" className="font-display text-2xl font-bold tracking-[.05em]">MAIVIDA<span className="text-orange">.</span></Link>
-        <p className="mt-5 max-w-xs text-sm leading-6 text-muted">Cutting tools. Clear requirements.<br />A more considered tooling enquiry.</p>
+        <p className="mt-5 max-w-xs text-sm leading-6 text-muted">Indexable U drills, CNC toolholders and specials made to drawing.<br />Production organised in Zhuzhou, China.</p>
       </div>
       <div>
         <h2 className="footer-heading">Explore</h2>
         <ul className="footer-links">
           <li><Link href="/products" className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="catalog" />Product catalog</Link></li>
-          <li><Link href={END_MILLS_PATH} className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="milling" />Solid carbide end mills</Link></li>
-          <li><Link href="/industries" className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="industry" />Industries</Link></li>
+          <li><Link href="/products/?category=Drilling%20Tools#results" className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="drilling" />Indexable U drills</Link></li>
+          <li><Link href={CATALOGS_PATH} className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="catalog" />Catalogs / PDF downloads</Link></li>
+          <li><Link href="/industries" className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="industry" />Applications</Link></li>
           <li><Link href="/about" className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="about" />About MAIVIDA</Link></li>
         </ul>
       </div>
@@ -25,7 +26,7 @@ export function Footer() {
         <h2 className="footer-heading">Enquiries</h2>
         <ul className="footer-links">
           <li><Link href="/contact" className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="quote" />Request a Quote</Link></li>
-          <li><Link href="/about#quality" className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="shield" />Quality & inspection</Link></li>
+          <li><Link href="/about#quality" className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="shield" />How we work</Link></li>
           <li><Link href="/#faq" className="icon-label inline-flex min-h-9 items-center gap-2"><Icon name="help" />Frequently asked questions</Link></li>
         </ul>
       </div>
@@ -37,6 +38,6 @@ export function Footer() {
         <Link href="/contact" className="icon-label mt-4 inline-flex min-h-9 items-center gap-2 text-sm underline underline-offset-4"><Icon name="quote" />Request a Quote</Link>
       </div>
     </Container>
-    <Container className="flex flex-wrap justify-between gap-3 border-t border-line py-6 text-xs text-muted"><p>&copy; {new Date().getFullYear()} MAIVIDA. All rights reserved.</p><p>Catalog references &middot; Confirm specifications before ordering.</p></Container>
+    <Container className="flex flex-wrap justify-between gap-3 border-t border-line py-6 text-xs text-muted"><p>&copy; {new Date().getFullYear()} MAIVIDA. All rights reserved.</p><p>Specifications are confirmed in writing before any order.</p></Container>
   </footer>;
 }

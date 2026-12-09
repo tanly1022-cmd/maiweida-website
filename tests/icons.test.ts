@@ -54,7 +54,7 @@ test("contact and quote icons retain contact text, link destinations and RFQ act
   const footer = render(createElement(Footer));
   assert.match(footer, /data-icon="pin"/);
   assert.match(footer, /Address:/);
-  for (const label of ["Product catalog", "Industries", "About MAIVIDA", "Quality &amp; inspection", "Frequently asked questions", "Request a Quote"]) assert.ok(footer.includes(label));
+  for (const label of ["Product catalog", "Applications", "About MAIVIDA", "How we work", "Frequently asked questions", "Request a Quote"]) assert.ok(footer.includes(label));
   const form = render(createElement(RfqForm));
   assert.match(form, /data-icon="quote"/);
   assert.match(form, /Submit enquiry/);
@@ -63,7 +63,8 @@ test("contact and quote icons retain contact text, link destinations and RFQ act
 
 test("header keeps named navigation and keyboard-operable responsive menu", () => {
   const header = readFileSync("components/header.tsx", "utf8");
-  for (const icon of ["catalog", "industry", "about", "contact"]) assert.ok(header.includes('icon: "' + icon + '"'));
+  for (const icon of ["catalog", "about", "contact"]) assert.ok(header.includes('icon: "' + icon + '"'));
+  assert.doesNotMatch(header, /href: "\/industries"/);
   assert.match(header, /aria-controls="main-navigation"/);
   assert.ok(header.includes("aria-expanded={open}"));
   assert.match(header, /Close menu/);

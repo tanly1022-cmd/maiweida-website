@@ -58,7 +58,7 @@ export function CatalogView({ products, categories, params = new URLSearchParams
 
   return <>
     <PageIntro label="Model catalog" title="Carbide cutting tools & CNC toolholding">
-      <p>Browse solid carbide end mills, CNC inserts and toolholding by model or application. Select a category to compare catalog references, then send your machining requirements for a quote.</p>
+      <p>Browse solid carbide end mills, CNC inserts and toolholding by model or application. Select a category to compare models, then send your drawing or machining requirements for a quote.</p>
       <Link href={END_MILLS_PATH} className="mt-5 inline-flex min-h-11 items-center gap-4 text-sm font-semibold underline decoration-silver underline-offset-4">Explore solid carbide end mills <Arrow diagonal /></Link>
     </PageIntro>
     <Container className="py-10 md:py-14">
@@ -85,7 +85,7 @@ export function CatalogView({ products, categories, params = new URLSearchParams
         <section id="results" aria-label="Product results" className="min-w-0 scroll-mt-6">
           <div className="mb-6 flex flex-wrap items-start justify-between gap-4">
             <div>
-              <h2 className="text-xl">{query ? `Results for "${query}"` : "Catalog references"}</h2>
+              <h2 className="text-xl">{query ? `Results for "${query}"` : "Product catalog"}</h2>
               <p className="mt-3 text-xs text-muted" role="status">
                 {resultGroups.length ? ((showEndMills || showMining) ? `${firstShown}-${lastShown} of ${resultGroups.length} ${showMining ? "appearances" : "series"} - ${results.reduce((sum, p) => sum + (p.endMill?.variants.length ?? p.miningTool?.variants.length ?? 0), 0)} catalog options` : `${firstShown}-${lastShown} of ${resultGroups.length} image groups - ${results.length} model references`) : "No model-level references found"}
               </p>
@@ -94,8 +94,8 @@ export function CatalogView({ products, categories, params = new URLSearchParams
           </div>
 
           {category && <p className="mb-5 inline-block max-w-full border border-line bg-paper px-3 py-2 text-[10px] break-anywhere">{category}</p>}
-          {showEndMills && <p className="mb-6 max-w-3xl text-sm leading-7 text-muted">Browse square, ball nose, corner radius and aluminum end mills. Open a series to select an exact catalog model and compare diameter, radius, flute length and shank dimensions. Catalog photographs show a representative tool for each series; dimensions vary by selected model.</p>}
-          {showMining && <p className="mb-6 max-w-3xl text-sm leading-7 text-muted">Browse mining, construction and oilfield carbide buttons, plus PDC substrates. Each shared appearance is shown once. Open a product to choose its geometry and exact catalog model; the corresponding drawing and dimensions stay together. Images are catalog renderings, not product photographs. Section grade references require model-specific confirmation.</p>}
+          {showEndMills && <p className="mb-6 max-w-3xl text-sm leading-7 text-muted">Browse square, ball nose, corner radius and aluminum end mills. Open a series to select an exact catalog model and compare diameter, radius, flute length and shank dimensions. Images illustrate tool geometry; exact length, dimensions and coating vary by selected model.</p>}
+          {showMining && <p className="mb-6 max-w-3xl text-sm leading-7 text-muted">Browse mining, construction and oilfield carbide buttons, plus PDC substrates. Each shared appearance is shown once. Open a product to choose its geometry and exact catalog model; the corresponding drawing and dimensions stay together. Images are catalog renderings, not product photographs. Section grade tables show the applications listed in the source catalog.</p>}
           {shown.length ? <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
             {shown.map(group => <ProductCard key={group.key} product={group.product} variants={group.variants} />)}
           </div> : <div className="border border-line bg-paper px-7 py-14">
@@ -114,7 +114,7 @@ export function CatalogView({ products, categories, params = new URLSearchParams
             </ol>
             {page < maxPage ? <Link href={url({ page: page + 1 })} className="button button-outline">Next</Link> : <span className="px-4 text-xs text-muted">Next</span>}
           </nav>}
-          <p className="mt-8 border-t border-line pt-6 text-xs leading-6 text-muted">Reference data only. Confirm the complete configuration, dimensions and units before ordering. Missing material, coating and specification fields are not displayed.</p>
+
         </section>
       </div>
       {showInsertReference && <div className="mt-12"><InsertsReference /></div>}

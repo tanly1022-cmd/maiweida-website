@@ -87,5 +87,63 @@
       "transformation": "Unmodified original image.",
       "match": "Representative geometry and flute count; no exact model match. Length, grade and coating are not inferred."
     }
+  ],
+  "homepageImage": {
+    "path": "/images/home/precision-cutting-tools.webp",
+    "sourceImage": "slide-tools.webp",
+    "width": 1200,
+    "height": 675,
+    "sha256": "763829c1f270fb6c0c48df04f88cb0e1dc187ea36c6b2ef52508960d061b8181",
+    "usage": "User-supplied website material, copied without edits. Representative image, not an exact catalog model."
+  },
+  "carouselImages": [
+    {
+      "path": "/images/home/precision-cutting-tools.webp",
+      "sourceImage": "slide-tools.webp",
+      "width": 1200,
+      "height": 675,
+      "sha256": "763829c1f270fb6c0c48df04f88cb0e1dc187ea36c6b2ef52508960d061b8181",
+      "usage": "User-supplied website material, copied without edits. Representative image, not an exact catalog model."
+    },
+    {
+      "path": "/images/home/precision-cutting-tools-mobile.webp",
+      "sourceImage": "slide-tools-mobile.webp",
+      "width": 768,
+      "height": 432,
+      "sha256": "0e7e755308e5aed7579ad37e1938f20100d6bae35bd71e2e539abb0659d257c6",
+      "usage": "User-supplied website material, copied without edits. Representative image, not an exact catalog model."
+    },
+    {
+      "path": "/images/home/carbide-cutting-tools.webp",
+      "sourceImage": "slide-end-mills.webp",
+      "width": 1200,
+      "height": 675,
+      "sha256": "e87c69a7d57bc43e98b62bc56f562e49c2a54c78626018a438b256cfdcb77ee6",
+      "usage": "User-supplied website material, copied without edits. Representative image, not an exact catalog model."
+    },
+    {
+      "path": "/images/home/carbide-cutting-tools-mobile.webp",
+      "sourceImage": "slide-end-mills-mobile.webp",
+      "width": 768,
+      "height": 432,
+      "sha256": "3e5cd4bd3c4c69bef03bec7aceeb5ebea1b1825d6150ed03da08d7161dc9d4b0",
+      "usage": "User-supplied website material, copied without edits. Representative image, not an exact catalog model."
+    },
+    {
+      "path": "/images/home/application-support.webp",
+      "sourceImage": "/media/图_03_磨削冷却_1200.jpg",
+      "width": 1200,
+      "height": 676,
+      "sha256": "f842aed2ef6e0d17eda5c6ddbc886cc8615c84a9394666e9db7c662c3b429c39",
+      "usage": "Derived WebP of the supplied partner-workshop grinding photo; no brand or people edits."
+    },
+    {
+      "path": "/images/home/application-support-mobile.webp",
+      "sourceImage": "/media/图_03_磨削冷却_1200.jpg",
+      "width": 768,
+      "height": 433,
+      "sha256": "e1592c242dc93826a11edc0d3621e927d9b0cb0aa486a873b24c23de4e3d1dea",
+      "usage": "Derived WebP of the supplied partner-workshop grinding photo; no brand or people edits."
+    }
   ]
 }

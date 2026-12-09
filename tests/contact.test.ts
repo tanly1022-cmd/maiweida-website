@@ -65,13 +65,14 @@ test("footer exposes seller, email, WhatsApp and the existing enquiry form", () 
   assert.match(html, /href="\/contact"/);
 });
 
-test("global header and Contact page expose shared direct contacts without changing RFQ", () => {
+test("global header and Contact page expose shared direct contacts with the form before secondary contacts", () => {
   const header = readFileSync("components/header.tsx", "utf8");
   const page = readFileSync("app/contact/page.tsx", "utf8");
   assert.match(header, /<ContactLinks inline \/>/);
   assert.match(header, /flex-wrap/);
-  assert.match(page, /Contact us directly/);
+  assert.match(page, /Prefer direct contact\?/);
   assert.match(page, /<ContactLinks \/>/);
+  assert.ok(page.indexOf("<RfqQueryForm />") < page.indexOf("<aside"));
   assert.doesNotMatch(page, /site.contactName|Kian|Your contact:/);
   assert.match(page, /site.address/);
   assert.match(page, /Address:/);

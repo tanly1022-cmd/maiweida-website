@@ -25,7 +25,7 @@ export function InsertsReference() {
         <ul className="space-y-3 text-sm leading-6 text-muted">
           <li><span className="mr-2 text-steel" aria-hidden="true">●</span><strong className="font-semibold text-steel">Main recommended</strong> — primary recommendation in the catalog.</li>
           <li><span className="mr-2 text-steel" aria-hidden="true">◐</span><strong className="font-semibold text-steel">General</strong> — general recommendation in the catalog.</li>
-          <li><span className="mr-2 text-steel" aria-hidden="true">○</span><strong className="font-semibold text-steel">Available to produce</strong> — confirm suitability and supply before ordering.</li>
+          <li><span className="mr-2 text-steel" aria-hidden="true">○</span><strong className="font-semibold text-steel">Available to produce</strong> — production option listed in the catalog.</li>
         </ul>
         <h3 className="field-label mt-7">Selection workflow</h3>
         <ol className="list-decimal space-y-2 pl-5 text-sm leading-6 text-muted">
@@ -34,7 +34,7 @@ export function InsertsReference() {
           <li>Choose the model, then a grade listed for that model.</li>
           <li>Open specifications to check the dimensional drawing and send an enquiry.</li>
         </ol>
-        <p className="mt-7 border-l-2 border-orange pl-4 text-xs leading-6 text-muted">Blank catalog cells are not offered as grade options. Recommendations do not imply stock availability, guaranteed performance or delivery dates. Include your workpiece, holder and cutting conditions for confirmation.</p>
+        <p className="mt-7 border-l-2 border-orange pl-4 text-xs leading-6 text-muted">Blank catalog cells are not offered as grade options. Include your workpiece, holder and cutting conditions in your enquiry.</p>
       </div>
     </div>
     <InsertReferenceTables />

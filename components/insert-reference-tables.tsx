@@ -1,6 +1,6 @@
 import reference from "@/data/insert-reference.json";
 
-/** These are catalog references, never a source of selectable product grades. */
+/** These are source-catalog tables, never a source of selectable product grades. */
 export function InsertReferenceTables() {
   return <div className="mt-8 space-y-4">
     <details className="group border border-line bg-white">
