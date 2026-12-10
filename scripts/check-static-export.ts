@@ -54,7 +54,8 @@ const approvedSeries = selectApprovedCatalogueSeries(source as CatalogueSeries[]
 for (const range of catalogueRanges) {
   const page = `products/${range.id}/index.html`;
   assert.ok(inventory.has(page), `Missing range page: ${page}`);
-  const html = readFileSync(join(root, page), "utf8");
+  // React separates interpolated text with comments; compare the visible label.
+  const html = readFileSync(join(root, page), "utf8").replace(/<!--[\s\S]*?-->/g, "");
   const selected = approvedSeries.filter(series => series.category === range.id);
   for (const id of ["range-download", "range-enquiry"]) assert.ok(html.includes(`id="${id}"`), `${range.id}: missing ${id}`);
   assert.equal(html.includes('id="specifications"'), selected.length > 0, `${range.id}: model table must match reviewed series`);
