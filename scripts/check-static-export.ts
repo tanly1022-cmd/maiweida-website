@@ -1,7 +1,11 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join, relative, posix } from "node:path";
-import { catalogueIndex, catalogueRanges, catalogueUrl } from "../lib/catalogue";
+import { catalogueIndex, catalogueRanges, catalogueUrl, type CatalogueSeries } from "../lib/catalogue";
+import { selectApprovedCatalogueSeries } from "../lib/catalogue-image-policy";
+import source from "../data/catalogue-series.json";
+import approvals from "../data/catalogue-image-approvals.json";
+import { homeVideo } from "../lib/home-video";
 import { DEFAULT_SEO_TITLE } from "../lib/seo";
 
 const root = "out";
@@ -46,12 +50,25 @@ for (const file of files.filter(file => file.endsWith(".html"))) {
   assert.doesNotMatch(html, /YOUR_PHONE_NUMBER|Setup pending/, `Stale WhatsApp placeholder in ${page}`);
 }
 
+const approvedSeries = selectApprovedCatalogueSeries(source as CatalogueSeries[], approvals);
 for (const range of catalogueRanges) {
   const page = `products/${range.id}/index.html`;
   assert.ok(inventory.has(page), `Missing range page: ${page}`);
   const html = readFileSync(join(root, page), "utf8");
-  for (const id of ["specifications", "range-download", "range-enquiry"]) assert.ok(html.includes(`id="${id}"`), `${range.id}: missing ${id}`);
-  assert.match(html, /overflow-x-auto/);
+  const selected = approvedSeries.filter(series => series.category === range.id);
+  for (const id of ["range-download", "range-enquiry"]) assert.ok(html.includes(`id="${id}"`), `${range.id}: missing ${id}`);
+  assert.equal(html.includes('id="specifications"'), selected.length > 0, `${range.id}: model table must match reviewed series`);
+  if (selected.length) {
+    assert.match(html, /overflow-x-auto/);
+    for (const item of selected) {
+      assert.ok(html.includes(item.image), `${range.id}: missing reviewed series image ${item.code}`);
+      for (const model of item.models) assert.ok(html.includes(model.model), `${range.id}: missing model ${model.model}`);
+    }
+  } else {
+    assert.ok(html.includes('id="range-availability"'), `${range.id}: missing catalogue-only notice`);
+    assert.match(html, /No models currently listed/);
+    assert.ok(!html.includes('id="featured-series"'), `${range.id}: unexpected empty product grid`);
+  }
   assert.ok(html.includes(catalogueUrl(range)), `${range.id}: wrong book`);
   assert.ok(html.includes(`PDF · ${range.pages} pages`));
 }
@@ -66,9 +83,17 @@ assert.ok(home.includes(DEFAULT_SEO_TITLE.replaceAll("&", "&amp;")));
 const main = home.match(/<main\b[\s\S]*?<\/main>/)?.[0] ?? "";
 assert.equal((main.match(/<section\b/g) ?? []).length, 5, "Homepage must have exactly five sections");
 const hero = main.match(/<section[^>]*aria-labelledby="home-heading"[\s\S]*?<\/section>/)?.[0] ?? "";
-assert.match(hero, /Get a Quote/);
+assert.match(hero, /Send Enquiry/);
 assert.equal((hero.match(/<a\b/g) ?? []).length, 1);
-assert.doesNotMatch(hero, /<video|home-carousel/);
+assert.match(hero, /<a\b[^>]*href="\/contact\/"/);
+const video = hero.match(/<video\b[^>]*>/)?.[0];
+assert.ok(video, "Homepage hero video missing");
+assert.ok(video.includes(`src="${homeVideo.src}"`), "Wrong homepage video");
+assert.ok(video.includes(`poster="${homeVideo.poster}"`), "Homepage video poster missing");
+assert.match(video, /\bcontrols(?:="")?(?:\s|>)/);
+checkAsset(homeVideo.src, "index.html");
+checkAsset(homeVideo.poster, "index.html");
+assert.doesNotMatch(hero, /home-carousel|<iframe/);
 const downloads = home.match(/<section id="product-catalogs"[\s\S]*?<\/section>/)?.[0] ?? "";
 assert.equal((downloads.match(/ download(?:="")?/g) ?? []).length, 7);
 assert.doesNotMatch(downloads, /target="_blank"|drive.google/);
