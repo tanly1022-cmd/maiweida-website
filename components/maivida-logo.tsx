@@ -1,11 +1,11 @@
-export function MaividaLogo() {
+export function MaividaLogo({ compact = false }: { compact?: boolean }) {
   return (
     <svg
       className="brand-logo"
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 400 56"
-      width="100%"
-      height="100%"
+      viewBox={compact ? "0 0 190 56" : "0 0 400 56"}
+      width={compact ? 190 : 400}
+      height={56}
       role="img"
       aria-label="MAIVIDA Carbide Cutting Tools"
       focusable="false"
@@ -32,6 +32,7 @@ export function MaividaLogo() {
         </text>
       </g>
 
+      {!compact && <>
       <line x1="192" y1="12" x2="198" y2="44" stroke="#D1D5DB" strokeWidth="1.5" />
 
       <g transform="translate(208, 26)">
@@ -59,6 +60,7 @@ export function MaividaLogo() {
           PRECISION MACHINING // ISO
         </text>
       </g>
+      </>}
     </svg>
   );
 }

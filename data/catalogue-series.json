@@ -1,0 +1,325 @@
+[
+  {
+    "category": "holemaking",
+    "code": "UD20",
+    "name": "UD20 indexable U drills",
+    "description": "Compare the UD20 body dimensions and insert size before ordering.",
+    "image": "/images/series/ud20-indexable-u-drill.webp",
+    "pdfPage": 3,
+    "printedPages": "241-242",
+    "models": [
+      {
+        "model": "UD20.SP05.125.W20",
+        "dimensions": "D 12.5 / shank 20 / L1 26 / L 94 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "UD20.SP05.130.W20",
+        "dimensions": "D 13.0 / shank 20 / L1 26 / L 94 mm",
+        "material": "Confirm for selected insert"
+      }
+    ]
+  },
+  {
+    "category": "holemaking",
+    "code": "UD30",
+    "name": "UD30 indexable U drills",
+    "description": "Compare the UD30 body dimensions and insert size before ordering.",
+    "image": "/images/series/ud30-indexable-u-drill.webp",
+    "pdfPage": 4,
+    "printedPages": "243-244",
+    "models": [
+      {
+        "model": "UD30.SP05.125.W20",
+        "dimensions": "D 12.5 / shank 20 / L1 39 / L 107 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "UD30.SP05.130.W20",
+        "dimensions": "D 13.0 / shank 20 / L1 39 / L 107 mm",
+        "material": "Confirm for selected insert"
+      }
+    ]
+  },
+  {
+    "category": "holemaking",
+    "code": "UD40",
+    "name": "UD40 indexable U drills",
+    "description": "Compare the UD40 body dimensions and insert size before ordering.",
+    "image": "/images/series/ud40-indexable-u-drill.webp",
+    "pdfPage": 5,
+    "printedPages": "245-246",
+    "models": [
+      {
+        "model": "UD40.SP05.125.W20",
+        "dimensions": "D 12.5 / shank 20 / L1 52 / L 120 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "UD40.SP05.130.W20",
+        "dimensions": "D 13.0 / shank 20 / L1 52 / L 120 mm",
+        "material": "Confirm for selected insert"
+      }
+    ]
+  },
+  {
+    "category": "milling",
+    "code": "AF01",
+    "name": "AF01 face mills",
+    "description": "45-degree indexable face milling bodies; inserts selected separately.",
+    "image": "/images/series/af01-face-mill.webp",
+    "pdfPage": 7,
+    "printedPages": "113",
+    "models": [
+      {
+        "model": "AF01.12A22.050.04",
+        "dimensions": "D 50 / bore 22 / H 40 mm; 4 teeth",
+        "material": "P / M / K / N / S; grade-dependent"
+      },
+      {
+        "model": "AF01.12A22.063.05",
+        "dimensions": "D 63 / bore 22 / H 40 mm; 5 teeth",
+        "material": "P / M / K / N / S; grade-dependent"
+      },
+      {
+        "model": "AF01.12A27.080.06",
+        "dimensions": "D 80 / bore 27 / H 50 mm; 6 teeth",
+        "material": "P / M / K / N / S; grade-dependent"
+      }
+    ]
+  },
+  {
+    "category": "milling",
+    "code": "AF03",
+    "name": "AF03 face mills",
+    "description": "45-degree face mills with clamp-retained inserts. Compare the cutting diameter, mounting bore and tooth count.",
+    "image": "/images/series/af03-face-mill.webp",
+    "pdfPage": 8,
+    "printedPages": "116",
+    "models": [
+      {
+        "model": "AF03.12A27.080.04",
+        "dimensions": "D 80 / D1 103 / bore 27 / L 50 / ap 5.5 mm; 4 teeth",
+        "material": "P / M / K; grade-dependent"
+      },
+      {
+        "model": "AF03.12B32.100.05",
+        "dimensions": "D 100 / D1 122 / bore 32 / L 50 / ap 5.5 mm; 5 teeth",
+        "material": "P / M / K; grade-dependent"
+      },
+      {
+        "model": "AF03.12B40.125.06",
+        "dimensions": "D 125 / D1 147 / bore 40 / L 63 / ap 5.5 mm; 6 teeth",
+        "material": "P / M / K; grade-dependent"
+      }
+    ]
+  },
+  {
+    "category": "milling",
+    "code": "AF04",
+    "name": "AF04 face mills",
+    "description": "45-degree face mills with screw-retained inserts. Match the insert size and mounting bore to the cutter body.",
+    "image": "/images/series/af04-face-mill.webp",
+    "pdfPage": 9,
+    "printedPages": "118",
+    "models": [
+      {
+        "model": "AF04.07A27.080.05",
+        "dimensions": "D 80 / D1 91 / bore 27 / H 63 / ap 5 mm; 5 teeth",
+        "material": "P / M / K; grade-dependent"
+      },
+      {
+        "model": "AF04.07B32.100.06",
+        "dimensions": "D 100 / D1 111 / bore 32 / H 63 / ap 5 mm; 6 teeth",
+        "material": "P / M / K; grade-dependent"
+      },
+      {
+        "model": "AF04.07B40.125.08",
+        "dimensions": "D 125 / D1 136 / bore 40 / H 63 / ap 5 mm; 8 teeth",
+        "material": "P / M / K; grade-dependent"
+      }
+    ]
+  },
+  {
+    "category": "milling",
+    "code": "AF06",
+    "name": "AF06 face mills",
+    "description": "Face milling bodies for octagonal inserts. The selected ON08 models use the larger insert size; confirm the grade separately.",
+    "image": "/images/series/af06-octagonal-insert-face-mill.webp",
+    "pdfPage": 10,
+    "printedPages": "120",
+    "models": [
+      {
+        "model": "AF06.08A22.063.05",
+        "dimensions": "D 63 / bore 22 / H 40 / ap 5 mm; 5 teeth",
+        "material": "P / M / K; grade-dependent"
+      },
+      {
+        "model": "AF06.08B27.080.06",
+        "dimensions": "D 80 / bore 27 / H 50 / ap 5 mm; 6 teeth",
+        "material": "P / M / K; grade-dependent"
+      },
+      {
+        "model": "AF06.08B32.100.07",
+        "dimensions": "D 100 / bore 32 / H 50 / ap 5 mm; 7 teeth",
+        "material": "P / M / K; grade-dependent"
+      }
+    ]
+  },
+  {
+    "category": "turning",
+    "code": "MCLNR",
+    "name": "MCLNR/L external turning holders",
+    "description": "95-degree external turning holders. Confirm the insert size, shank dimensions and right- or left-hand version.",
+    "image": "/images/series/mclnr-external-turning-holder.webp",
+    "pdfPage": 5,
+    "printedPages": "09",
+    "models": [
+      {
+        "model": "MCLNR1616H12",
+        "dimensions": "a 16 / b 16 / L 100 / h 16 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "MCLNR2020K12",
+        "dimensions": "a 20 / b 20 / L 125 / h 20 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "MCLNR2525M12",
+        "dimensions": "a 25 / b 25 / L 150 / h 25 mm",
+        "material": "Confirm for selected insert"
+      }
+    ]
+  },
+  {
+    "category": "turning",
+    "code": "MCBNR",
+    "name": "MCBNR/L external turning holders",
+    "description": "75-degree external turning holders. Confirm the insert size, shank dimensions and right- or left-hand version.",
+    "image": "/images/series/mcbnr-external-turning-holder.webp",
+    "pdfPage": 5,
+    "printedPages": "09",
+    "models": [
+      {
+        "model": "MCBNR2020K12",
+        "dimensions": "a 20 / b 20 / L 125 / h 20 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "MCBNR2525M12",
+        "dimensions": "a 25 / b 25 / L 150 / h 25 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "MCBNR3232P12",
+        "dimensions": "a 32 / b 32 / L 170 / h 32 mm",
+        "material": "Confirm for selected insert"
+      }
+    ]
+  },
+  {
+    "category": "turning",
+    "code": "MCKNR",
+    "name": "MCKNR/L external turning holders",
+    "description": "75-degree external turning holders. Confirm the insert size, shank dimensions and right- or left-hand version.",
+    "image": "/images/series/mcknr-external-turning-holder.webp",
+    "pdfPage": 6,
+    "printedPages": "10",
+    "models": [
+      {
+        "model": "MCKNR2020K12",
+        "dimensions": "a 20 / b 20 / L 125 / h 20 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "MCKNR2525M12",
+        "dimensions": "a 25 / b 25 / L 150 / h 25 mm",
+        "material": "Confirm for selected insert"
+      }
+    ]
+  },
+  {
+    "category": "turning",
+    "code": "MDJNR",
+    "name": "MDJNR/L external turning holders",
+    "description": "93-degree external turning holders. Confirm the insert size, shank dimensions and right- or left-hand version.",
+    "image": "/images/series/mdjnr-external-turning-holder.webp",
+    "pdfPage": 6,
+    "printedPages": "10",
+    "models": [
+      {
+        "model": "MDJNR1616H11",
+        "dimensions": "a 16 / b 16 / L 100 / h 16 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "MDJNR2020K11",
+        "dimensions": "a 20 / b 20 / L 125 / h 20 mm",
+        "material": "Confirm for selected insert"
+      },
+      {
+        "model": "MDJNR2020K1506",
+        "dimensions": "a 20 / b 20 / L 125 / h 20 mm",
+        "material": "Confirm for selected insert"
+      }
+    ]
+  },
+  {
+    "category": "tool-system",
+    "code": "BT-ER",
+    "name": "BT-ER holders",
+    "description": "ER collet chucks for cylindrical-shank tools. Match the BT taper, collet size and gauge length to the machine.",
+    "image": "/images/series/bt-er-collet-chuck.webp",
+    "pdfPage": 3,
+    "printedPages": "280",
+    "models": [
+      {
+        "model": "BT30-ER16-70",
+        "dimensions": "D 28 / D1 31.75 mm; ER16 / L1 70",
+        "material": "Not workpiece-specific; match interface"
+      },
+      {
+        "model": "BT40-ER16-70",
+        "dimensions": "D 28 / D1 44.45 mm; ER16 / L1 70",
+        "material": "Not workpiece-specific; match interface"
+      },
+      {
+        "model": "BT40-ER32-70",
+        "dimensions": "D 50 / D1 44.45 mm; ER32 / L1 70",
+        "material": "Not workpiece-specific; match interface"
+      },
+      {
+        "model": "BT40-ER25-60",
+        "dimensions": "D 42 / D1 44.45 mm; ER25 / L1 60",
+        "material": "Not workpiece-specific; match interface"
+      }
+    ]
+  },
+  {
+    "category": "tool-system",
+    "code": "BT-FMB",
+    "name": "BT-FMB shell mill arbors",
+    "description": "Face-mill arbors with drive keys. Match the cutter bore and arbor projection; these are not ER collet chucks.",
+    "image": "/images/series/bt-fmb-shell-mill-arbor.webp",
+    "pdfPage": 10,
+    "printedPages": "294",
+    "models": [
+      {
+        "model": "BT40-FMB22-45",
+        "dimensions": "L1 45 / L2 18 / D 48 / d1 22 mm",
+        "material": "Not workpiece-specific; match interface"
+      },
+      {
+        "model": "BT40-FMB22-60",
+        "dimensions": "L1 60 / L2 18 / D 48 / d1 22 mm",
+        "material": "Not workpiece-specific; match interface"
+      },
+      {
+        "model": "BT40-FMB27-45",
+        "dimensions": "L1 45 / L2 20 / D 60 / d1 27 mm",
+        "material": "Not workpiece-specific; match interface"
+      }
+    ]
+  }
+]

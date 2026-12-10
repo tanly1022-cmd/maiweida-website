@@ -1,0 +1,34 @@
+{
+  "source": {
+    "fileName": "OEM_ODM_English_V4_Master.mp4",
+    "sha256": "b052d121cc83e4c4f00ae678f43a25772bcfde138979b965d17d72576f087832",
+    "bytes": 148906559,
+    "duration": 97.766667
+  },
+  "reviewedAlternative": {
+    "fileName": "OEM_ODM_English_V4_Share.mp4",
+    "sha256": "4cc86e14117f87342d75503fc31f9e2cd3505c491388477541c5770a677d6d76",
+    "bytes": 52416540,
+    "width": 1920,
+    "height": 996
+  },
+  "video": {
+    "path": "/media/maivida-oem-odm.mp4",
+    "sha256": "4de071ccba76b92c63c567413a8b9fd29d8aa4935bc4505b77ac69371f88c6b8",
+    "bytes": 17611387,
+    "width": 1280,
+    "height": 664,
+    "duration": 97.766667,
+    "videoCodec": "h264",
+    "audioCodec": "aac",
+    "fps": 30
+  },
+  "poster": {
+    "path": "/media/maivida-oem-odm-poster.webp",
+    "sha256": "cd0831bb6da82ae5b0ca438cc728d218167b43cd1a4762f0c1c1a7b91e6e3e5d",
+    "bytes": 23526,
+    "width": 1280,
+    "height": 664,
+    "sourceTime": 85.5
+  }
+}

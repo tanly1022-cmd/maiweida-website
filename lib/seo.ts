@@ -2,10 +2,11 @@ import type { Metadata, MetadataRoute } from "next";
 import type { Product } from "./catalog-core";
 import { absoluteUrl, site } from "./site";
 import { CATALOGS_PATH } from "./catalog-downloads";
-import { END_MILLS_PATH, endMillHeading, endMillSummary } from "./end-mill-catalog";
+import { endMillHeading, endMillSummary } from "./end-mill-catalog";
+import { catalogueRanges, rangePath } from "./catalogue";
 
-export const STATIC_PAGE_PATHS = ["/", "/products/", END_MILLS_PATH, CATALOGS_PATH, "/about/", "/industries/", "/contact/"] as const;
-export const DEFAULT_SEO_TITLE = "MAIVIDA | Indexable U Drills, CNC Toolholders & Specials Made to Drawing";
+export const STATIC_PAGE_PATHS = ["/", "/products/", ...catalogueRanges.map(range => rangePath(range.id)), CATALOGS_PATH, "/custom/", "/about/", "/industries/", "/contact/"] as const;
+export const DEFAULT_SEO_TITLE = "MAIVIDA | Solid Carbide Tools, U Drills & Custom Tooling";
 
 export function canonicalUrl(path: string): string {
   if (/[?#]/.test(path)) throw new Error("Canonical page paths must not contain query strings or fragments.");
@@ -51,15 +52,15 @@ export function productMetadata(product: Product): Metadata {
     product.specs.length ? product.specs.map(spec => `${spec.label} ${spec.value}${spec.unit ? ` ${spec.unit}` : ""}`).join("; ") + "." : undefined,
     product.isFamilyReference && product.sourcePage ? `Catalog page ${product.sourcePage}.` : undefined,
     product.isFamilyReference
-      ? "Catalog family reference. Explore sizes and configurations with Maivida Tech."
-      : "View catalog details and request a model-specific quote from Maivida Tech.",
+      ? "Catalog family reference. Explore sizes and configurations with Maivida."
+      : "View catalog details and request a model-specific quote from Maivida.",
   ].filter(Boolean).join(" ");
   return pageMetadata(title, description, productPath(product.id), product.image);
 }
 
-export function buildSitemapEntries(products: Pick<Product, "id">[]): MetadataRoute.Sitemap {
-  // No query-filter URLs, missing-product URLs, invented update dates or ranking hints.
-  const paths = new Set<string>([...STATIC_PAGE_PATHS, ...products.map(product => productPath(product.id))]);
+export function buildSitemapEntries(_legacyProducts?: Pick<Product, "id">[]): MetadataRoute.Sitemap {
+  // Series tables replace per-model pages. Historical data must not republish retired URLs.
+  const paths = new Set<string>(STATIC_PAGE_PATHS);
   return [...paths].map(path => ({ url: canonicalUrl(path) }));
 }
 

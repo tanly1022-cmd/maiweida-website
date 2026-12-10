@@ -58,17 +58,15 @@ test("legacy trust component keeps useful partner-workshop wording", () => {
   assert.doesNotMatch(html, /must be confirmed|No certification is implied/);
 });
 
-test("active homepage hero uses the supplied muted local video", () => {
+test("active homepage hero uses the supplied video with a poster and a single enquiry action", () => {
   const html = renderToStaticMarkup(createElement(HomeHero));
-  const lowerHtml = html.toLowerCase();
-  assert.match(html, /src="\/media\/maivida-15s\.mp4"/);
-  assert.match(html, /poster="\/media\/maivida-15s-poster\.jpg"/);
-  for (const attribute of ["autoplay", "muted", "loop", "playsinline", "preload=\"metadata\""]) assert.ok(lowerHtml.includes(attribute), attribute);
-  assert.doesNotMatch(html.match(/<video\b[^>]*>/)?.[0] ?? "", /controls/);
-  assert.match(html, /href="\/contact\/" class="home-carousel-cta"/);
-  assert.doesNotMatch(html, /local distributors|specials to drawing|break-anywhere/i);
-  for (const label of ["Three lines, nothing else", "Organised in Zhuzhou", "One person answers"]) assert.ok(html.includes(label));
-  assert.match(html, /Send a drawing/);
+  assert.match(html, /<video/);
+  assert.match(html, /src="\/media\/maivida-oem-odm.mp4"/);
+  assert.match(html, /poster="\/media\/maivida-oem-odm-poster.webp"/);
+  assert.match(html, /href="\/contact\/?"/);
+  assert.equal((html.match(/<a\b/g) ?? []).length, 1);
+  assert.match(html, /Send Enquiry/);
+  assert.doesNotMatch(html, /home-carousel|<button|<iframe/);
 });
 
 test("WhatsApp FAB is icon-only, accessible, circular and above hosting badges", () => {

@@ -5,3 +5,38 @@
 [build.environment]
   NODE_VERSION = "22"
   CIRCLE_NODE_TOTAL = "3"
+
+# The four retired brochures lived on external cloud storage, not this domain.
+# We cannot redirect those external URLs. All former on-site download paths
+# resolve to the current index; no retired PDFs remain in public/.
+[[redirects]]
+  from = "/downloads/*"
+  to = "/catalogue/Maivida_Catalogue_00_Index.pdf"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/catalogs"
+  to = "/catalogue/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/catalogs/*"
+  to = "/catalogue/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/solid-carbide-end-mills/*"
+  to = "/products/solid-carbide/"
+  status = 301
+  force = true
+
+# Existing files win: the six new range pages keep their own URLs.
+# Retired model URLs lead to the range index, rather than a hard 404.
+[[redirects]]
+  from = "/products/*"
+  to = "/products/"
+  status = 301
+  force = false

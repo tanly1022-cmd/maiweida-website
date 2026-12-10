@@ -1,17 +1,12 @@
 import { englishValue } from "./catalog-core";
 
 export const rfqFields = [
-  { name: "model", label: "Drawing or model", required: false, maxLength: 200, autoComplete: "off" },
-  { name: "material", label: "Workpiece material", required: false, maxLength: 200, autoComplete: "off" },
-  { name: "machineInterface", label: "Machine interface", required: false, maxLength: 200, autoComplete: "off" },
-  { name: "quantity", label: "Quantity", required: false, maxLength: 10, autoComplete: "off" },
-  { name: "deliveryDate", label: "Required delivery date", required: false, maxLength: 100, autoComplete: "off" },
-  { name: "name", label: "Name", required: true, maxLength: 100, autoComplete: "name" },
-  { name: "company", label: "Company", required: true, maxLength: 160, autoComplete: "organization" },
   { name: "email", label: "Email", required: true, maxLength: 254, autoComplete: "email" },
-  { name: "country", label: "Country", required: true, maxLength: 100, autoComplete: "country-name" },
-  { name: "message", label: "Message", required: true, maxLength: 5000, autoComplete: "off" },
+  { name: "message", label: "Your requirements", required: true, maxLength: 5000, autoComplete: "off" },
+  { name: "name", label: "Name / company", required: false, maxLength: 160, autoComplete: "name" },
 ] as const;
+
+export const rfqAttachmentHref = "mailto:sales@maivida.com?subject=Website%20enquiry%20attachment";
 
 export type RfqField = (typeof rfqFields)[number]["name"];
 export type RfqErrors = Partial<Record<RfqField, string>>;
@@ -20,14 +15,12 @@ export function validateRfq(values: Record<RfqField, string>): RfqErrors {
   const errors: RfqErrors = {};
   for (const field of rfqFields) {
     const value = values[field.name].trim();
-    if (field.required && !value) errors[field.name] = `Please enter your ${field.label.toLowerCase()}.`;
+    if (field.required && !value) errors[field.name] = field.name === "message"
+      ? "Please describe your requirements." : "Please enter your email address.";
     else if (value.length > field.maxLength) errors[field.name] = `Use ${field.maxLength} characters or fewer.`;
   }
   if (values.email.trim() && !errors.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) {
     errors.email = "Please enter a valid email address.";
-  }
-  if (values.quantity.trim() && !errors.quantity && !/^[1-9]\d*$/.test(values.quantity.trim())) {
-    errors.quantity = "Please enter a whole number greater than zero.";
   }
   return errors;
 }

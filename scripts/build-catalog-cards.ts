@@ -1,26 +1,21 @@
+// The historical script name is retained so the existing build command needs no change.
+// The current site exports six range tables, not the retired per-model JSON shards.
 import assert from "node:assert/strict";
-import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { normalizeCatalog, normalizeCategories } from "../lib/catalog-core";
-import { toPublicCard } from "../lib/catalog-public";
-import { createCatalogDelivery } from "../lib/catalog-delivery";
-
-const read = (name: string) => JSON.parse(readFileSync(join("data", name + ".json"), "utf8").replace(/^\uFEFF/, ""));
-const categories = normalizeCategories(read("categories"));
-const products = normalizeCatalog([...read("products"), ...read("end-mills"), ...read("mining-tools")], categories).map(product => ({
-  ...product, image: product.image && existsSync(join("public", product.image)) ? product.image : undefined,
-})).filter(product => !product.isFamilyReference || !!product.image);
-const { manifest, shards } = createCatalogDelivery(products.map(toPublicCard));
-const directory = join("public", "data");
-mkdirSync(directory, { recursive: true });
-const expected = new Set(shards.map((_, index) => `catalog-cards-${index + 1}.json`));
-// Only delete obsolete files owned by this generator; never touch other data.
-for (const name of readdirSync(directory)) if (/^catalog-cards-\d+\.json$/.test(name) && !expected.has(name)) unlinkSync(join(directory, name));
-const sizes = shards.map((shard, index) => {
-  const json = JSON.stringify(shard), bytes = Buffer.byteLength(json);
-  assert.ok(bytes < 100_000, `Catalog shard ${index + 1} exceeds 100 KB: ${bytes}`);
-  assert.doesNotMatch(json, /[\u3400-\u9fff]|"(?:description|specs|grades|drawing|pdf|sourcePage|needsReview|[^" ]*_zh)"/u);
-  writeFileSync(join(directory, `catalog-cards-${index + 1}.json`), json + "\n");
-  return { file: `catalog-cards-${index + 1}.json`, records: shard.cards.length, bytes: bytes + 1 };
-});
-console.log(JSON.stringify({ products: manifest.totalProducts, groups: manifest.totalGroups, shards: sizes }, null, 2));
+import { catalogueIndex, catalogueRanges, catalogueUrl, type CatalogueSeries } from "../lib/catalogue";
+const series = JSON.parse(readFileSync("data/catalogue-series.json", "utf8")) as CatalogueSeries[];
+for (const range of catalogueRanges) {
+  const selected = series.filter(item => item.category === range.id);
+  assert.ok(selected.length >= 3 && selected.length <= 5, `${range.id}: expected 3–5 featured series`);
+  for (const item of selected) {
+    assert.ok(existsSync(join("public", item.image)), `Missing series image: ${item.image}`);
+    assert.ok(item.models.length > 0, `Missing model rows: ${item.code}`);
+  }
+}
+for (const url of [catalogueIndex.url, ...catalogueRanges.map(catalogueUrl)]) {
+  const file = join("public", url);
+  assert.ok(existsSync(file), `Missing catalogue: ${url}`);
+  assert.ok(statSync(file).size < 100_000_000, `Catalogue exceeds repository file limit: ${url}`);
+}
+console.log(`Catalogue assets ready: six ranges, ${series.length} featured series, seven PDFs. No legacy shards generated.`);

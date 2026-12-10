@@ -7,15 +7,14 @@ import { faqs, site } from "../lib/site";
 import { normalizeCatalog, normalizeCategories } from "../lib/catalog-core";
 
 const read = (file: string) => readFileSync(file, "utf8");
-test("three lines and four About paragraphs retain the final drawing-led positioning", () => {
-  assert.equal(productLines.length, 3);
+test("three homepage priorities and About copy follow the six-book brief", () => {
+  assert.deepEqual(productLines.map(line => line.title), ["Solid Carbide End Mills & Drills", "U-Drills (Indexable)", "Custom Tooling"]);
   assert.equal(aboutParagraphs.length, 4);
-  assert.match(aboutParagraphs[1], /no plant overhead/);
-  assert.match(aboutParagraphs[2], /specials made to drawing/);
+  assert.match(aboutParagraphs[0], /Maivida Cutting Tools Co., Ltd/);
+  assert.match(aboutParagraphs[1], /six catalogues/);
   assert.equal(faqs.length, 7);
   const copy = [...aboutParagraphs, site.description, ...faqs.map(faq => faq.answer), read("app/page.tsx"), read("components/footer.tsx")].join(" ");
-  assert.doesNotMatch(copy, /specials to drawing|FOB Shanghai|FOB Ningbo|30% deposit|balance against copy of B\/L|high quality|competitive price|we are committed to/i);
-  assert.doesNotMatch(read("components/footer.tsx"), /www\.maivida\.com/);
+  assert.doesNotMatch(copy, /Maivida Tech|Three lines, nothing else|world-class|leading manufacturer|one-stop solution/i);
 });
 test("featured real models match the explicit drilling and tooling categories", () => {
   const categories = normalizeCategories(JSON.parse(read("data/categories.json")));
@@ -40,7 +39,7 @@ test("supplied portraits are byte-exact and placeholders are removed", () => {
   assert.match(about, /kian-zhuzhou\.webp/);
   assert.match(about, /Kian, founder/);
   assert.doesNotMatch(about, /Team portrait to follow|border-dashed|our team|our factory/);
-  assert.match(read("app/page.tsx"), /kian-zhuzhou-square\.webp/);
+  assert.doesNotMatch(read("app/page.tsx"), /kian-zhuzhou-square\.webp/);
 });
 test("non-exempt banner provenance uses supplied material, not the reference site", () => {
   const sources = JSON.parse(read("data/end-mill-image-sources.json"));
@@ -49,6 +48,5 @@ test("non-exempt banner provenance uses supplied material, not the reference sit
   assert.doesNotMatch(JSON.stringify([sources.homepageImage, ...sources.carouselImages]), /sundi/i);
   assert.doesNotMatch(read("app/page.tsx"), /HeroCarousel|id="industries"/);
   assert.match(read("app/page.tsx"), /<HomeHero \/>/);
-  assert.ok(read("app/page.tsx").indexOf('id="terms"') < read("app/page.tsx").indexOf('id="how-to-start"'));
-  assert.ok(read("app/page.tsx").indexOf('id="how-to-start"') < read("app/page.tsx").indexOf('id="featured-models"'));
+  assert.ok(read("app/page.tsx").indexOf('id="product-lines"') < read("app/page.tsx").indexOf('id="why-maivida"'));
 });

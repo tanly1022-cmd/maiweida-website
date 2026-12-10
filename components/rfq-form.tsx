@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { rfqFields, validateRfq, type RfqErrors, type RfqField } from "@/lib/rfq";
+import { rfqAttachmentHref, rfqFields, rfqModel, validateRfq, type RfqErrors, type RfqField } from "@/lib/rfq";
 import { Arrow } from "./ui";
 import { Icon } from "./icon";
 
@@ -16,12 +16,13 @@ export function RfqForm({ initialModel = "" }: { initialModel?: string }) {
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
   const successRef = useRef<HTMLHeadingElement>(null);
-  const nameRef = useRef<HTMLInputElement>(null);
+  const emailRef = useRef<HTMLInputElement>(null);
   const hasSubmitted = useRef(false);
+  const model = rfqModel(initialModel);
 
   useEffect(() => {
     if (complete) successRef.current?.focus();
-    else if (hasSubmitted.current) nameRef.current?.focus();
+    else if (hasSubmitted.current) emailRef.current?.focus();
   }, [complete]);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -30,7 +31,7 @@ export function RfqForm({ initialModel = "" }: { initialModel?: string }) {
 
     const form = event.currentTarget;
     const data = new FormData(form);
-    const values = Object.fromEntries(rfqFields.map(field => [field.name, String(data.get(field.name) ?? "")])) as Record<RfqField, string>;
+    const values = Object.fromEntries(rfqFields.map(field => [field.name, String(data.get(field.name) ?? "").trim()])) as Record<RfqField, string>;
     const nextErrors = validateRfq(values);
     setErrors(nextErrors);
     setSubmitError("");
@@ -40,6 +41,7 @@ export function RfqForm({ initialModel = "" }: { initialModel?: string }) {
       return;
     }
 
+    for (const field of rfqFields) data.set(field.name, values[field.name]);
     setSubmitting(true);
     try {
       const response = await fetch(FORMSPREE_ENDPOINT, {
@@ -74,27 +76,28 @@ export function RfqForm({ initialModel = "" }: { initialModel?: string }) {
 
   return (
     <form action={FORMSPREE_ENDPOINT} method="POST" onSubmit={submit} aria-labelledby="rfq-form-title" aria-describedby="rfq-required-note">
-      <h2 id="rfq-form-title" className="text-2xl">Your enquiry details</h2>
-      <p id="rfq-required-note" className="mb-6 mt-3 text-sm leading-6 text-muted">Start with a drawing reference or model. Fields marked * are required. To attach a drawing, <a href="mailto:sales@maivida.com?subject=Tooling%20drawing%20enquiry" className="underline underline-offset-4">email it to us</a>.</p>
+      <h2 id="rfq-form-title" className="text-2xl">Send an enquiry</h2>
+      <p id="rfq-required-note" className="mb-6 mt-3 text-sm leading-6 text-muted">Only your email and a short description are required (*).</p>
       <noscript><p className="mb-6 text-sm">JavaScript is required for inline validation and confirmation. The form will still submit to Formspree.</p></noscript>
       {Object.keys(errors).length > 0 && <p role="alert" className="mb-6 text-sm text-steel">Please check the highlighted fields below.</p>}
       {submitError && <p role="alert" className="mb-6 border border-orange p-4 text-sm leading-6 text-steel">{submitError}</p>}
       <input type="hidden" name="_subject" value="MAIVIDA website RFQ enquiry" />
-      <fieldset className="grid min-w-0 gap-x-6 gap-y-6 sm:grid-cols-2">
-        <legend className="sr-only">Contact and product information</legend>
+      <fieldset disabled={submitting} className="grid min-w-0 gap-5">
+        <legend className="sr-only">Your email and requirements</legend>
         {rfqFields.map(field => {
           const error = errors[field.name];
           const id = `rfq-${field.name}`;
           const shared = { id, name: field.name, required: field.required, maxLength: field.maxLength, autoComplete: field.autoComplete, className: "input", "aria-invalid": error ? true as const : undefined, "aria-describedby": error ? `${id}-error` : undefined };
-          return <div key={field.name} className={field.name === "message" || field.name === "model" ? "sm:col-span-2" : "min-w-0"}>
-            <label htmlFor={id} className="field-label">{field.label}{field.required && <span aria-hidden="true"> *</span>}</label>
-            {field.name === "message" ? <textarea {...shared} rows={6} className="input resize-y" placeholder="Describe the workpiece, machining operation, and any requirements." /> : <input {...shared} ref={field.name === "name" ? nameRef : undefined} type={field.name === "email" ? "email" : "text"} inputMode={field.name === "quantity" ? "numeric" : undefined} defaultValue={field.name === "model" ? initialModel : undefined} placeholder={field.name === "model" ? "Drawing reference or catalog model, if known" : field.name === "quantity" ? "e.g. 10" : field.name === "material" ? "e.g. 42CrMo4 steel" : field.name === "machineInterface" ? "e.g. BT40 / HSK-A63" : field.name === "deliveryDate" ? "Date or target week" : undefined} />}
+          return <div key={field.name} className="min-w-0">
+            <label htmlFor={id} className="field-label">{field.label}{field.required ? <span aria-hidden="true"> *</span> : <span className="font-normal text-muted"> (optional)</span>}</label>
+            {field.name === "message" ? <textarea {...shared} rows={5} className="input resize-y" defaultValue={model ? `Model / reference: ${model}\n\n` : ""} placeholder="Tell us which tool you need or describe your application." /> : <input {...shared} ref={field.name === "email" ? emailRef : undefined} type={field.name === "email" ? "email" : "text"} placeholder={field.name === "email" ? "you@company.com" : "Your name or company, if you wish"} />}
             {error && <p id={`${id}-error`} className="field-error">{error}</p>}
           </div>;
         })}
-        <div className="border-t border-line pt-7 sm:col-span-2">
-          <button type="submit" disabled={submitting} className="button button-dark w-full sm:w-auto"><span className="inline-flex items-center gap-2"><Icon name="quote" />{submitting ? "Sending..." : "Submit enquiry"}</span> <Arrow /></button>
-          <p className="mt-4 text-xs leading-6 text-muted">Your enquiry is submitted through Formspree to the configured MAIVIDA sales inbox.</p>
+        <p className="text-sm leading-6 text-muted">Attachment (optional): <a href={rfqAttachmentHref} className="inline-flex min-h-11 items-center underline underline-offset-4">email a drawing or file</a>. Files are sent separately by email.</p>
+        <div className="border-t border-line pt-6">
+          <button type="submit" disabled={submitting} className="button button-dark w-full sm:w-auto"><span className="inline-flex items-center gap-2"><Icon name="quote" />{submitting ? "Sending..." : "Send Enquiry"}</span> <Arrow /></button>
+          <p className="mt-3 text-xs leading-6 text-muted">We will reply to the email address you provide.</p>
         </div>
       </fieldset>
     </form>

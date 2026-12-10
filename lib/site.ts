@@ -2,9 +2,9 @@ import { resolveSiteOrigin } from "./site-origin";
 
 export const site = {
   name: "MAIVIDA",
-  company: "Maivida Tech Co., Ltd.",
+  company: "Maivida Cutting Tools Co., Ltd.",
   address: "Building 6, Guanshen Intelligent Manufacturing Technology Equipment City, Zhuzhou, Hunan, China",
-  description: "Maivida Tech supplies indexable U drills, CNC toolholders including damped boring bars, and specials made to drawing. Production organised through partner workshops in Zhuzhou, China.",
+  description: "Solid carbide end mills and drills, indexable U drills and custom tooling from Zhuzhou, China. Compare six MAIVIDA catalogue ranges and send your specification for a quote.",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "sales@maivida.com",
 };
 // Keep one production origin even when the environment variable was not set.
@@ -27,8 +27,8 @@ export const faqs = [
   { question: "How do I request a quotation?", answer: "Email your drawing or model to sales@maivida.com, or use the enquiry form. Include the quantity, workpiece material, machine interface and delivery destination so we can prepare a quotation and lead time." },
   { question: "Can I enquire if I do not have a model number?", answer: "Yes. Send a drawing or describe the machining operation and machine connection. We will first tell you whether the job fits our supply network." },
   { question: "Can you supply specials made to drawing?", answer: "Yes. We organise production with partner workshops in Zhuzhou. Share the drawing, critical dimensions, tolerances and quantity; we review the job before discussing price." },
-  { question: "Where can I find product drawings or an English PDF?", answer: "Open Catalogs to read or download the product brochures. For a model drawing or a specific English document, email us the model code and the file you need." },
-  { question: "What is the minimum order?", answer: "10 pcs per standard model, and one piece if you want to test a grade or geometry before committing. Trial orders ship from the same workshops as bulk orders." },
-  { question: "How long does a quotation and a delivery take?", answer: "A drawing gets a fit / no-fit answer within 2 working days. Standard models ship in 15-25 days after confirmation; specials depend on the drawing and are quoted with a fixed date." },
+  { question: "Where can I find product drawings or an English PDF?", answer: "Open the Catalogue Centre to download the index and six product books. For a model drawing or a specific English document, email us the model code and the file you need." },
+  { question: "What is the minimum order?", answer: "Small trial quantities are welcome. The minimum depends on the model, grade and whether custom production is needed; confirm it with your enquiry." },
+  { question: "How long does a quotation and a delivery take?", answer: "We aim to reply within 24 hours. A custom quotation may need more technical details first. Stock status, production time and the delivery basis are confirmed on the quotation." },
   { question: "How do payment and shipping work?", answer: "Shipping is quoted against your forwarder and destination - FOB, CIF or DDP, whichever suits the order. Payment terms are written on the quotation and fixed before the order. Trial orders are welcome." },
 ];

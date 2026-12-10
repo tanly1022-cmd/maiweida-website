@@ -1,0 +1,246 @@
+[
+  {
+    "series": "UD20",
+    "image": "/images/series/ud20-indexable-u-drill.webp",
+    "sha256": "099a2bd49b4f9e9bab97d8981bdbd328daf261d2d99b5267ec08a3ed422cacfa",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "UD20.SP05.125.W20",
+      "UD20.SP05.130.W20"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "UD30",
+    "image": "/images/series/ud30-indexable-u-drill.webp",
+    "sha256": "4f6372126b53fc36dbd6923f007e7b846dde36ddf078b6f0496cdc52031a4ef0",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "UD30.SP05.125.W20",
+      "UD30.SP05.130.W20"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "UD40",
+    "image": "/images/series/ud40-indexable-u-drill.webp",
+    "sha256": "1ab4cd70d6fd415d034156f5c1f0aa0f714ebde6c7b919812f23c72c3acfc7c9",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "UD40.SP05.125.W20",
+      "UD40.SP05.130.W20"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "AF01",
+    "image": "/images/series/af01-face-mill.webp",
+    "sha256": "dd045b9c488a299d87580fb7d0be57b6098f0ee0a3a10352dc0d989de22b1a4d",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "AF01.12A22.050.04",
+      "AF01.12A22.063.05",
+      "AF01.12A27.080.06"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "AF03",
+    "image": "/images/series/af03-face-mill.webp",
+    "sha256": "95088371444167602aa49b894bd872ba9b5f9cfedeb5a020b1be33064bae499b",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "AF03.12A27.080.04",
+      "AF03.12B32.100.05",
+      "AF03.12B40.125.06"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "AF04",
+    "image": "/images/series/af04-face-mill.webp",
+    "sha256": "46d8eca66605400e01300996e021ece06f82de7a79db0b27c07fca34d53a2505",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "AF04.07A27.080.05",
+      "AF04.07B32.100.06",
+      "AF04.07B40.125.08"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "AF06",
+    "image": "/images/series/af06-octagonal-insert-face-mill.webp",
+    "sha256": "820ff548e9e8c688603df03f580140837c92eee75441cd7eba832a29bb689a10",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "AF06.08A22.063.05",
+      "AF06.08B27.080.06",
+      "AF06.08B32.100.07"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "MCLNR",
+    "image": "/images/series/mclnr-external-turning-holder.webp",
+    "sha256": "9df3fbcafde81a51dc389fca339ad9a767c4a6fda5e2751e58cb1437db9a9ecf",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "MCLNR1616H12",
+      "MCLNR2020K12",
+      "MCLNR2525M12"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "MCBNR",
+    "image": "/images/series/mcbnr-external-turning-holder.webp",
+    "sha256": "64dc4d2806284701a3d891eeddae4709c1de444cc007c12dbf910b393eeb0ff6",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "MCBNR2020K12",
+      "MCBNR2525M12",
+      "MCBNR3232P12"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "MCKNR",
+    "image": "/images/series/mcknr-external-turning-holder.webp",
+    "sha256": "97bbb4af246b033121943f3ab8ef4c5914e9af18f013d7a64cf1678682655090",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "MCKNR2020K12",
+      "MCKNR2525M12"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "MDJNR",
+    "image": "/images/series/mdjnr-external-turning-holder.webp",
+    "sha256": "0ab6aaa9474b7c858606de2488baca42b099033186fe36d1b339c0c7be388ed0",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "MDJNR1616H11",
+      "MDJNR2020K11",
+      "MDJNR2020K1506"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "BT-ER",
+    "image": "/images/series/bt-er-collet-chuck.webp",
+    "sha256": "6a84649f90a3074d5d87eb515810e54d12a811335b4a5c62598419f9a423ce44",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "BT30-ER16-70",
+      "BT40-ER16-70",
+      "BT40-ER32-70",
+      "BT40-ER25-60"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  },
+  {
+    "series": "BT-FMB",
+    "image": "/images/series/bt-fmb-shell-mill-arbor.webp",
+    "sha256": "0ea269ae88f342a7089895846c2501ccf258708a03f2c7fa939ba488aa5e5bf4",
+    "width": 800,
+    "height": 600,
+    "approvedModels": [
+      "BT40-FMB22-45",
+      "BT40-FMB22-60",
+      "BT40-FMB27-45"
+    ],
+    "quality": {
+      "clear": true,
+      "watermarkFree": true,
+      "completeContour": true,
+      "consistentFraming": true,
+      "matchingSeries": true
+    }
+  }
+]

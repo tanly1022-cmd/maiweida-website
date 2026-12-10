@@ -1,0 +1,28 @@
+import Image from "next/image";
+import Link from "next/link";
+import { catalogueEnquiryHref, catalogueRows, catalogueUrl, rangePath, type CatalogueRange } from "@/lib/catalogue";
+import { getCatalogueSeries } from "@/lib/catalogue-data";
+import { absoluteUrl } from "@/lib/site";
+import { jsonLdString } from "@/lib/catalog-core";
+import { CatalogueSpecifications } from "./catalogue-specifications";
+import { Arrow, Breadcrumbs, Container, Eyebrow } from "./ui";
+
+export function CatalogueRangePage({ range }: { range: CatalogueRange }) {
+  const series = getCatalogueSeries(range.id);
+  const hasSeries = series.length > 0;
+  const seriesColumns = series.length === 5 ? "lg:grid-cols-3 xl:grid-cols-5"
+    : series.length === 3 ? "lg:grid-cols-3"
+    : series.length === 2 ? "lg:grid-cols-2" : "lg:grid-cols-4";
+  const schema = { "@context": "https://schema.org", "@type": "CollectionPage", name: range.heading, description: range.description, url: absoluteUrl(rangePath(range.id)), mainEntity: { "@type": "ItemList", itemListElement: series.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.code + " - " + item.name })) } };
+  return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(schema) }} />
+    <Container><Breadcrumbs items={[{ label: "Products", href: "/products/" }, { label: range.title }]} /></Container>
+    <section className="border-b border-line bg-paper"><Container className="py-12 md:py-16"><Eyebrow>Catalogue {range.number} / {range.pages} PDF pages</Eyebrow><h1 className="mt-5 max-w-4xl text-4xl md:text-5xl">{range.heading}</h1><p lang="zh-CN" className="mt-3 text-lg text-muted">{range.chinese}</p><p className="mt-6 max-w-3xl text-base leading-8 text-muted">{hasSeries ? range.positioning : "Browse the catalogue range or contact us with your model code and application. No individual models are currently listed on this page."}</p></Container></section>
+    {hasSeries ? <>
+    <section aria-labelledby="featured-series" className="section-space"><Container><Eyebrow>Start with a series</Eyebrow><h2 id="featured-series" className="mt-4 text-3xl">Featured series</h2><div className={`mt-8 grid gap-5 sm:grid-cols-2 ${seriesColumns}`}>{series.map(item => <article key={item.code} className="flex min-w-0 flex-col border border-line bg-white"><div className="flex aspect-[4/3] items-center justify-center border-b border-line p-5"><Image src={item.image} alt={`${item.code} ${item.name} - series reference image`} width={800} height={600} unoptimized loading="lazy" className="h-full w-full object-contain" /></div><div className="flex flex-1 flex-col p-5"><p className="font-mono text-xs text-muted">{item.code}</p><h3 className="mt-3 text-lg">{item.name}</h3><p className="mt-3 flex-1 text-sm leading-6 text-muted">{item.description}</p><a href="#specifications" className="mt-5 inline-flex min-h-11 items-center justify-between gap-3 border-t border-line pt-3 text-xs font-semibold">View model table <Arrow /></a></div></article>)}</div><p className="mt-4 text-xs leading-6 text-muted">Images identify a product series, not every model, size or grade. The photographed model may differ from the selected table rows. Use the table and source drawing for exact dimensions; confirm the insert and connection before ordering.</p></Container></section>
+    <section id="specifications" aria-labelledby="specifications-heading" className="scroll-mt-6 border-y border-line py-12 md:py-16"><Container><Eyebrow>Compare models</Eyebrow><h2 id="specifications-heading" className="mt-4 text-3xl">Specifications</h2><CatalogueSpecifications rows={catalogueRows(series)} category={range.title} /></Container></section>
+    </> : <section aria-labelledby="range-availability" className="section-space"><Container><Eyebrow>Catalogue reference</Eyebrow><h2 id="range-availability" className="mt-4 text-3xl">No models currently listed</h2><p className="mt-4 max-w-2xl text-sm leading-7 text-muted">For an enquiry, send the catalogue model code or your drawing, workpiece material and required quantity.</p></Container></section>}
+    <section id="range-download" className="border-b border-line bg-paper"><Container className="flex flex-col justify-between gap-6 py-10 md:flex-row md:items-center"><div><Eyebrow>Book {range.number}</Eyebrow><h2 className="mt-4 text-2xl">The full {range.title.toLowerCase()} range.</h2><p className="mt-3 text-sm leading-6 text-muted">{range.pages} PDF pages{range.contentPages !== range.pages ? ` / ${range.contentPages} content pages plus cover and contact page` : ""}. Includes the complete model tables and reference drawings.</p></div><a href={catalogueUrl(range)} download className="button button-dark shrink-0">Download Catalogue (PDF · {range.pages} pages)<Arrow diagonal /></a></Container></section>
+    <section id="range-enquiry" className="section-space"><Container className="flex flex-col justify-between gap-7 md:flex-row md:items-center"><div><Eyebrow>{range.title} enquiry</Eyebrow><h2 className="mt-4 text-3xl">{hasSeries ? "Found a series that fits?" : "Ask about this range"}</h2><p className="mt-4 max-w-2xl text-sm leading-7 text-muted">Send the model, workpiece material, quantity and machine details. For a different size or geometry, attach your drawing.</p></div><a href={catalogueEnquiryHref(range.title)} className="button button-dark shrink-0">Send enquiry <Arrow /></a></Container><Container className="mt-8"><Link href="/products/" className="inline-flex min-h-11 items-center text-xs underline underline-offset-4">Back to all six ranges</Link></Container></section>
+  </>;
+}

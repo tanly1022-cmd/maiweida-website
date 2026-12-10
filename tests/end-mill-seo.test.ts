@@ -27,7 +27,7 @@ test("end mill collection exposes all catalog series and four real families with
     assert.ok(html.includes(`src="${product.image}"`), product.id);
   }
   assert.doesNotMatch(html, /unrelated-holder|source_reference|sha256|sourcePdfPage/);
-  assert.match(html, /href="\/catalogs\/?"/);
+  assert.match(html, /href="\/catalogue\/?"/);
   assert.match(html, /href="\/contact\/?"/);
 });
 
@@ -61,9 +61,10 @@ test("end mill summaries handle a single dimension and absent series without inv
   assert.equal(endMillSummary({ ...single, endMill: { ...single.endMill, variants: [] } }), undefined);
 });
 
-test("end mill landing page is included once in the canonical sitemap alongside existing product URLs", () => {
+test("new solid carbide range replaces legacy landing and model routes in the sitemap", () => {
   const urls = buildSitemapEntries(products).map(entry => entry.url);
-  assert.equal(urls.filter(url => url === canonicalUrl(END_MILLS_PATH)).length, 1);
-  for (const product of products) assert.ok(urls.includes(canonicalUrl(productPath(product.id))));
+  assert.equal(urls.filter(url => url === canonicalUrl("/products/solid-carbide/")).length, 1);
+  assert.equal(urls.includes(canonicalUrl(END_MILLS_PATH)), false);
+  for (const product of products) assert.equal(urls.includes(canonicalUrl(productPath(product.id))), false);
   assert.ok(urls.every(url => !new URL(url).search && !new URL(url).hash));
 });

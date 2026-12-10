@@ -53,9 +53,9 @@ test("family references remain qualified as references, not verified SKUs", () =
   assert.match(metadata.description!, /Catalog family reference/);
   assert.match(metadata.description!, /Explore sizes and configurations/);
 });
-test("sitemap includes exactly the public static pages and supplied product routes", () => {
+test("sitemap includes current range pages and ignores retired model routes", () => {
   const entries=buildSitemapEntries([sample,{id:sample.id},{id:"another-model"}]);
-  assert.equal(entries.length,STATIC_PAGE_PATHS.length+2);
+  assert.equal(entries.length,STATIC_PAGE_PATHS.length);
   assert.equal(new Set(entries.map(e=>e.url)).size,entries.length);
   for(const entry of entries){
     const url=new URL(entry.url);
@@ -76,13 +76,13 @@ test("raw verification parser accepts tokens but rejects HTML tags", () => {
   assert.equal(googleVerification(" abc_DEF-123 "),"abc_DEF-123");
   assert.throws(()=>googleVerification('<meta name="google-site-verification" content="abc" />'));
 });
-test("metadata route handlers are explicitly static and use the actual exported catalog", () => {
+test("metadata route handlers are explicitly static and use the range page inventory", () => {
   const robots=readFileSync("app/robots.ts","utf8"), sitemap=readFileSync("app/sitemap.ts","utf8");
   for(const source of [robots,sitemap]) assert.match(source,/dynamic = "force-static"/);
   assert.match(robots,/userAgent: "\*", allow: "\/"/);
   assert.match(robots,/absoluteUrl\("\/sitemap\.xml"\)/);
-  assert.match(sitemap,/import \{ products \} from "@\/lib\/catalog"/);
-  assert.match(sitemap,/buildSitemapEntries\(products\)/);
+  assert.doesNotMatch(sitemap,/import \{ products \}/);
+  assert.match(sitemap,/buildSitemapEntries\(\)/);
 });
 
 test("site uses the owner-supplied public token by default, with a validated environment override", () => {

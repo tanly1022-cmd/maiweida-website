@@ -40,23 +40,19 @@ test("filters never combine diameter, flute count or model from different rows",
   assert.equal(filterEndMillSeries([product], { diameter: "10", flutes: "4", query: "second" }).length, 1);
 });
 
-test("four catalog resources retain reading links, matching download IDs and the legacy section anchor", () => {
-  assert.equal(productCatalogs.length, 4);
+test("six local catalogue resources replace cloud links and retain the section anchor", () => {
+  assert.equal(productCatalogs.length, 6);
   const html = renderToStaticMarkup(createElement(CatalogDownloads));
   assert.match(html, /id="product-catalogs"/);
+  assert.equal((html.match(/ download=""/g) ?? []).length, 7);
+  assert.doesNotMatch(html, /target="_blank"|drive.google.com/);
   for (const catalog of productCatalogs) {
-    const url = new URL(catalog.url), download = catalogDownloadUrl(catalog.url);
-    assert.equal(url.protocol, "https:");
-    assert.ok(html.includes(catalog.title.replaceAll("&", "&amp;")));
-    assert.ok(html.includes(`href="${catalog.url.replaceAll("&", "&amp;")}"`));
-    if (url.hostname === "drive.google.com") {
-      assert.ok(download);
-      assert.equal(new URL(download).searchParams.get("id"), url.pathname.split("/")[3]);
-    }
+    assert.ok(catalog.url.startsWith("/catalogue/Maivida_Catalogue_"));
+    assert.equal(catalogDownloadUrl(catalog.url), catalog.url);
+    assert.ok(html.includes(`href="${catalog.url}"`));
   }
-  assert.equal(catalogDownloadUrl("https://example.com/catalog.pdf"), "https://example.com/catalog.pdf");
-  assert.equal(catalogDownloadUrl("https://example.com/catalog"), undefined);
-  assert.equal(catalogDownloadUrl("https://example.com/file/d/unrelated/view"), undefined);
+  assert.equal(catalogDownloadUrl("https://example.com/catalog.pdf"), undefined);
+  assert.equal(catalogDownloadUrl("/catalogue/retired.pdf"), undefined);
   const urls = buildSitemapEntries(products).map(entry => entry.url);
   assert.equal(urls.filter(url => url === canonicalUrl(CATALOGS_PATH)).length, 1);
 });
@@ -68,6 +64,6 @@ test("related series stay in the selected geometry, preserve distinct series and
       const expected = candidate.id !== product.id && candidate.categoryId === product.categoryId;
       assert.equal(html.includes(`href="/products/${candidate.id}/"`) || html.includes(`href="/products/${candidate.id}"`), expected, candidate.id);
     }
-    assert.match(html, /href="\/catalogs\/?"/);
+    assert.match(html, /href="\/catalogue\/?"/);
   }
 });

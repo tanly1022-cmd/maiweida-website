@@ -118,10 +118,6 @@ button:disabled { cursor: not-allowed; opacity: .65; }
   .home-carousel-actions-pair { margin-top: 16px; }
 }
 @media (max-width: 767px) {
-  .site-header > div:first-child > .shell { padding-block: 4px; }
-  .site-header > div:first-child address { font-size: 11px; line-height: 20px; column-gap: 14px; row-gap: 0; }
-  .site-header > div:first-child address a { min-height: 32px; }
-  .site-header > div:nth-child(2) { min-height: 72px; }
   .home-carousel-stage { height: max(560px, calc(100svh - var(--home-header-height, 147px))); }
   .home-carousel-slide { display: flex; flex-direction: column; justify-content: center; padding: 16px 0 62px; }
   .home-carousel-media { order: 1; width: 100%; padding: 0 10px; }
@@ -161,7 +157,7 @@ details.faq summary::-webkit-details-marker { display: none; }
 details.faq summary::after { content: "+"; font-size: 22px; color: #59616B; font-weight: 400; }
 details.faq[open] summary::after { content: "−"; }
 .process-number { display: flex; width: 38px; height: 38px; align-items: center; justify-content: center; border: 1px solid #A8B0B8; font-size: 11px; color: #59616B; }
-@media (max-width: 639px) { .shell { width: calc(100% - 2rem); } .section-space { padding-block: 3.5rem; } .brand-logo { width: min(270px, 100%); height: 40px; } }
+@media (max-width: 639px) { .shell { width: calc(100% - 2rem); } .section-space { padding-block: 3.5rem; } .brand-logo { width: min(270px, 100%); height: 40px; } .site-header .brand-logo { width: auto; max-width: 100%; height: 48px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }
 
 /* Catalog navigation uses separate filter links and keyboard-operable toggles. */

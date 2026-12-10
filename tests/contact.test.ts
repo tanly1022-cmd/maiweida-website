@@ -6,6 +6,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { ContactLinks } from "../components/contact-links";
 import { Footer } from "../components/footer";
 import { site } from "../lib/site";
+import { SocialLinks } from "../components/social-links";
 
 function withWhatsApp(value: string | undefined, run: () => void) {
   const previous = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
@@ -21,7 +22,7 @@ function withWhatsApp(value: string | undefined, run: () => void) {
 
 test("business email is visible by default and seller identity is consistent", () => {
   assert.equal(site.email, process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "sales@maivida.com");
-  assert.equal(site.company, "Maivida Tech Co., Ltd.");
+  assert.equal(site.company, "Maivida Cutting Tools Co., Ltd.");
   assert.equal("contactName" in site, false);
   assert.equal(site.address, "Building 6, Guanshen Intelligent Manufacturing Technology Equipment City, Zhuzhou, Hunan, China");
   const html = renderToStaticMarkup(createElement(ContactLinks));
@@ -84,6 +85,28 @@ test("contact links keep the messaging icon and number without a visible platfor
   assert.match(html, /data-icon="whatsapp"/);
   assert.match(html, /aria-label="WhatsApp /);
   assert.doesNotMatch(html.replace(/<[^>]*>/g, ""), /WhatsApp|Kian/);
+});
+
+test("social links expose only the confirmed company profiles with accessible brand labels", () => {
+  const html = renderToStaticMarkup(createElement(SocialLinks));
+  const profiles = [
+    ["Facebook", "https://www.facebook.com/Maiweida/", "facebook"],
+    ["LinkedIn", "https://www.linkedin.com/company/maivida-cutting-tools-co-ltd/", "linkedin"],
+    ["VK", "https://vk.ru/maivida", "vk"],
+    ["Telegram", "https://t.me/Maivida_Tools", "telegram"],
+  ];
+  assert.match(html, /<nav aria-label="MAIVIDA social media"/);
+  for (const [name, href, icon] of profiles) {
+    assert.ok(html.includes(`href="${href}"`), name);
+    assert.ok(html.includes(`data-social-icon="${icon}"`), name);
+    assert.ok(html.includes(`aria-label="${name} (opens in a new tab)"`), name);
+  }
+  assert.match(html, /size-12/);
+  assert.match(html, /width="34" height="34"/);
+  for (const color of ["#0866FF", "#0A66C2", "#0077FF", "#26A5E4"]) assert.ok(html.includes(color));
+  assert.equal(html.replace(/<[^>]*>/g, "").trim(), "");
+  assert.equal((html.match(/target="_blank" rel="noopener noreferrer"/g) ?? []).length, profiles.length);
+  assert.doesNotMatch(html, /facebook\.com\/profile\.php|linkedin\.com\/company\/\d+|t\.me\/(?:\/|$)|vk\.com\/id/);
 });
 
 test("key headings use locally hosted Inter bold without changing regular body typography", () => {

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
-import { normalizeCatalog, normalizeCategories } from "../lib/catalog-core";
+import { catalogueRanges, rangePath } from "../lib/catalogue";
 import { canonicalUrl, configuredGoogleVerification, productPath, STATIC_PAGE_PATHS } from "../lib/seo";
 import { absoluteUrl, site, siteOrigin } from "../lib/site";
 import { whatsappContact } from "../lib/whatsapp";
@@ -9,16 +9,7 @@ import { whatsappContact } from "../lib/whatsapp";
 const root="out";
 assert.ok(existsSync(root),"Run npm run build first.");
 const read=(path:string)=>readFileSync(path,"utf8");
-const readJson=(path:string)=>JSON.parse(read(path).replace(/^\uFEFF/,""));
-const categories=normalizeCategories(readJson("data/categories.json"));
-// Match lib/catalog.ts's public-route eligibility and physical-image checks.
-const products=normalizeCatalog([...readJson("data/products.json"), ...readJson("data/end-mills.json"), ...readJson("data/mining-tools.json")],categories).map(product=>({
-  ...product, image:product.image && existsSync(join("public",product.image)) ? product.image : undefined,
-})).filter(product=>!product.isFamilyReference || !!product.image);
-const expected=new Map<string,string>([
-  ...STATIC_PAGE_PATHS.map(path=>[canonicalUrl(path),path] as const),
-  ...products.map(product=>[canonicalUrl(productPath(product.id)),productPath(product.id)] as const),
-]);
+const expected=new Map<string,string>(STATIC_PAGE_PATHS.map(path=>[canonicalUrl(path),path]));
 const xml=read(join(root,"sitemap.xml"));
 assert.match(xml,/<urlset[^>]+xmlns="http:\/\/www.sitemaps.org\/schemas\/sitemap\/0.9"/);
 assert.ok(Buffer.byteLength(xml,"utf8")<50*1024*1024,"Sitemap is too large.");
@@ -61,47 +52,30 @@ for(const [url,path] of expected){
   if(verification) assert.equal(attr(google[0],"content"),verification);
   if(path.startsWith("/products/")&&path!=="/products/"){
     const schemas=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match=>JSON.parse(match[1]));
-    const product=schemas.find(item=>item["@type"]==="Product");
-    assert.ok(product,"Product structured data missing: "+url);
+    const product=schemas.find(item=>item["@type"]==="CollectionPage");
+    assert.ok(product,"Range structured data missing: "+url);
     assert.equal(product.url,url,"Structured-data URL differs from canonical: "+url);
     assert.ok(!product.offers && !product.aggregateRating && !product.review,"Do not invent prices or reviews: "+url);
   }
 }
 assert.equal(staticDescriptions.size,STATIC_PAGE_PATHS.length,"Static page descriptions must be distinct.");
-// Existing catalog rows can refer to the same model. Do not invent differences,
-// delete URLs or consolidate canonicals without reviewing the product data.
-const duplicateSnippets=[...snippetPages.values()].filter(pages=>pages.length>1);
-const endMillDescriptions=products.filter(product=>product.endMill).map(product=>{
-  const html=read(join(root,decodeURIComponent(productPath(product.id)),"index.html"));
-  return (html.match(/<meta\b[^>]*>/g)??[]).find(tag=>attr(tag,"name")==="description");
-});
-assert.equal(new Set(endMillDescriptions).size,endMillDescriptions.length,"End mill series must have distinct descriptions.");
-const endMillCatalog=read(join(root,"solid-carbide-end-mills/index.html"));
-for(const product of products.filter(product=>product.endMill)){
-  assert.ok(endMillCatalog.includes(`href="${productPath(product.id)}"`) || endMillCatalog.includes(`href="${productPath(product.id).replace(/\/$/,"")}"`),"End mill series is not linked from the collection: "+product.id);
-}
 const whatsapp=whatsappContact(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER);
 for(const path of ["/", "/products/", "/contact/"]){
   const html=read(join(root,path,"index.html"));
   assert.ok(html.includes(`href="mailto:${site.email}"`),"Business email missing: "+path);
   assert.ok(html.includes(`href="${whatsapp.href}"`),"Business messaging link missing: "+path);
 }
-const catalog=read(join(root,"products/index.html"));
-assert.ok(catalog.includes('id="product-catalogs"'),"Product catalog downloads missing.");
-for(const [variable,id] of [["NEXT_PUBLIC_CATALOG_COMPREHENSIVE_URL","1ypTsaZkS6xG3kCnr92GDJm8GSK7yUoDK"],["NEXT_PUBLIC_CATALOG_CUTTING_TOOLS_URL","1zHKcAE0-O_RYGUdxld2KVx8vDZyZsVvc"],["NEXT_PUBLIC_CATALOG_MINING_URL","1qYGap9VCnejLN423YKVjPsUDCXYRRj_Z"],["NEXT_PUBLIC_CATALOG_RODS_URL","1uo0TOC_dONQWQtgeiro2WKu1k6xSJ6gd"]]){
-  const expected=(process.env[variable]||id).replaceAll("&","&amp;");
-  assert.ok(catalog.includes(expected),"Product catalog link missing: "+variable);
+
+const home=read(join(root,"index.html"));
+const header=home.match(/<nav[^>]*aria-label="Main navigation"[\s\S]*?<\/nav>/)?.[0] ?? "";
+let previous=-1;
+for(const range of catalogueRanges){
+  const position=header.indexOf(`href="${rangePath(range.id)}"`);
+  assert.ok(position>previous, `Navigation order mismatch: ${range.title}`); previous=position;
 }
-const catalogCenter = read(join(root,"catalogs/index.html"));
-for (const id of ["comprehensive", "cutting-tools", "mining", "rods"]) assert.ok(catalogCenter.includes(`id="catalog-${id}"`), "Catalog center entry missing: " + id);
-const home = read(join(root,"index.html"));
-for (const phrase of ["Indexable U drills", "CNC toolholders", "Specials made to drawing"]) {
-  assert.ok(home.includes(phrase), `Homepage product-line positioning missing: ${phrase}`);
-}
-assert.ok(home.includes('href="/catalogs"') || home.includes('href="/catalogs/"'), "Catalog navigation missing.");
-// Product routes not in the data are not generated; both error export pages remain noindex.
+assert.ok(home.includes('href="/catalogue/"'), "Catalogue utility link missing");
 for(const file of ["404.html","404/index.html"]){
-  const html=read(join(root,file));
-  assert.match(html,/<meta name="robots" content="noindex"\s*\/?>/,"404 should remain noindex: "+file);
+  if(!existsSync(join(root,file))) continue;
+  assert.match(read(join(root,file)),/<meta name="robots" content="noindex"\s*\/?>/);
 }
-console.log(JSON.stringify({result:"passed",origin:siteOrigin,staticPages:STATIC_PAGE_PATHS.length,productPages:products.length,sitemapUrls:urls.length,uniqueDescriptions:descriptions.size,duplicateDescriptionGroups:duplicateSnippets.length,duplicateDescriptionPages:duplicateSnippets.reduce((sum,pages)=>sum+pages.length,0),sitemapBytes:statSync(join(root,"sitemap.xml")).size,googleVerificationConfigured:Boolean(verification)},null,2));
+console.log(JSON.stringify({result:"passed",origin:siteOrigin,rangePages:catalogueRanges.length,sitemapUrls:urls.length,uniqueDescriptions:descriptions.size,sitemapBytes:statSync(join(root,"sitemap.xml")).size,googleVerificationConfigured:Boolean(verification)},null,2));

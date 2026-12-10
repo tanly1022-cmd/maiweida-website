@@ -1,0 +1,288 @@
+[
+  {
+    "series": "UD20",
+    "image": "/images/series/ud20-indexable-u-drill.webp",
+    "sourcePage": "https://www.hnsant.com/product/185.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/f6307930-7dcf-4195-90e1-4f12aa8b2f78.jpg",
+    "sourceTitle": "2倍新型双螺旋内冷孔快速钻",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      26,
+      225,
+      775,
+      620
+    ],
+    "scale": 1,
+    "width": 800,
+    "height": 600,
+    "sha256": "099a2bd49b4f9e9bab97d8981bdbd328daf261d2d99b5267ec08a3ed422cacfa",
+    "bytes": 23304
+  },
+  {
+    "series": "UD30",
+    "image": "/images/series/ud30-indexable-u-drill.webp",
+    "sourcePage": "https://www.hnsant.com/product/187.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/df1613e5-1204-4eaf-8326-ed3aeb1b662a.jpg",
+    "sourceTitle": "3倍新型双螺旋内冷孔快速钻",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      26,
+      225,
+      775,
+      620
+    ],
+    "scale": 1,
+    "width": 800,
+    "height": 600,
+    "sha256": "4f6372126b53fc36dbd6923f007e7b846dde36ddf078b6f0496cdc52031a4ef0",
+    "bytes": 18350
+  },
+  {
+    "series": "UD40",
+    "image": "/images/series/ud40-indexable-u-drill.webp",
+    "sourcePage": "https://www.hnsant.com/product/189.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/d02f3fc6-5bd6-4d9f-88ed-96cb64e523ed.jpg",
+    "sourceTitle": "4倍新型双螺旋内冷孔快速钻",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      26,
+      225,
+      775,
+      620
+    ],
+    "scale": 1,
+    "width": 800,
+    "height": 600,
+    "sha256": "1ab4cd70d6fd415d034156f5c1f0aa0f714ebde6c7b919812f23c72c3acfc7c9",
+    "bytes": 16942
+  },
+  {
+    "series": "AF01",
+    "image": "/images/series/af01-face-mill.webp",
+    "sourcePage": "https://www.hnsant.com/product/51.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/49af1202-c414-4d82-98c1-eaee7b23d916.jpg",
+    "sourceTitle": "AF01系列45度面铣刀具",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      155,
+      153,
+      635,
+      702
+    ],
+    "scale": 1,
+    "width": 800,
+    "height": 600,
+    "sha256": "dd045b9c488a299d87580fb7d0be57b6098f0ee0a3a10352dc0d989de22b1a4d",
+    "bytes": 31996
+  },
+  {
+    "series": "AF03",
+    "image": "/images/series/af03-face-mill.webp",
+    "sourcePage": "https://www.hnsant.com/product/269.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/3a77ed2a-7cb8-46e5-9d34-819049f0a34f.jpg",
+    "sourceTitle": "AF03系列45度铣削刀盘",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      25,
+      108,
+      775,
+      755
+    ],
+    "scale": 0.865533,
+    "width": 800,
+    "height": 600,
+    "sha256": "95088371444167602aa49b894bd872ba9b5f9cfedeb5a020b1be33064bae499b",
+    "bytes": 53334
+  },
+  {
+    "series": "AF04",
+    "image": "/images/series/af04-face-mill.webp",
+    "sourcePage": "https://www.hnsant.com/product/52.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/c74a829c-bd41-47f9-b2cc-7886051f7c3a.jpg",
+    "sourceTitle": "AF04系列45度面铣刀具",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      155,
+      138,
+      660,
+      700
+    ],
+    "scale": 0.996441,
+    "width": 800,
+    "height": 600,
+    "sha256": "46d8eca66605400e01300996e021ece06f82de7a79db0b27c07fca34d53a2505",
+    "bytes": 26874
+  },
+  {
+    "series": "AF06",
+    "image": "/images/series/af06-octagonal-insert-face-mill.webp",
+    "sourcePage": "https://www.hnsant.com/product/81.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/0adb1e9e-bd17-48bf-aeb8-2362825d766e.jpg",
+    "sourceTitle": "AF06系列45°可转位面铣刀盘",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      80,
+      115,
+      725,
+      725
+    ],
+    "scale": 0.918033,
+    "width": 800,
+    "height": 600,
+    "sha256": "820ff548e9e8c688603df03f580140837c92eee75441cd7eba832a29bb689a10",
+    "bytes": 34634
+  },
+  {
+    "series": "MCLNR",
+    "image": "/images/series/mclnr-external-turning-holder.webp",
+    "sourcePage": "https://www.hnsant.com/product/53.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/5ac4c8ed-b3e4-4dbf-ae2c-f10fb8d2088e.jpg",
+    "sourceTitle": "MCLNR车削刀具-M型外圆车刀杆",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      0,
+      145,
+      800,
+      745
+    ],
+    "scale": 0.933333,
+    "width": 800,
+    "height": 600,
+    "sha256": "9df3fbcafde81a51dc389fca339ad9a767c4a6fda5e2751e58cb1437db9a9ecf",
+    "bytes": 78336
+  },
+  {
+    "series": "MCBNR",
+    "image": "/images/series/mcbnr-external-turning-holder.webp",
+    "sourcePage": "https://www.hnsant.com/product/91.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/b02e5b03-5cce-4d01-848d-25d1967a0971.jpg",
+    "sourceTitle": "MCBNR外圆刀杆",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      0,
+      145,
+      800,
+      745
+    ],
+    "scale": 0.933333,
+    "width": 800,
+    "height": 600,
+    "sha256": "64dc4d2806284701a3d891eeddae4709c1de444cc007c12dbf910b393eeb0ff6",
+    "bytes": 75988
+  },
+  {
+    "series": "MCKNR",
+    "image": "/images/series/mcknr-external-turning-holder.webp",
+    "sourcePage": "https://www.hnsant.com/product/92.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/51ba8239-ef29-4cbf-8cb7-da95ff61b98d.jpg",
+    "sourceTitle": "MCKNR外圆车刀杆",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      0,
+      145,
+      800,
+      745
+    ],
+    "scale": 0.933333,
+    "width": 800,
+    "height": 600,
+    "sha256": "97bbb4af246b033121943f3ab8ef4c5914e9af18f013d7a64cf1678682655090",
+    "bytes": 77490
+  },
+  {
+    "series": "MDJNR",
+    "image": "/images/series/mdjnr-external-turning-holder.webp",
+    "sourcePage": "https://www.hnsant.com/product/56.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/5d08c234-dec7-4342-8308-79f97e695467.jpg",
+    "sourceTitle": "MDJNR车削刀具-M型外圆车刀杆",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      0,
+      145,
+      800,
+      745
+    ],
+    "scale": 0.933333,
+    "width": 800,
+    "height": 600,
+    "sha256": "0ab6aaa9474b7c858606de2488baca42b099033186fe36d1b339c0c7be388ed0",
+    "bytes": 80448
+  },
+  {
+    "series": "BT-ER",
+    "image": "/images/series/bt-er-collet-chuck.webp",
+    "sourcePage": "https://www.hnsant.com/product/250.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/b19a9ef2-f1f3-4608-a4cd-1324fb62eca8.jpg",
+    "sourceTitle": "工具系统-BT40铣刀柄",
+    "sourceSize": [
+      750,
+      599
+    ],
+    "crop": [
+      2,
+      6,
+      747,
+      567
+    ],
+    "scale": 0.998217,
+    "width": 800,
+    "height": 600,
+    "sha256": "6a84649f90a3074d5d87eb515810e54d12a811335b4a5c62598419f9a423ce44",
+    "bytes": 26026
+  },
+  {
+    "series": "BT-FMB",
+    "image": "/images/series/bt-fmb-shell-mill-arbor.webp",
+    "sourcePage": "https://www.hnsant.com/product/250.html",
+    "sourceImage": "https://omo-oss-image.thefastimg.com/portal-saas/pg2024022818481926070/cms/image/5ae29b11-06b5-4029-8c9e-aa94fc4c172d.jpg",
+    "sourceTitle": "工具系统-BT40铣刀柄",
+    "sourceSize": [
+      800,
+      800
+    ],
+    "crop": [
+      40,
+      205,
+      754,
+      623
+    ],
+    "scale": 1,
+    "width": 800,
+    "height": 600,
+    "sha256": "0ea269ae88f342a7089895846c2501ccf258708a03f2c7fa939ba488aa5e5bf4",
+    "bytes": 20054
+  }
+]

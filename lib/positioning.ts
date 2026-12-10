@@ -1,22 +1,20 @@
 export const aboutParagraphs = [
-  "Maivida Tech is a cutting tool supplier based in Zhuzhou, China - the city where China's tungsten carbide industry started and still runs.",
-  "We do not run our own plant. We organise production across a small circle of workshops in Zhuzhou that grind, coat and inspect to drawing. That is why we can take a special order without asking you to fund a new production line. That is why there is no plant overhead in your price, and why a new special does not start with a minimum order big enough to justify a production line.",
-  "Three lines, nothing else: indexable U drills, CNC toolholders including damped boring bars, and specials made to drawing.",
-  "If the job does not fit the catalogue, send the drawing and the machine interface. We will tell you whether it is a fit before talking about price.",
+  "Maivida Cutting Tools Co., Ltd. is a cutting tool supplier based in Zhuzhou, China. We work with distributors, machining workshops and industrial buyers outside China.",
+  "Our range follows six catalogues: solid carbide end mills and drills, holemaking, indexable milling, turning, cutting inserts and toolholding systems. Model numbers, dimensions and grade references come from the corresponding catalogue.",
+  "Our three starting points are solid carbide tools, indexable U drills and custom tooling. We organise production with partner workshops and check orders before shipment. Small trial quantities can be discussed against the selected model or drawing.",
+  "Send your workpiece material, machine details, quantity and drawing or model number. We aim to reply within 24 hours; a custom quotation may need a few more technical details first.",
 ];
-
 export const drawingEmailHref = "mailto:sales@maivida.com?subject=Tooling%20drawing%20enquiry&body=Please%20find%20my%20drawing%20attached.%0A%0AMachine%20interface%3A%0AWorkpiece%20material%3A%0AQuantity%3A%0ARequired%20delivery%20date%3A";
-
 export const productLines = [
-  { id: "u-drills", title: "Indexable U drills", description: "Indexable U drills, 2xD to 5xD", href: "/products/?category=Drilling%20Tools#results", image: "/media/图_01_钻体微距_1200.jpg", alt: "Solid carbide drill body, flute and cutting edge" },
-  { id: "toolholders", title: "CNC toolholders", description: "BT / HSK / CAT holders, including damped bars", href: "/products/?category=Tooling%20Systems#results", image: "/media/图_02_刀具群组_1200.jpg", alt: "Indexable tooling range for turning and milling" },
-  { id: "specials", title: "Specials made to drawing", description: "Tooling organised to your drawing and machine interface", href: "/contact/", image: "/media/图_03_磨削冷却_1200.jpg", alt: "Five-axis grinding of a carbide tool with coolant" },
+  { id: "solid-carbide", title: "Solid Carbide End Mills & Drills", description: "Choose the geometry and dimensions for your workpiece. We confirm the grade, coating and inspection requirements before the order.", href: "/products/solid-carbide/", image: "/images/range-covers/solid-carbide-tools-cover.webp", alt: "A selection of solid carbide end mills with different cutting geometries" },
+  { id: "u-drills", title: "U-Drills (Indexable)", description: "Compare UD20 through UD50 drill bodies. Send the diameter, depth and insert reference so we can check fit and lead time.", href: "/products/holemaking/", image: "/images/range-covers/indexable-u-drills-cover.webp", alt: "A selection of indexable U drill bodies in different lengths and diameters" },
+  { id: "custom", title: "Custom Tooling", description: "Send a drawing or sample brief for inserts and special geometries. Small batches are welcome; feasibility comes before a quote.", href: "/custom/", image: "/images/range-covers/custom-tooling-cover.webp", alt: "Coated and uncoated custom carbide tools with varied cutting profiles" },
 ];
-
+// Retained for historical product-data utilities, not the current primary navigation.
 export const categoryCapabilities: Record<string, string> = {
   "turning-tools": "Turning inserts and holders, ISO and ANSI styles",
   "milling-tools": "Indexable cutters and milling bodies",
   "drilling-tools": "Indexable U drills, 2xD to 5xD",
   "tooling-systems": "BT / HSK / CAT holders, including damped bars",
-  "cnc-inserts": "Coated carbide grades for steel, stainless and cast iron",
+  "cnc-inserts": "Carbide grades; confirm material and cutting conditions",
 };

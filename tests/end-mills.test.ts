@@ -91,9 +91,9 @@ test("replacement images have traceable sources and match geometry and flute cou
       assert.ok(product.endMill!.variants.every(variant => variant.flutes === source.flutes));
     }
   }
-  const detail = readFileSync("app/products/[id]/page.tsx", "utf8");
-  assert.match(detail, /Representative tool geometry, not an exact-model photograph/);
-  assert.doesNotMatch(detail, /Catalog photograph for this end-mill series/);
+  const range = readFileSync("components/catalogue-range.tsx", "utf8");
+  assert.match(range, /not every model/);
+  assert.match(range, /source drawing for exact dimensions/);
 });
 test("missing photos still use an honestly labeled geometry schematic", () => {
   const product = { ...products[0], image: undefined };

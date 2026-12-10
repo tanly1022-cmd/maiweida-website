@@ -55,18 +55,23 @@ test("SSR embeds only 24 complete groups; page manifests retain every model exac
     assert.deepEqual(groupProducts(loaded).map(g => g.key), groupProducts(cards).slice(page * 24, (page + 1) * 24).map(g => g.key));
   }
 });
-test("no-JS server hero keeps muted autoplay video but renders no mute button", () => {
+test("single server-rendered hero has one headline and one quote CTA without a carousel", () => {
   const html = renderToStaticMarkup(createElement(HomeHero));
-  assert.match(html, /<video[^>]+muted/);
-  assert.doesNotMatch(html, /<button/);
-  assert.match(html, /Watch full screen ↗/);
-  assert.match(html, /text-\[13px\]/);
+  assert.equal((html.match(/<h1\b/g) ?? []).length, 1);
+  assert.equal((html.match(/<a\b/g) ?? []).length, 1);
+  assert.match(html, /Send Enquiry/);
+  assert.match(html, /Cutting tools, matched to your application/);
+  assert.match(html, /<video/);
+  assert.doesNotMatch(html, /<button|home-carousel/);
 });
-test("v5 prioritises terms while preserving all six original terms verbatim", () => {
+test("current homepage follows the five-section catalogue brief, superseding v5 terms order", () => {
   const home = read("app/page.tsx");
-  assert.ok(home.indexOf('id="terms"') < home.indexOf('id="how-to-start"'));
-  assert.ok(home.indexOf('id="how-to-start"') < home.indexOf('id="featured-models"'));
-  for (const value of ["Within 2 working days, with a fit / no-fit answer before any price.", "10 pcs per standard model. One piece for a trial cut.", "15-25 days after drawing approval, standard models from stock where available.", "FOB, CIF or DDP - quoted against your forwarder and destination, not fixed in advance.", "Written on the quotation and fixed before the order. Trial orders are welcome.", "Individual tube, then export carton. Neutral packing on request."]) assert.ok(home.includes(value));
+  const markers = ["<HomeHero />", 'id="product-lines"', 'id="why-maivida"', "<CatalogDownloads />", 'id="contact"'];
+  const positions = markers.map(marker => home.indexOf(marker));
+  assert.ok(positions.every((value, index) => value >= 0 && (!index || value > positions[index - 1])));
+  assert.doesNotMatch(home, /id="terms"|id="featured-models"|getFeaturedProducts|id="faq"/);
+  assert.match(home, /Small MOQ/);
+  assert.match(home, /Reply within 24h/);
 });
 test("SEO differentiates true dimensions/provenance without inventing facts for identical rows", () => {
   const snippets = new Map<string, string[]>();

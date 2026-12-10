@@ -57,18 +57,19 @@ test("contact and quote icons retain contact text, link destinations and RFQ act
   for (const label of ["Product catalog", "Applications", "About MAIVIDA", "How we work", "Frequently asked questions", "Request a Quote"]) assert.ok(footer.includes(label));
   const form = render(createElement(RfqForm));
   assert.match(form, /data-icon="quote"/);
-  assert.match(form, /Submit enquiry/);
+  assert.match(form, /Send Enquiry/);
   assert.match(form, /type="submit"/);
 });
 
-test("header keeps named navigation and keyboard-operable responsive menu", () => {
+test("header keeps the six-book navigation and keyboard-operable responsive menu", () => {
   const header = readFileSync("components/header.tsx", "utf8");
-  for (const icon of ["catalog", "about", "contact"]) assert.ok(header.includes('icon: "' + icon + '"'));
-  assert.doesNotMatch(header, /href: "\/industries"/);
+  assert.match(header, /catalogueRanges.map/);
+  assert.match(header, /label: "Home"/);
+  assert.match(header, /label: "Custom \/ Non-standard"/);
+  assert.match(header, /label: "Contact"/);
   assert.match(header, /aria-controls="main-navigation"/);
   assert.ok(header.includes("aria-expanded={open}"));
   assert.match(header, /Close menu/);
   assert.match(header, /event.key === "Escape"/);
-  assert.match(header, /sr-only/);
-  assert.match(header, /xl:flex-row/);
+  assert.match(header, /lg:flex-row/);
 });
