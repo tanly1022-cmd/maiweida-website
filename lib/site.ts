@@ -4,7 +4,7 @@ export const site = {
   name: "MAIVIDA",
   company: "Maivida Cutting Tools Co., Ltd.",
   address: "Building 6, Guanshen Intelligent Manufacturing Technology Equipment City, Zhuzhou, Hunan, China",
-  description: "Solid carbide end mills and drills, indexable U drills and custom tooling from Zhuzhou, China. Compare six MAIVIDA catalogue ranges and send your specification for a quote.",
+  description: "Source solid carbide end mills, carbide inserts, U drills and toolholders from MAIVIDA in Zhuzhou, China. Compare tooling details and request a quote.",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "sales@maivida.com",
 };
 // Keep one production origin even when the environment variable was not set.

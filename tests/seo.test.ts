@@ -3,8 +3,13 @@ import { test } from "node:test";
 import { readFileSync } from "node:fs";
 import { resolveSiteOrigin } from "../lib/site-origin";
 import { absoluteUrl, siteOrigin } from "../lib/site";
-import { buildSitemapEntries, canonicalUrl, configuredGoogleVerification, DEFAULT_GOOGLE_SITE_VERIFICATION, googleVerification, pageMetadata, productMetadata, productPath, STATIC_PAGE_PATHS } from "../lib/seo";
+import { buildSitemapEntries, canonicalUrl, configuredGoogleVerification, DEFAULT_GOOGLE_SITE_VERIFICATION, googleVerification, pageMetadata, productMetadata, productPath, seriesMetadata, STATIC_PAGE_PATHS } from "../lib/seo";
 import type { Product } from "../lib/catalog-core";
+import type { CatalogueSeries } from "../lib/catalogue";
+import { selectApprovedCatalogueSeries } from "../lib/catalogue-image-policy";
+import { seriesPath } from "../lib/catalogue-products";
+import source from "../data/catalogue-series.json";
+import approvals from "../data/catalogue-image-approvals.json";
 
 const sample: Product = { id: "mwd-cnmg-120408", model: "CNMG120408", name: "Turning insert", description: "Catalog reference.", specs: [], needsReview: true, isFamilyReference: false };
 test("production origin defaults to the real domain, not a preview or missing URL", () => {
@@ -52,6 +57,26 @@ test("family references remain qualified as references, not verified SKUs", () =
   const metadata=productMetadata({...sample,isFamilyReference:true});
   assert.match(metadata.description!, /Catalog family reference/);
   assert.match(metadata.description!, /Explore sizes and configurations/);
+});
+
+test("reviewed series have distinct searchable snippets without inventing variants for image tables", () => {
+  const series = selectApprovedCatalogueSeries(source as CatalogueSeries[], approvals);
+  const descriptions = new Set<string>();
+  for (const item of series) {
+    const metadata = seriesMetadata(item);
+    assert.equal(metadata.title, item.name);
+    assert.equal(metadata.alternates?.canonical, canonicalUrl(seriesPath(item)));
+    assert.equal(metadata.openGraph?.url, metadata.alternates?.canonical);
+    assert.ok(metadata.description!.startsWith(item.name + "."), item.code);
+    assert.doesNotMatch(metadata.description!, /in stock|certified|guaranteed|manufacturer|USD|\$/i);
+    if (item.models.length) assert.ok(metadata.description!.includes(`${item.models.length} model options`), item.code);
+    else {
+      assert.match(metadata.description!, /technical tables/);
+      assert.doesNotMatch(metadata.description!, /\d+ model options/);
+    }
+    descriptions.add(metadata.description!);
+  }
+  assert.equal(descriptions.size, series.length);
 });
 test("sitemap includes current range pages and ignores retired model routes", () => {
   const entries=buildSitemapEntries([sample,{id:sample.id},{id:"another-model"}]);

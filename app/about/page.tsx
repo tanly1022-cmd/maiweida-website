@@ -7,7 +7,7 @@ import { aboutParagraphs } from "@/lib/positioning";
 import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = pageMetadata("About Maivida", "Meet Kian, founder of Maivida in Zhuzhou. Explore our six catalogue ranges, solid carbide tools, U drills and custom work through partner workshops.", "/about/");
+export const metadata: Metadata = pageMetadata("Cutting Tool Supplier in Zhuzhou, China", "Maivida Cutting Tools Co., Ltd. supplies carbide end mills, inserts and CNC tooling from Zhuzhou, China. Learn about our sourcing and enquiry support.", "/about/");
 
 export default function About() {
   return <>

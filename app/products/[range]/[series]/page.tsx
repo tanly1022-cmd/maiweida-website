@@ -10,7 +10,7 @@ import { catalogueUrl, getCatalogueRange, rangePath } from "@/lib/catalogue";
 import { getAllCatalogueSeries, getCatalogueSeries } from "@/lib/catalogue-data";
 import { modelEnquiryPath, seriesPath, seriesSchema, seriesSlug } from "@/lib/catalogue-products";
 import { jsonLdString } from "@/lib/catalog-core";
-import { pageMetadata } from "@/lib/seo";
+import { seriesMetadata } from "@/lib/seo";
 import { siteOrigin } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -28,7 +28,7 @@ async function lookup(params: Props["params"]) {
 }
 export async function generateMetadata({ params }: Props) {
   const { item } = await lookup(params);
-  return pageMetadata(item.name, `${item.description} ${item.models.length ? `Compare ${item.models.length} selected model options` : "View model codes and technical tables"} online and request a quote.`, seriesPath(item), item.image);
+  return seriesMetadata(item);
 }
 export default async function ProductDetail({ params }: Props) {
   const { range, item } = await lookup(params);

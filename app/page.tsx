@@ -7,7 +7,7 @@ import { CatalogDownloads } from "@/components/catalog-downloads";
 import { DEFAULT_SEO_TITLE, pageMetadata } from "@/lib/seo";
 import { drawingEmailHref, productLines } from "@/lib/positioning";
 import { site } from "@/lib/site";
-export const metadata: Metadata = { ...pageMetadata("Solid Carbide Tools, U Drills & Custom Tooling", site.description, "/"), title: { absolute: DEFAULT_SEO_TITLE } };
+export const metadata: Metadata = { ...pageMetadata("Solid Carbide End Mills & CNC Cutting Tools", site.description, "/"), title: { absolute: DEFAULT_SEO_TITLE } };
 export default function Home() {
   return <>
     <HomeHero />

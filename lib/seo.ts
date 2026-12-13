@@ -8,7 +8,7 @@ import { seriesPath } from "./catalogue-products";
 import type { CatalogueSeries } from "./catalogue";
 
 export const STATIC_PAGE_PATHS = ["/", "/products/", ...catalogueRanges.map(range => rangePath(range.id)), CATALOGS_PATH, "/custom/", "/about/", "/industries/", "/contact/"] as const;
-export const DEFAULT_SEO_TITLE = "MAIVIDA | Solid Carbide Tools, U Drills & Custom Tooling";
+export const DEFAULT_SEO_TITLE = "MAIVIDA | Solid Carbide End Mills & CNC Cutting Tools";
 
 export function canonicalUrl(path: string): string {
   if (/[?#]/.test(path)) throw new Error("Canonical page paths must not contain query strings or fragments.");
@@ -58,6 +58,13 @@ export function productMetadata(product: Product): Metadata {
       : "View catalog details and request a model-specific quote from Maivida.",
   ].filter(Boolean).join(" ");
   return pageMetadata(title, description, productPath(product.id), product.image);
+}
+
+export function seriesMetadata(series: CatalogueSeries): Metadata {
+  const details = series.models.length
+    ? `Compare ${series.models.length} model options and dimensions.`
+    : "View model codes and technical tables.";
+  return pageMetadata(series.name, `${series.name}. ${details} Request a tooling quote from MAIVIDA.`, seriesPath(series), series.image);
 }
 
 export function buildSitemapEntries(_legacyProducts?: Pick<Product, "id">[], reviewedSeries: CatalogueSeries[] = []): MetadataRoute.Sitemap {
