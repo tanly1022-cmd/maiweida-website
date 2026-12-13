@@ -14,7 +14,8 @@ import { seriesPath } from "../lib/catalogue-products";
 const root="out";
 assert.ok(existsSync(root),"Run npm run build first.");
 const read=(path:string)=>readFileSync(path,"utf8");
-const detailPaths = selectApprovedCatalogueSeries(source as CatalogueSeries[], approvals).map(seriesPath);
+const approvedSeries = selectApprovedCatalogueSeries(source as CatalogueSeries[], approvals);
+const detailPaths = approvedSeries.map(seriesPath);
 const expected=new Map<string,string>([...STATIC_PAGE_PATHS, ...detailPaths].map(path=>[canonicalUrl(path),path]));
 const xml=read(join(root,"sitemap.xml"));
 assert.match(xml,/<urlset[^>]+xmlns="http:\/\/www.sitemaps.org\/schemas\/sitemap\/0.9"/);
@@ -63,7 +64,10 @@ for(const [url,path] of expected){
     assert.ok(product,"Product or range structured data missing: "+url);
     assert.equal(product.url,url,"Structured-data URL differs from canonical: "+url);
     assert.ok(!product.offers && !product.aggregateRating && !product.review,"Do not invent prices or reviews: "+url);
-    if (detail) assert.ok(product.hasVariant?.length > 0, "Product variants missing: " + url);
+    // Table-only families intentionally publish the original technical sheet
+    // without inventing structured variants from uncertain raster-table OCR.
+    if (detail && (approvedSeries.find(item => seriesPath(item) === path)?.models.length ?? 0) > 0)
+      assert.ok(product.hasVariant?.length > 0, "Product variants missing: " + url);
   }
 }
 assert.equal(staticDescriptions.size,STATIC_PAGE_PATHS.length,"Static page descriptions must be distinct.");
