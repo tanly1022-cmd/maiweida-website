@@ -1,0 +1,3037 @@
+{
+  "checkedAt": "2026-12-13",
+  "scope": "Private provenance; do not import into public pages. Other ranges unchanged.",
+  "sourceSha256": "bceeb049e813bfcef3fb37918f035667c9a8998fa37fe0f8fb2fb8b6d632ca6b",
+  "catalogueModels": 537,
+  "photographedGroups": 182,
+  "records": [
+    {
+      "series": "CNMA",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 11,
+      "originalPdfPage": 12,
+      "printedPage": 22,
+      "family": "p12-t1-g1",
+      "models": [
+        "CNMA120404",
+        "CNMA120408",
+        "CNMA120412",
+        "CNMA160608"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CNMG-KN5",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 11,
+      "originalPdfPage": 12,
+      "printedPage": 22,
+      "family": "p12-t1-g2",
+      "models": [
+        "CNMG120408-KN5",
+        "CNMG120412-KN5",
+        "CNMG160608-KN5"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CNMG-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 11,
+      "originalPdfPage": 12,
+      "printedPage": 22,
+      "family": "p12-t1-g3",
+      "models": [
+        "CNMG120404-PM4",
+        "CNMG120408-PM4",
+        "CNMG120412-PM4"
+      ],
+      "checks": [
+        "Complete exact-model official photograph visually reviewed; no neighboring product fragments.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference.",
+        "Sharper exact-model official photograph retained; catalogue dimensions and grades remain model-specific."
+      ]
+    },
+    {
+      "series": "CNMG-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 11,
+      "originalPdfPage": 12,
+      "printedPage": 22,
+      "family": "p12-t1-g4",
+      "models": [
+        "CNMG120404-SM3",
+        "CNMG120408-SM3",
+        "CNMG120412-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CNMG-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 11,
+      "originalPdfPage": 12,
+      "printedPage": 22,
+      "family": "p12-t1-g5",
+      "models": [
+        "CNMG120404-HS2",
+        "CNMG120408-HS2",
+        "CNMG120412-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CNMG-PM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 12,
+      "originalPdfPage": 13,
+      "printedPage": 23,
+      "family": "p13-t1-g1",
+      "models": [
+        "CNMG120404-PM3",
+        "CNMG120408-PM3",
+        "CNMG120412-PM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CNMG-SM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 12,
+      "originalPdfPage": 13,
+      "printedPage": 23,
+      "family": "p13-t1-g3",
+      "models": [
+        "CNMG120404-SM4",
+        "CNMG120408-SM4",
+        "CNMG120412-SM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DNMA",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 12,
+      "originalPdfPage": 13,
+      "printedPage": 24,
+      "family": "p13-t2-g1",
+      "models": [
+        "DNMA150404",
+        "DNMA150408",
+        "DNMA150604",
+        "DNMA150608"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DNMG-KN5",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 12,
+      "originalPdfPage": 13,
+      "printedPage": 24,
+      "family": "p13-t2-g2",
+      "models": [
+        "DNMG150404-KN5",
+        "DNMG150408-KN5",
+        "DNMG150604-KN5",
+        "DNMG150608-KN5"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DNMG-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 12,
+      "originalPdfPage": 13,
+      "printedPage": 24,
+      "family": "p13-t2-g3",
+      "models": [
+        "DNMG150404-PM4",
+        "DNMG150408-PM4",
+        "DNMG150412-PM4",
+        "DNMG150604-PM4",
+        "DNMG150608-PM4",
+        "DNMG150612-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DNMG-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 12,
+      "originalPdfPage": 13,
+      "printedPage": 24,
+      "family": "p13-t2-g4",
+      "models": [
+        "DNMG150404-SM3",
+        "DNMG150408-SM3",
+        "DNMG150604-SM3",
+        "DNMG150608-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DNMG-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 12,
+      "originalPdfPage": 13,
+      "printedPage": 24,
+      "family": "p13-t2-g5",
+      "models": [
+        "DNMG150404-HS2",
+        "DNMG150408-HS2",
+        "DNMG150604-HS2",
+        "DNMG150608-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DNMG-PM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 13,
+      "originalPdfPage": 14,
+      "printedPage": 25,
+      "family": "p14-t1-g1",
+      "models": [
+        "DNMG150404-PM3",
+        "DNMG150408-PM3",
+        "DNMG150604-PM3",
+        "DNMG150608-PM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DNMG-VP",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 13,
+      "originalPdfPage": 14,
+      "printedPage": 25,
+      "family": "p14-t1-g2",
+      "models": [
+        "DNMG150604L-VP",
+        "DNMG150604R-VP",
+        "DNMG150608L-VP",
+        "DNMG150608R-VP"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DNMG150608-SM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 13,
+      "originalPdfPage": 14,
+      "printedPage": 25,
+      "family": "p14-t1-g4",
+      "models": [
+        "DNMG150608-SM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMA",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 13,
+      "originalPdfPage": 14,
+      "printedPage": 26,
+      "family": "p14-t2-g2",
+      "models": [
+        "SNMA120404",
+        "SNMA120408",
+        "SNMA120412",
+        "SNMA150608",
+        "SNMA150612"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMG-KN5",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 13,
+      "originalPdfPage": 14,
+      "printedPage": 26,
+      "family": "p14-t2-g3",
+      "models": [
+        "SNMG120408-KN5",
+        "SNMG120412-KN5",
+        "SNMG150608-KN5",
+        "SNMG150612-KN5"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMG-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 13,
+      "originalPdfPage": 14,
+      "printedPage": 26,
+      "family": "p14-t2-g1",
+      "models": [
+        "SNMG120404-PM4",
+        "SNMG120408-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMG-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 13,
+      "originalPdfPage": 14,
+      "printedPage": 26,
+      "family": "p14-t2-g4",
+      "models": [
+        "SNMG120404-SM3",
+        "SNMG120408-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMG-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 13,
+      "originalPdfPage": 14,
+      "printedPage": 26,
+      "family": "p14-t2-g5",
+      "models": [
+        "SNMG120404-HS2",
+        "SNMG120408-HS2",
+        "SNMG150608-HS2",
+        "SNMG150612-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMG-PM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 14,
+      "originalPdfPage": 15,
+      "printedPage": 27,
+      "family": "p15-t1-g1",
+      "models": [
+        "SNMG120404-PM3",
+        "SNMG120408-PM3",
+        "SNMG120412-PM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMG120408-PF4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 14,
+      "originalPdfPage": 15,
+      "printedPage": 27,
+      "family": "p15-t1-g2",
+      "models": [
+        "SNMG120408-PF4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMA",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 14,
+      "originalPdfPage": 15,
+      "printedPage": 28,
+      "family": "p15-t2-g1",
+      "models": [
+        "TNMA160404",
+        "TNMA160408",
+        "TNMA220408",
+        "TNMA220412"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG-KN5",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 14,
+      "originalPdfPage": 15,
+      "printedPage": 28,
+      "family": "p15-t2-g2",
+      "models": [
+        "TNMG160408-KN5",
+        "TNMG160412-KN5",
+        "TNMG220408-KN5",
+        "TNMG220412-KN5"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 14,
+      "originalPdfPage": 15,
+      "printedPage": 28,
+      "family": "p15-t2-g5",
+      "models": [
+        "TNMG160404-PM4",
+        "TNMG160408-PM4",
+        "TNMG160412-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 14,
+      "originalPdfPage": 15,
+      "printedPage": 28,
+      "family": "p15-t2-g6",
+      "models": [
+        "TNMG160404-SM3",
+        "TNMG160408-SM3",
+        "TNMG160412-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 14,
+      "originalPdfPage": 15,
+      "printedPage": 28,
+      "family": "p15-t2-g3",
+      "models": [
+        "TNMG160404-HS2",
+        "TNMG160408-HS2",
+        "TNMG160412-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG-PM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 14,
+      "originalPdfPage": 15,
+      "printedPage": 28,
+      "family": "p15-t2-g4",
+      "models": [
+        "TNMG160404-PM3",
+        "TNMG160408-PM3",
+        "TNMG160412-PM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG-SM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 14,
+      "originalPdfPage": 15,
+      "printedPage": 28,
+      "family": "p15-t2-g7",
+      "models": [
+        "TNMG160404-SM4",
+        "TNMG160408-SM4",
+        "TNMG160412-SM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG-JP",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 29,
+      "family": "p16-t1-g2",
+      "models": [
+        "TNMG160404R-JP",
+        "TNMG160404L-JP",
+        "TNMG160408R-JP",
+        "TNMG160408L-JP"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG-PF4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 29,
+      "family": "p16-t1-g5",
+      "models": [
+        "TNMG160404-PF4",
+        "TNMG160408-PF4",
+        "TNMG160412-PF4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG-VF",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 29,
+      "family": "p16-t1-g1",
+      "models": [
+        "TNMG160404R-VF",
+        "TNMG160404L-VF"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNGG-S",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 29,
+      "family": "p16-t1-g3",
+      "models": [
+        "TNGG160402R-S",
+        "TNGG160402L-S",
+        "TNGG160404R-S",
+        "TNGG160404L-S"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNGG-C",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 29,
+      "family": "p16-t1-g4",
+      "models": [
+        "TNGG160402R-C",
+        "TNGG160402L-C",
+        "TNGG160404R-C",
+        "TNGG160404L-C"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VNMG-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 30,
+      "family": "p16-t2-g2",
+      "models": [
+        "VNMG160404-PM4",
+        "VNMG160408-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VNMG-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 30,
+      "family": "p16-t2-g1",
+      "models": [
+        "VNMG160404-SM3",
+        "VNMG160408-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VNMG-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 30,
+      "family": "p16-t2-g3",
+      "models": [
+        "VNMG160404-HS2",
+        "VNMG160408-HS2",
+        "VNMG160412-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VNGG-H-F",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 30,
+      "family": "p16-t2-g5",
+      "models": [
+        "VNGG160404R-H",
+        "VNGG160404L-H",
+        "VNGG160404R-F",
+        "VNGG160404L-F"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VNMG-KN5",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 15,
+      "originalPdfPage": 16,
+      "printedPage": 30,
+      "family": "p16-t2-g4",
+      "models": [
+        "VNMG160408-KN5",
+        "VNMG160412-KN5"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMA",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 16,
+      "originalPdfPage": 17,
+      "printedPage": 31,
+      "family": "p17-t1-g1",
+      "models": [
+        "WNMA080404",
+        "WNMA080408",
+        "WNMA080412"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMG-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 16,
+      "originalPdfPage": 17,
+      "printedPage": 31,
+      "family": "p17-t1-g3",
+      "models": [
+        "WNMG080404-PM4",
+        "WNMG080408-PM4",
+        "WNMG080412-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMG-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 16,
+      "originalPdfPage": 17,
+      "printedPage": 31,
+      "family": "p17-t1-g2",
+      "models": [
+        "WNMG080404-SM3",
+        "WNMG080408-SM3",
+        "WNMG080412-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMG-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 16,
+      "originalPdfPage": 17,
+      "printedPage": 31,
+      "family": "p17-t1-g6",
+      "models": [
+        "WNMG080404-HS2",
+        "WNMG080408-HS2",
+        "WNMG080412-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMG-PM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 16,
+      "originalPdfPage": 17,
+      "printedPage": 31,
+      "family": "p17-t1-g4",
+      "models": [
+        "WNMG080404-PM3",
+        "WNMG080408-PM3",
+        "WNMG080412-PM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMG-KN5",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 16,
+      "originalPdfPage": 17,
+      "printedPage": 31,
+      "family": "p17-t1-g7",
+      "models": [
+        "WNMG080408-KN5",
+        "WNMG080412-KN5"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMG-JP",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 16,
+      "originalPdfPage": 17,
+      "printedPage": 32,
+      "family": "p17-t2-g1",
+      "models": [
+        "WNMG080404R-JP",
+        "WNMG080404L-JP",
+        "WNMG080408R-JP",
+        "WNMG080408L-JP"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMG-PF4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 16,
+      "originalPdfPage": 17,
+      "printedPage": 32,
+      "family": "p17-t2-g3",
+      "models": [
+        "WNMG080408-PF4",
+        "WNMG080412-PF4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMG-SM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 16,
+      "originalPdfPage": 17,
+      "printedPage": 32,
+      "family": "p17-t2-g2",
+      "models": [
+        "WNMG080404-SM4",
+        "WNMG080408-SM4",
+        "WNMG080412-SM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CCMT-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 17,
+      "originalPdfPage": 18,
+      "printedPage": 33,
+      "family": "p18-t1-g4",
+      "models": [
+        "CCMT060204-HS2",
+        "CCMT060208-HS2",
+        "CCMT09T304-HS2",
+        "CCMT09T308-HS2",
+        "CCMT120404-HS2",
+        "CCMT120408-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CCMT-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 17,
+      "originalPdfPage": 18,
+      "printedPage": 33,
+      "family": "p18-t1-g3",
+      "models": [
+        "CCMT060204-SM3",
+        "CCMT060208-SM3",
+        "CCMT09T304-SM3",
+        "CCMT09T308-SM3",
+        "CCMT120404-SM3",
+        "CCMT120408-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CCMT-PF3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 17,
+      "originalPdfPage": 18,
+      "printedPage": 33,
+      "family": "p18-t1-g2",
+      "models": [
+        "CCMT060204-PF3",
+        "CCMT060208-PF3",
+        "CCMT09T304-PF3",
+        "CCMT09T308-PF3",
+        "CCMT120404-PF3",
+        "CCMT120408-PF3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CCMT-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 17,
+      "originalPdfPage": 18,
+      "printedPage": 33,
+      "family": "p18-t1-g1",
+      "models": [
+        "CCMT060202-PM4",
+        "CCMT060204-PM4",
+        "CCMT060208-PM4",
+        "CCMT09T302-PM4",
+        "CCMT09T304-PM4",
+        "CCMT09T308-PM4",
+        "CCMT120404-PM4",
+        "CCMT120408-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DCMT-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 17,
+      "originalPdfPage": 18,
+      "printedPage": 34,
+      "family": "p18-t2-g1",
+      "models": [
+        "DCMT070204-HS2",
+        "DCMT070208-HS2",
+        "DCMT11T304-HS2",
+        "DCMT11T308-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DCMT-PF3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 17,
+      "originalPdfPage": 18,
+      "printedPage": 34,
+      "family": "p18-t2-g2",
+      "models": [
+        "DCMT070204-PF3",
+        "DCMT070208-PF3",
+        "DCMT11T304-PF3",
+        "DCMT11T308-PF3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DCMT-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 17,
+      "originalPdfPage": 18,
+      "printedPage": 34,
+      "family": "p18-t2-g4",
+      "models": [
+        "DCMT070204-PM4",
+        "DCMT070208-PM4",
+        "DCMT11T304-PM4",
+        "DCMT11T308-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SCMT-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 35,
+      "family": "p19-t1-g2",
+      "models": [
+        "SCMT09T304-HS2",
+        "SCMT09T308-HS2",
+        "SCMT120404-HS2",
+        "SCMT120408-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SCMT-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 35,
+      "family": "p19-t1-g1",
+      "models": [
+        "SCMT120404-SM3",
+        "SCMT120408-SM3",
+        "SCMT120412-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SCMT-PF3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 35,
+      "family": "p19-t1-g3",
+      "models": [
+        "SCMT09T304-PF3",
+        "SCMT09T308-PF3",
+        "SCMT120404-PF3",
+        "SCMT120408-PF3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SCMT-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 35,
+      "family": "p19-t1-g4",
+      "models": [
+        "SCMT09T304-PM4",
+        "SCMT09T308-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VBMT-HS2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 36,
+      "family": "p19-t2-g1",
+      "models": [
+        "VBMT110304-HS2",
+        "VBMT110308-HS2",
+        "VBMT160404-HS2",
+        "VBMT160408-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VBMT-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 36,
+      "family": "p19-t2-g3",
+      "models": [
+        "VBMT110304-SM3",
+        "VBMT110308-SM3",
+        "VBMT160404-SM3",
+        "VBMT160408-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VBMT-MF3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 36,
+      "family": "p19-t2-g4",
+      "models": [
+        "VBMT160404-MF3",
+        "VBMT160408-MF3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VBMT-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 36,
+      "family": "p19-t2-g6",
+      "models": [
+        "VBMT160404-PM4",
+        "VBMT160408-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VBMT-PF3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 36,
+      "family": "p19-t2-g2",
+      "models": [
+        "VBMT110304-PF3",
+        "VBMT110308-PF3",
+        "VBMT160404-PF3",
+        "VBMT160408-PF3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VCMT-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 36,
+      "family": "p19-t2-g5",
+      "models": [
+        "VCMT160404-SM3",
+        "VCMT160408-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VCMT-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 18,
+      "originalPdfPage": 19,
+      "printedPage": 36,
+      "family": "p19-t2-g7",
+      "models": [
+        "VCMT110304-PM4",
+        "VCMT160404-PM4",
+        "VCMT160408-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "KNUX-11",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 20,
+      "originalPdfPage": 21,
+      "printedPage": 40,
+      "family": "p21-t2-g1",
+      "models": [
+        "KNUX160405L-11",
+        "KNUX160410L-11",
+        "KNUX160405R-11",
+        "KNUX160410R-11"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMX1509L-W",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 21,
+      "originalPdfPage": 22,
+      "printedPage": 41,
+      "family": "p22-t1-g2",
+      "models": [
+        "TNMX1509L-W"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMX1507-HR8",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 21,
+      "originalPdfPage": 22,
+      "printedPage": 41,
+      "family": "p22-t1-g1",
+      "models": [
+        "TNMX1507-HR8"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RNMG120400",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 21,
+      "originalPdfPage": 22,
+      "printedPage": 42,
+      "family": "p22-t2-g3",
+      "models": [
+        "RNMG120400"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RCMX-PR8-25-32",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 21,
+      "originalPdfPage": 22,
+      "printedPage": 42,
+      "family": "p22-t2-g1",
+      "models": [
+        "RCMX250700-PR8",
+        "RCMX320900-PR8"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CNMG190612",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 22,
+      "originalPdfPage": 23,
+      "printedPage": 43,
+      "family": "p23-t1-g3",
+      "models": [
+        "CNMG190612"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CNMG-PR8",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 22,
+      "originalPdfPage": 23,
+      "printedPage": 43,
+      "family": "p23-t1-g1",
+      "models": [
+        "CNMG160612-PR8",
+        "CNMG190608-PR8",
+        "CNMG190612-PR8",
+        "CNMG190616-PR8",
+        "CNMG190624-PR8",
+        "CNMG250924-PR8"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CNMM-PR8",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 22,
+      "originalPdfPage": 23,
+      "printedPage": 43,
+      "family": "p23-t1-g2",
+      "models": [
+        "CNMM190612-PR8",
+        "CNMM190616-PR8",
+        "CNMM190624-PR8",
+        "CNMM250924-PR8"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMA190612",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 22,
+      "originalPdfPage": 23,
+      "printedPage": 44,
+      "family": "p23-t2-g2",
+      "models": [
+        "SNMA190612"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMG",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 22,
+      "originalPdfPage": 23,
+      "printedPage": 44,
+      "family": "p23-t2-g1",
+      "models": [
+        "SNMG190612",
+        "SNMG250924"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMG-PR8",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 22,
+      "originalPdfPage": 23,
+      "printedPage": 44,
+      "family": "p23-t2-g3",
+      "models": [
+        "SNMG150608-PR8",
+        "SNMG150612-PR8",
+        "SNMG190608-PR8",
+        "SNMG190612-PR8",
+        "SNMG190616-PR8",
+        "SNMG190624-PR8",
+        "SNMG250724-PR8",
+        "SNMG250924-PR8"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMM-PR8",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 22,
+      "originalPdfPage": 23,
+      "printedPage": 44,
+      "family": "p23-t2-g4",
+      "models": [
+        "SNMM190612-PR8",
+        "SNMM190616-PR8",
+        "SNMM190624-PR8",
+        "SNMM250924-PR8"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TBGT-W",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 45,
+      "family": "p24-t1-g5",
+      "models": [
+        "TBGT060102L-W",
+        "TBGT060104L-W"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TCGT-W",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 45,
+      "family": "p24-t1-g1",
+      "models": [
+        "TCGT110202L-W",
+        "TCGT110204L-W"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TPGT-W",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 45,
+      "family": "p24-t1-g4",
+      "models": [
+        "TPGT080202L-W",
+        "TPGT080204L-W",
+        "TPGT090202L-W",
+        "TPGT090204L-W",
+        "TPGT110302L-W",
+        "TPGT110304L-W"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TPGH-FS",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 45,
+      "family": "p24-t1-g3",
+      "models": [
+        "TPGH080204L-FS",
+        "TPGH090204L-FS",
+        "TPGH110304L-FS"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TNMG160404R-2G",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 45,
+      "family": "p24-t1-g2",
+      "models": [
+        "TNMG160404R-2G"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TCMT-HS2-09-11",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 46,
+      "family": "p24-t2-g1",
+      "models": [
+        "TCMT090204-HS2",
+        "TCMT090208-HS2",
+        "TCMT110204-HS2",
+        "TCMT110208-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TCMT-HS2-16",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 46,
+      "family": "p24-t2-g2",
+      "models": [
+        "TCMT16T304-HS2",
+        "TCMT16T308-HS2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TCMT-SM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 46,
+      "family": "p24-t2-g3",
+      "models": [
+        "TCMT110204-SM3",
+        "TCMT110208-SM3",
+        "TCMT16T304-SM3",
+        "TCMT16T308-SM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TCMT-PF3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 46,
+      "family": "p24-t2-g4",
+      "models": [
+        "TCMT090204-PF3",
+        "TCMT090208-PF3",
+        "TCMT110204-PF3",
+        "TCMT110208-PF3",
+        "TCMT16T304-PF3",
+        "TCMT16T308-PF3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TCMT-PM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 23,
+      "originalPdfPage": 24,
+      "printedPage": 46,
+      "family": "p24-t2-g5",
+      "models": [
+        "TCMT090202-PM4",
+        "TCMT090204-PM4",
+        "TCMT110202-PM4",
+        "TCMT110204-PM4",
+        "TCMT110208-PM4",
+        "TCMT16T304-PM4",
+        "TCMT16T308-PM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "CCGX-AL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 24,
+      "originalPdfPage": 25,
+      "printedPage": 47,
+      "family": "p25-t1-g1",
+      "models": [
+        "CCGX060202-AL",
+        "CCGX060204-AL",
+        "CCGX09T302-AL",
+        "CCGX09T304-AL",
+        "CCGX09T308-AL",
+        "CCGX120404-AL",
+        "CCGX120408-AL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "DCGX-AL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 24,
+      "originalPdfPage": 25,
+      "printedPage": 48,
+      "family": "p25-t2-g1",
+      "models": [
+        "DCGX070201-AL",
+        "DCGX070202-AL",
+        "DCGX070204-AL",
+        "DCGX070208-AL",
+        "DCGX11T302-AL",
+        "DCGX11T304-AL",
+        "DCGX11T308-AL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TCGX-AL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 25,
+      "originalPdfPage": 26,
+      "printedPage": 49,
+      "family": "p26-t1-g1",
+      "models": [
+        "TCGX090202-AL",
+        "TCGX110204-AL",
+        "TCGX16T304-AL",
+        "TCGX16T308-AL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "VCGX-AL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 25,
+      "originalPdfPage": 26,
+      "printedPage": 49,
+      "family": "p26-t2-g1",
+      "models": [
+        "VCGX110301-AL",
+        "VCGX110302-AL",
+        "VCGX110304-AL",
+        "VCGX160402-AL",
+        "VCGX160404-AL",
+        "VCGX160408-AL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RCGT-AL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 25,
+      "originalPdfPage": 26,
+      "printedPage": 50,
+      "family": "p26-t3-g1",
+      "models": [
+        "RCGT0803MO-AL",
+        "RCGT1003MO-AL",
+        "RCGT1204MO-AL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "T16IR-WS",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 30,
+      "originalPdfPage": 31,
+      "printedPage": 60,
+      "family": "p31-t1-g2",
+      "models": [
+        "T16IR-11WS",
+        "T16IR-14WS"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "T16ER-WS",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 30,
+      "originalPdfPage": 31,
+      "printedPage": 60,
+      "family": "p31-t1-g1",
+      "models": [
+        "T16ER-11WS",
+        "T16ER-14WS"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "T16IR-ISOS",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 31,
+      "originalPdfPage": 32,
+      "printedPage": 61,
+      "family": "p32-t1-g1",
+      "models": [
+        "T16IR-1.0ISOS",
+        "T16IR-1.5ISOS",
+        "T16IR-1.75ISOS",
+        "T16IR-2.0ISOS",
+        "T16IR-2.5ISOS",
+        "T16IR-3.0ISOS"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "T16ER-ISOS",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 31,
+      "originalPdfPage": 32,
+      "printedPage": 61,
+      "family": "p32-t1-g2",
+      "models": [
+        "T16ER-1.0ISOS",
+        "T16ER-1.25ISOS",
+        "T16ER-1.5ISOS",
+        "T16ER-1.75ISOS",
+        "T16ER-2.0ISOS",
+        "T16ER-2.5ISOS",
+        "T16ER-3.0ISOS"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "T16IR-T22IR-AG",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 31,
+      "originalPdfPage": 32,
+      "printedPage": 62,
+      "family": "p32-t2-g2",
+      "models": [
+        "T16IR-AG55S",
+        "T16IR-AG60S",
+        "T22IR-AG55S",
+        "T22IR-AG60S"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "T16ER-T22ER-AG",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 31,
+      "originalPdfPage": 32,
+      "printedPage": 62,
+      "family": "p32-t2-g1",
+      "models": [
+        "T16ER-AG55S",
+        "T16ER-AG60S",
+        "T22ER-AG55S",
+        "T22ER-AG60S"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "T22IR-ISO",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 32,
+      "originalPdfPage": 33,
+      "printedPage": 63,
+      "family": "p33-t1-g1",
+      "models": [
+        "T22IR-3.5ISO"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "T22ER-ISO",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 32,
+      "originalPdfPage": 33,
+      "printedPage": 63,
+      "family": "p33-t1-g2",
+      "models": [
+        "T22ER-3.5ISO",
+        "T22ER-4.0ISO"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "JSMN-N",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 34,
+      "originalPdfPage": 35,
+      "printedPage": 68,
+      "family": "p35-t1-g2",
+      "models": [
+        "JSMN150-02-N",
+        "JSMN200-02-N",
+        "JSMN250-02-N"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "JSMN-C",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 34,
+      "originalPdfPage": 35,
+      "printedPage": 68,
+      "family": "p35-t1-g1",
+      "models": [
+        "JSMN300-04-C",
+        "JSMN400-04-C",
+        "JSMN500-08-C",
+        "JSMN600-08-C"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "JRMN-C",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 34,
+      "originalPdfPage": 35,
+      "printedPage": 68,
+      "family": "p35-t1-g3",
+      "models": [
+        "JRMN200-10-C",
+        "JRMN300-15-C",
+        "JRMN400-20-C",
+        "JRMN500-25-C",
+        "JRMN600-30-C",
+        "JRMN800-40-C"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RCKT-DS3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 47,
+      "originalPdfPage": 48,
+      "printedPage": 93,
+      "family": "p48-t1-g1",
+      "models": [
+        "RCKT10T3MO-DS3",
+        "RCKT1204MO-DS3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RCKT1606MO-BR8",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 47,
+      "originalPdfPage": 48,
+      "printedPage": 93,
+      "family": "p48-t1-g2",
+      "models": [
+        "RCKT1606MO-BR8"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RPHT10T3MO-TC",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 47,
+      "originalPdfPage": 48,
+      "printedPage": 93,
+      "family": "p48-t1-g4",
+      "models": [
+        "RPHT10T3MO-TC"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RPHT1204MO-TC",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 47,
+      "originalPdfPage": 48,
+      "printedPage": 93,
+      "family": "p48-t1-g3",
+      "models": [
+        "RPHT1204MO-TC"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RPMW",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 47,
+      "originalPdfPage": 48,
+      "printedPage": 94,
+      "family": "p48-t2-g1",
+      "models": [
+        "RPMW08T2MOT",
+        "RPMW1003MO",
+        "RPMW10T3MO",
+        "RPMW1204MO"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RPMT-SL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 47,
+      "originalPdfPage": 48,
+      "printedPage": 94,
+      "family": "p48-t2-g2",
+      "models": [
+        "RPMT08T2MOE-SL",
+        "RPMT10T3MOE-SL",
+        "RPMT1204MO-SL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RPMT1204MO-DL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 47,
+      "originalPdfPage": 48,
+      "printedPage": 94,
+      "family": "p48-t2-g3",
+      "models": [
+        "RPMT1204MO-DL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RPMW-JM",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 47,
+      "originalPdfPage": 48,
+      "printedPage": 94,
+      "family": "p48-t2-g5",
+      "models": [
+        "RPMW08T2MOT-JM",
+        "RPMW1003MO-JM",
+        "RPMW1003MOS-JM"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RPMT-JM",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 47,
+      "originalPdfPage": 48,
+      "printedPage": 94,
+      "family": "p48-t2-g4",
+      "models": [
+        "RPMT1204MO-JM",
+        "RPMT1204MOS-JM"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RDMW-NR8",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 48,
+      "originalPdfPage": 49,
+      "printedPage": 95,
+      "family": "p49-t1-g1",
+      "models": [
+        "RDMW1204MO-NR8",
+        "RDMW1605MO-NR8"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RDMW",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 48,
+      "originalPdfPage": 49,
+      "printedPage": 95,
+      "family": "p49-t1-g2",
+      "models": [
+        "RDMW1204MO",
+        "RDMW1604MO",
+        "RDMW1605MO"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RDMT-SN",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 48,
+      "originalPdfPage": 49,
+      "printedPage": 95,
+      "family": "p49-t1-g3",
+      "models": [
+        "RDMT0802MO-SN",
+        "RDMT10T3MO-SN",
+        "RDMT1204MO-SN"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "APMT-FR",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 48,
+      "originalPdfPage": 49,
+      "printedPage": 96,
+      "family": "p49-t2-g3",
+      "models": [
+        "APMT1135PDER-FR",
+        "APMT160408PDER-FR"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "APMT-HM2",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 48,
+      "originalPdfPage": 49,
+      "printedPage": 96,
+      "family": "p49-t2-g2",
+      "models": [
+        "APMT1135PDER-HM2",
+        "APMT160408PDER-HM2"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "APMT-DL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 48,
+      "originalPdfPage": 49,
+      "printedPage": 96,
+      "family": "p49-t2-g1",
+      "models": [
+        "APMT1135PDER-DL",
+        "APMT160408PDER-DL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "APMT-JM",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 48,
+      "originalPdfPage": 49,
+      "printedPage": 96,
+      "family": "p49-t2-g4",
+      "models": [
+        "APMT11T308PDER-JM",
+        "APMT160408PDER-JM",
+        "APMT160412PDER-JM",
+        "APMT160416PDER-JM",
+        "APMT160420PDER-JM",
+        "APMT160424PDER-JM",
+        "APMT160430PDER-JM"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SEEN-SPKN",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 49,
+      "originalPdfPage": 50,
+      "printedPage": 97,
+      "family": "p50-t1-g1",
+      "models": [
+        "SEEN1203AFTN",
+        "SEEN1504AFTN",
+        "SPKN1203ERER",
+        "SPKN1203EDEL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SEET12T3-BS3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 49,
+      "originalPdfPage": 50,
+      "printedPage": 97,
+      "family": "p50-t2-g1",
+      "models": [
+        "SEET12T3-BS3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WPGT080615ZSR",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 49,
+      "originalPdfPage": 50,
+      "printedPage": 98,
+      "family": "p50-t3-g1",
+      "models": [
+        "WPGT080615ZSR"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "APKT1604PDR",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 50,
+      "originalPdfPage": 51,
+      "printedPage": 99,
+      "family": "p51-t1-g2",
+      "models": [
+        "APKT1604PDR"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "APKT1705PER-TT",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 50,
+      "originalPdfPage": 51,
+      "printedPage": 99,
+      "family": "p51-t1-g3",
+      "models": [
+        "APKT1705PER-TT"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "LNMU0303ER-GM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 50,
+      "originalPdfPage": 51,
+      "printedPage": 100,
+      "family": "p51-t2-g1",
+      "models": [
+        "LNMU0303ER-GM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "LOGU030310ER-GM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 50,
+      "originalPdfPage": 51,
+      "printedPage": 100,
+      "family": "p51-t2-g2",
+      "models": [
+        "LOGU030310ER-GM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "XOMX-M1-M2-M3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 51,
+      "originalPdfPage": 52,
+      "printedPage": 101,
+      "family": "p52-t1-g1",
+      "models": [
+        "XOMX10T308TR-M2",
+        "XOMX120408TR-M3",
+        "XOMX120412TR-M1"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "BLMP-TT",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 51,
+      "originalPdfPage": 52,
+      "printedPage": 101,
+      "family": "p52-t2-g1",
+      "models": [
+        "BLMP0603R-TT",
+        "BLMP0904R-TT"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "JDMT-RL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 51,
+      "originalPdfPage": 52,
+      "printedPage": 102,
+      "family": "p52-t3-g1",
+      "models": [
+        "JDMT070204R-RL",
+        "JDMT070208R-RL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SOMT-GM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 51,
+      "originalPdfPage": 52,
+      "printedPage": 102,
+      "family": "p52-t4-g1",
+      "models": [
+        "SOMT100420ER-GM3",
+        "SOMT140520ER-GM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "MPHW060308ZEL-RL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 52,
+      "originalPdfPage": 53,
+      "printedPage": 103,
+      "family": "p53-t1-g1",
+      "models": [
+        "MPHW060308ZEL-RL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SEMR-SEKR",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 52,
+      "originalPdfPage": 53,
+      "printedPage": 103,
+      "family": "p53-t2-g1",
+      "models": [
+        "SEMR1203AFTN",
+        "SEMR1504AFTN",
+        "SEKR1203AFTN"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SEMT13T3AGSN-ZY",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 52,
+      "originalPdfPage": 53,
+      "printedPage": 104,
+      "family": "p53-t3-g1",
+      "models": [
+        "SEMT13T3AGSN-ZY"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SEMT13T3AGSN-SL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 52,
+      "originalPdfPage": 53,
+      "printedPage": 104,
+      "family": "p53-t3-g2",
+      "models": [
+        "SEMT13T3AGSN-SL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SEKT1204AFTN-DR7",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 52,
+      "originalPdfPage": 53,
+      "printedPage": 104,
+      "family": "p53-t3-g3",
+      "models": [
+        "SEKT1204AFTN-DR7"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SDMT-CM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 53,
+      "originalPdfPage": 54,
+      "printedPage": 105,
+      "family": "p54-t1-g1",
+      "models": [
+        "SDMT09T312-CM3",
+        "SDMT120420-CM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SDMT-GM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 53,
+      "originalPdfPage": 54,
+      "printedPage": 105,
+      "family": "p54-t1-g2",
+      "models": [
+        "SDMT120512-GM3",
+        "SDMT150512-GM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SDMT-RL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 53,
+      "originalPdfPage": 54,
+      "printedPage": 105,
+      "family": "p54-t1-g4",
+      "models": [
+        "SDMT1205ZDTN-RL",
+        "SDMT1505ZDTN-RL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SDMT-GM4",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 53,
+      "originalPdfPage": 54,
+      "printedPage": 105,
+      "family": "p54-t1-g3",
+      "models": [
+        "SDMT120512-GM4",
+        "SDMT150512-GM4"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNGX1306ANTN-TT",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 53,
+      "originalPdfPage": 54,
+      "printedPage": 106,
+      "family": "p54-t2-g1",
+      "models": [
+        "SNGX1306ANTN-TT"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMX120512-WLT",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 53,
+      "originalPdfPage": 54,
+      "printedPage": 106,
+      "family": "p54-t2-g3",
+      "models": [
+        "SNMX120512-WLT"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SNMX1205ANN-WLT",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 53,
+      "originalPdfPage": 54,
+      "printedPage": 106,
+      "family": "p54-t2-g2",
+      "models": [
+        "SNMX1205ANN-WLT"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "ONMU050505-TN",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 54,
+      "originalPdfPage": 55,
+      "printedPage": 107,
+      "family": "p55-t1-g2",
+      "models": [
+        "ONMU050505-TN"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "ONMU080608-FM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 54,
+      "originalPdfPage": 55,
+      "printedPage": 107,
+      "family": "p55-t1-g1",
+      "models": [
+        "ONMU080608-FM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "PNMU0905XNER-GM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 54,
+      "originalPdfPage": 55,
+      "printedPage": 107,
+      "family": "p55-t2-g1",
+      "models": [
+        "PNMU0905XNER-GM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMU080608EN-GM3",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 54,
+      "originalPdfPage": 55,
+      "printedPage": 108,
+      "family": "p55-t3-g1",
+      "models": [
+        "WNMU080608EN-GM3"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WNMU060408-DM",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 54,
+      "originalPdfPage": 55,
+      "printedPage": 108,
+      "family": "p55-t3-g2",
+      "models": [
+        "WNMU060408-DM"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "XNEX-EM3-NR8",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 54,
+      "originalPdfPage": 55,
+      "printedPage": 108,
+      "family": "p55-t4-g1",
+      "models": [
+        "XNEX040304TR-EM3",
+        "XNEX040308TR-EM3",
+        "XNEX080608TR-NR8"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "HNGX0906ANSN-PLT",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 55,
+      "originalPdfPage": 56,
+      "printedPage": 109,
+      "family": "p56-t1-g2",
+      "models": [
+        "HNGX0906ANSN-PLT"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "HNGX0906ANSS-RLT",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 55,
+      "originalPdfPage": 56,
+      "printedPage": 109,
+      "family": "p56-t1-g1",
+      "models": [
+        "HNGX0906ANSS-RLT"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SPMT120408-JM",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 55,
+      "originalPdfPage": 56,
+      "printedPage": 110,
+      "family": "p56-t2-g1",
+      "models": [
+        "SPMT120408-JM"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WCMX-WCMT-ZY",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 59,
+      "originalPdfPage": 60,
+      "printedPage": 117,
+      "family": "p60-t1-g1",
+      "models": [
+        "WCMX030208-ZY",
+        "WCMX040208-ZY",
+        "WCMT050308-ZY",
+        "WCMT06T308-ZY",
+        "WCMT080412-ZY"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "WCMT-YM",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 59,
+      "originalPdfPage": 60,
+      "printedPage": 117,
+      "family": "p60-t1-g2",
+      "models": [
+        "WCMT030208-YM",
+        "WCMT040208-YM",
+        "WCMT050308-YM",
+        "WCMT06T308-YM",
+        "WCMT080412-YM"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "SPMG-TT",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 59,
+      "originalPdfPage": 60,
+      "printedPage": 118,
+      "family": "p60-t2-g1",
+      "models": [
+        "SPMG050204-TT",
+        "SPMG060204-TT",
+        "SPMG07T308-TT",
+        "SPMG090408-TT",
+        "SPMG110408-TT",
+        "SPMG140512-TT"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "R424.9-23",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 60,
+      "originalPdfPage": 61,
+      "printedPage": 119,
+      "family": "p61-t2-g1",
+      "models": [
+        "R424.9-13T308-23",
+        "R424.9-180608-23"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "TPMX-RG-LG",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 60,
+      "originalPdfPage": 61,
+      "printedPage": 120,
+      "family": "p61-t3-g1",
+      "models": [
+        "TPMX1403-RG",
+        "TPMX140308-LG",
+        "TPMX1704-RG",
+        "TPMX170408-LG",
+        "TPMX240512-LG",
+        "TPMX2405-RG",
+        "TPMX280716-LG",
+        "TPMX2807-RG"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "800-A",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 60,
+      "originalPdfPage": 61,
+      "printedPage": 120,
+      "family": "p61-t4-g1",
+      "models": [
+        "800-06A",
+        "800-07A",
+        "800-08A",
+        "800-10A",
+        "800-12A"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "800-CG",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 61,
+      "originalPdfPage": 62,
+      "printedPage": 121,
+      "family": "p62-t1-g3",
+      "models": [
+        "800-050308M-CG",
+        "800-06T308M-CG",
+        "800-08T308M-CG"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "800-IG",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 61,
+      "originalPdfPage": 62,
+      "printedPage": 121,
+      "family": "p62-t1-g6",
+      "models": [
+        "800-050308M-IG",
+        "800-06T308M-IG",
+        "800-08T308M-IG"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "800-PG",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 61,
+      "originalPdfPage": 62,
+      "printedPage": 121,
+      "family": "p62-t1-g1",
+      "models": [
+        "800-06T308H-PG",
+        "800-08T308H-PG",
+        "800-09T308H-PG",
+        "800-11T308H-PG"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "800-PL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 61,
+      "originalPdfPage": 62,
+      "printedPage": 121,
+      "family": "p62-t1-g4",
+      "models": [
+        "800-060308H-PL",
+        "800-08T308H-PL",
+        "800-09T308H-PL",
+        "800-11T308H-PL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "800-CL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 61,
+      "originalPdfPage": 62,
+      "printedPage": 121,
+      "family": "p62-t1-g5",
+      "models": [
+        "800-050308M-CL",
+        "800-06T308M-CL",
+        "800-08T308M-CL",
+        "800-10T308M-CL",
+        "800-12T308M-CL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "800-IL",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 61,
+      "originalPdfPage": 62,
+      "printedPage": 121,
+      "family": "p62-t1-g2",
+      "models": [
+        "800-050308M-IL",
+        "800-06T308M-IL",
+        "800-08T308M-IL",
+        "800-12T308M-IL"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "R800.24-CG",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 61,
+      "originalPdfPage": 62,
+      "printedPage": 122,
+      "family": "p62-t2-g1",
+      "models": [
+        "R800.24-06T308M-CG",
+        "R800.24-08T308M-CG",
+        "R800.24-10T308M-CG",
+        "R800.24-12T308M-CG"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "R800.24-IG",
+      "catalogue": "public/catalogue/Maivida_Catalogue_05_Inserts.pdf",
+      "pdfPage": 61,
+      "originalPdfPage": 62,
+      "printedPage": 122,
+      "family": "p62-t3-g1",
+      "models": [
+        "R800.24-06T308M-IG",
+        "R800.24-08T308M-IG",
+        "R800.24-12T308M-IG"
+      ],
+      "checks": [
+        "Complete embedded photograph matched to the original photo cell and visually reviewed.",
+        "Exact model rows, dimension units and model-specific grade symbols retained.",
+        "Blank grades and slash values are retained; no adjacent-row or ISO-code inference."
+      ]
+    },
+    {
+      "series": "RDMT-TN",
+      "officialPage": "https://www.jgcarbide.com/product/174.html",
+      "model": "RDMT10T3MO-TN",
+      "grades": [
+        "JGA10A"
+      ],
+      "checks": [
+        "Online-only TN variant. No SN dimensions or catalogue page transferred."
+      ]
+    }
+  ],
+  "sourceAnomalies": [
+    {
+      "model": "TNMG160412-PM4",
+      "note": "Original row prints I.C.12.70 and L22.00; retained as printed, confirm before order."
+    },
+    {
+      "model": "DNMG150608-SF3",
+      "note": "Original row prints L13.752; retained as printed, confirm before order."
+    }
+  ],
+  "listedCatalogueModels": 513,
+  "listedCatalogueGroups": 166,
+  "exclusions": "tests/fixtures/insert-image-exclusions.json"
+}

@@ -8,6 +8,8 @@ export type CatalogueImageApproval = {
   width: number;
   height: number;
   approvedModels: string[];
+  tableOnly?: boolean;
+  technicalSheets?: { src: string; width: number; height: number; sha256: string }[];
   quality: {
     clear: boolean;
     watermarkFree: boolean;
@@ -31,6 +33,17 @@ export function selectApprovedCatalogueSeries(
       || review.width !== 800 || review.height !== 600
       || !/^[a-f0-9]{64}$/.test(review.sha256)
       || !/^\/images\/series\/[a-z0-9]+(?:-[a-z0-9]+)*\.webp$/.test(review.image)) return [];
+    const sheets = item.technicalSheets ?? [];
+    const sheetReviews = review.technicalSheets ?? [];
+    if (sheets.length !== sheetReviews.length || sheets.some(sheet => {
+      const matches = sheetReviews.filter(checked => checked.src === sheet.src);
+      return matches.length !== 1 || !/^\/images\/specifications\/[a-z0-9]+(?:-[a-z0-9]+)*\.webp$/.test(sheet.src)
+        || !sheet.alt || sheet.width < 400 || sheet.height < 200
+        || matches[0].width !== sheet.width || matches[0].height !== sheet.height
+        || !/^[a-f0-9]{64}$/.test(matches[0].sha256);
+    })) return [];
+    if (item.specificationMode === "table")
+      return review.tableOnly && item.models.length === 0 && sheets.length > 0 ? [item] : [];
     const models = item.models.filter(model => review.approvedModels.includes(model.model));
     return models.length ? [{ ...item, models }] : [];
   });

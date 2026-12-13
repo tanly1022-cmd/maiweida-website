@@ -13,7 +13,7 @@ export const catalogueRanges = [
   { id: "holemaking", number: "02", title: "Holemaking", chinese: "孔加工刀具", heading: "Holemaking tools", pages: 22, contentPages: 20,
     filename: "Maivida_Catalogue_02_Holemaking.pdf", image: "/images/range-covers/indexable-u-drills-cover.webp",
     description: "Indexable U drills and holemaking tools, with body dimensions and insert references in one book.",
-    positioning: "Compare the featured UD20, UD30 and UD40 drill bodies by diameter, shank and overall length before confirming the insert and coolant setup." },
+    positioning: "Compare indexable drill bodies and boring tools by diameter, connection and overall length; confirm the insert and coolant setup in the matching model table." },
   { id: "milling", number: "03", title: "Milling", chinese: "铣削刀具", heading: "Indexable milling tools", pages: 70, contentPages: 68,
     filename: "Maivida_Catalogue_03_Milling.pdf", image: "/images/range-covers/indexable-milling-tools-cover.webp",
     description: "Indexable cutters for facing, shoulders, profiles and other milling operations.",
@@ -43,12 +43,19 @@ export function catalogueEnquiryHref(category: string, model?: string): string {
   return `mailto:sales@maivida.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
-export type CatalogueModel = { model: string; dimensions: string; material: string; grades?: string[] };
+export type CatalogueModel = {
+  model: string; dimensions: string; material: string; grades?: string[];
+  specifications?: { label: string; value: string }[];
+  gradeRecommendations?: { grade: string; recommendation: "main" | "general" | "available" }[];
+};
 export type CatalogueSeries = {
   category: RangeId; code: string; name: string; description: string; image: string;
-  pdfPage: number; printedPages: string; models: CatalogueModel[];
+  subcategory?: string;
+  specificationMode?: "table";
+  technicalSheets?: { src: string; width: number; height: number; alt: string }[];
+  pdfPage?: number; printedPages?: string; models: CatalogueModel[];
 };
-export type CatalogueRow = CatalogueModel & { series: string; pdfPage: number; printedPages: string };
+export type CatalogueRow = CatalogueModel & { series: string; pdfPage?: number; printedPages?: string };
 export function catalogueRows(series: CatalogueSeries[]): CatalogueRow[] {
   return series.flatMap(item => item.models.map(model => ({ ...model, series: item.code, pdfPage: item.pdfPage, printedPages: item.printedPages })));
 }

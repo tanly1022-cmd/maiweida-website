@@ -5,11 +5,17 @@ import { catalogueRanges, rangePath } from "../lib/catalogue";
 import { canonicalUrl, configuredGoogleVerification, productPath, STATIC_PAGE_PATHS } from "../lib/seo";
 import { absoluteUrl, site, siteOrigin } from "../lib/site";
 import { whatsappContact } from "../lib/whatsapp";
+import source from "../data/catalogue-series.json";
+import approvals from "../data/catalogue-image-approvals.json";
+import type { CatalogueSeries } from "../lib/catalogue";
+import { selectApprovedCatalogueSeries } from "../lib/catalogue-image-policy";
+import { seriesPath } from "../lib/catalogue-products";
 
 const root="out";
 assert.ok(existsSync(root),"Run npm run build first.");
 const read=(path:string)=>readFileSync(path,"utf8");
-const expected=new Map<string,string>(STATIC_PAGE_PATHS.map(path=>[canonicalUrl(path),path]));
+const detailPaths = selectApprovedCatalogueSeries(source as CatalogueSeries[], approvals).map(seriesPath);
+const expected=new Map<string,string>([...STATIC_PAGE_PATHS, ...detailPaths].map(path=>[canonicalUrl(path),path]));
 const xml=read(join(root,"sitemap.xml"));
 assert.match(xml,/<urlset[^>]+xmlns="http:\/\/www.sitemaps.org\/schemas\/sitemap\/0.9"/);
 assert.ok(Buffer.byteLength(xml,"utf8")<50*1024*1024,"Sitemap is too large.");
@@ -52,10 +58,12 @@ for(const [url,path] of expected){
   if(verification) assert.equal(attr(google[0],"content"),verification);
   if(path.startsWith("/products/")&&path!=="/products/"){
     const schemas=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match=>JSON.parse(match[1]));
-    const product=schemas.find(item=>item["@type"]==="CollectionPage");
-    assert.ok(product,"Range structured data missing: "+url);
+    const detail = detailPaths.includes(path);
+    const product=schemas.find(item=>item["@type"]===(detail ? "ProductGroup" : "CollectionPage"));
+    assert.ok(product,"Product or range structured data missing: "+url);
     assert.equal(product.url,url,"Structured-data URL differs from canonical: "+url);
     assert.ok(!product.offers && !product.aggregateRating && !product.review,"Do not invent prices or reviews: "+url);
+    if (detail) assert.ok(product.hasVariant?.length > 0, "Product variants missing: " + url);
   }
 }
 assert.equal(staticDescriptions.size,STATIC_PAGE_PATHS.length,"Static page descriptions must be distinct.");

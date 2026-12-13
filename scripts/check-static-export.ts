@@ -7,6 +7,7 @@ import source from "../data/catalogue-series.json";
 import approvals from "../data/catalogue-image-approvals.json";
 import { homeVideo } from "../lib/home-video";
 import { DEFAULT_SEO_TITLE } from "../lib/seo";
+import { seriesPath } from "../lib/catalogue-products";
 
 const root = "out";
 assert.ok(existsSync(root), "Run npm run build first.");
@@ -63,6 +64,7 @@ for (const range of catalogueRanges) {
     assert.match(html, /overflow-x-auto/);
     for (const item of selected) {
       assert.ok(html.includes(item.image), `${range.id}: missing reviewed series image ${item.code}`);
+      assert.ok(html.includes(`href="${seriesPath(item)}"`), `${range.id}: missing detail link ${item.code}`);
       for (const model of item.models) assert.ok(html.includes(model.model), `${range.id}: missing model ${model.model}`);
     }
   } else {
@@ -72,6 +74,17 @@ for (const range of catalogueRanges) {
   }
   assert.ok(html.includes(catalogueUrl(range)), `${range.id}: wrong book`);
   assert.ok(html.includes(`PDF · ${range.pages} pages`));
+}
+for (const item of approvedSeries) {
+  const path = seriesPath(item);
+  const file = join(root, path, "index.html");
+  assert.ok(existsSync(file), `Missing product detail: ${path}`);
+  const html = readFileSync(file, "utf8");
+  assert.ok(html.includes(item.image), `Missing detail image: ${item.code}`);
+  assert.ok(html.includes('id="model-specifications"'), `Missing online specifications: ${item.code}`);
+  assert.ok(html.includes('"@type":"ProductGroup"'), `Missing product schema: ${item.code}`);
+  for (const model of item.models) assert.ok(html.includes(model.model), `Missing detail model: ${model.model}`);
+  assert.match(html, /\/contact\/\?model=/, `Missing contextual enquiry: ${item.code}`);
 }
 for (const url of [catalogueIndex.url, ...catalogueRanges.map(catalogueUrl)]) {
   const file = join(root, url);

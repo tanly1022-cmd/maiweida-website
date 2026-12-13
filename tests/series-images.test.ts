@@ -12,20 +12,22 @@ type ImageSource = {
   series: string; image: string; sourcePage: string; sourceImage: string;
   sourceTitle: string; sourceSize: number[]; crop: number[]; scale: number;
   width: number; height: number; sha256: string; bytes: number;
+  extraction?: "embedded-image"; originalPdfPage?: number; pdfBounds?: number[];
 };
 const manifest: ImageSource[] = JSON.parse(readFileSync("tests/fixtures/series-images.json", "utf8"));
 
 test("six catalogue ranges remain, with only reviewed product families individually listed", () => {
   assert.equal(catalogueRanges.length, 6);
-  assert.deepEqual(new Set(series.map(item => item.category)), new Set(["holemaking", "milling", "turning", "tool-system"]));
-  assert.equal(series.length, 13);
-  assert.equal(catalogueRows(series).length, 36);
+  assert.deepEqual(new Set(series.map(item => item.category)), new Set(["holemaking", "milling", "turning", "tool-system", "inserts"]));
+  assert.equal(series.length, 357);
+  assert.equal(catalogueRows(series).length, 550);
   assert.equal(new Set(series.map(item => item.code)).size, series.length);
   for (const item of series) {
     assert.ok(existsSync(join("public", item.image)), item.image);
-    assert.ok(item.models.length > 0, item.code);
+    assert.ok(item.models.length > 0 || (item.specificationMode === "table" && item.technicalSheets?.length), item.code);
     assert.equal(new Set(item.models.map(model => model.model)).size, item.models.length);
-    assert.ok(item.pdfPage > 0 && item.printedPages);
+    if (item.pdfPage !== undefined) assert.ok(item.pdfPage > 0 && item.printedPages);
+    else assert.ok(item.specificationMode === "table" || item.code === "RDMT-TN");
     for (const model of item.models) assert.ok(model.dimensions && model.material, model.model);
   }
 });
@@ -37,8 +39,9 @@ test("refreshed images use model-based filenames and match their reviewed source
     assert.equal(series.find(row => row.code === item.series)?.image, item.image);
     assert.match(item.image, /^\/images\/series\/[a-z0-9]+(?:-[a-z0-9]+)*\.webp$/);
     assert.doesNotMatch(item.image, /sant|jgcarbide|supplier|item-\d/);
-    assert.match(item.sourcePage, /^https:\/\/www\.hnsant\.com\/product\/\d+\.html$/);
-    assert.equal(new URL(item.sourceImage).protocol, "https:");
+    assert.match(item.sourcePage, /^(?:https:\/\/www\.(?:hnsant|jgcarbide)\.com\/product\/\d+\.html|https:\/\/en\.hnsant\.com\/.*|catalogue:jinggong-cnc-2025-2026)$/);
+    if (item.sourceImage.startsWith("https://")) assert.equal(new URL(item.sourceImage).protocol, "https:");
+    else assert.match(item.sourceImage, /^page-\d+-(?:thumbnail|object-\d+)$/);
     const bytes = readFileSync(join("public", item.image));
     assert.equal(createHash("sha256").update(bytes).digest("hex"), item.sha256);
     assert.equal(bytes.byteLength, item.bytes);
@@ -48,21 +51,30 @@ test("refreshed images use model-based filenames and match their reviewed source
   }
 });
 
-test("reviewed crops stay within original pixels and never upscale the product", () => {
+test("reviewed crops preserve source bounds and record honest catalogue-native scaling", () => {
   for (const item of manifest) {
     const [left, top, right, bottom] = item.crop;
     assert.ok(left >= 0 && top >= 0 && right <= item.sourceSize[0] && bottom <= item.sourceSize[1]);
     assert.ok(right > left && bottom > top);
-    assert.ok(item.scale > 0 && item.scale <= 1, item.series);
+    assert.ok(item.scale > 0 && Number.isFinite(item.scale), item.series);
     assert.equal(item.width / item.height, 4 / 3);
-    assert.ok(item.sourceSize[0] >= 750, item.series);
+    if (item.extraction === "embedded-image") {
+      assert.match(item.sourceImage, /^page-\d+-object-\d+$/);
+      assert.ok(item.originalPdfPage && item.pdfBounds?.length === 4);
+      assert.ok(item.sourceSize[0] > 0 && item.sourceSize[1] > 0);
+      assert.ok(Math.abs(item.scale - Math.min(470 / (right - left), 420 / (bottom - top))) < 0.00001);
+    } else {
+      assert.ok(item.scale <= 1, item.series);
+      assert.ok(item.sourceSize[0] >= 750, item.series);
+    }
   }
 });
 
 test("unmatched low-resolution families are not advertised in the featured selection", () => {
-  for (const code of ["UD50", "AF02", "AF05", "DIN69871-ER", "CAT-ER", "BT-MTA"])
+  for (const code of ["UD50", "AC01", "AF05", "DIN69871-ER", "CAT-ER", "BT-MTA"])
     assert.ok(!series.some(item => item.code === code), code);
-  assert.deepEqual(series.filter(item => item.category === "milling").map(item => item.code), ["AF01", "AF03", "AF04", "AF06"]);
+  assert.equal(series.filter(item => item.category === "milling").length, 59);
+  for (const code of ["AF01", "AF02", "AF03", "AF04", "AF06", "PE14"]) assert.ok(series.some(item => item.code === code));
 });
 
 test("catalogue dimensions match the selected AF06 insert size and BT holder connection", () => {
@@ -77,10 +89,13 @@ test("catalogue dimensions match the selected AF06 insert size and BT holder con
   assert.equal(fmb.printedPages, "294");
 });
 
-test("unapproved SD models and watermarked insert families stay unlisted rather than using lookalikes", () => {
-  assert.deepEqual(series.filter(item => item.category === "solid-carbide" || item.category === "inserts"), []);
+test("unmatched SD models stay unlisted and only exact reviewed insert families are listed", () => {
+  assert.deepEqual(series.filter(item => item.category === "solid-carbide"), []);
   for (const code of ["SD-4E", "SD-4EL", "SD-4B", "SD-4BL", "SD Drills", "CNMG", "DNMG", "WNMG", "CCMT"])
     assert.ok(!series.some(item => item.code === code), code);
+  assert.equal(series.filter(item => item.category === "inserts").length, 167);
+  assert.equal(catalogueRows(series.filter(item => item.category === "inserts")).length, 514);
+  assert.equal(new Set(series.filter(item => item.category === "inserts").map(item => item.subcategory)).size, 7);
   assert.ok(!series.some(item => item.code.startsWith("SG") || item.models.some(model => model.model.startsWith("SG"))));
 });
 
@@ -103,7 +118,7 @@ test("every listed photograph and model has one explicit approval matching the s
 });
 
 test("a missing approval or mismatched series or image prevents listing", () => {
-  const item = series[0];
+  const item = series.find(item => item.models.length > 0)!;
   const review = approvals.find(review => review.series === item.code)!;
   assert.deepEqual(selectApprovedCatalogueSeries([item], []), []);
   assert.deepEqual(selectApprovedCatalogueSeries([item], [{ ...review, series: "unmatched" }]), []);
@@ -112,7 +127,7 @@ test("a missing approval or mismatched series or image prevents listing", () => 
 
 for (const flag of ["clear", "watermarkFree", "completeContour", "consistentFraming", "matchingSeries"] as const) {
   test(`a photograph failing ${flag} is not listed`, () => {
-    const item = series[0];
+    const item = series.find(item => item.models.length > 0)!;
     const review = approvals.find(review => review.series === item.code)!;
     const rejected = { ...review, quality: { ...review.quality, [flag]: false } };
     assert.deepEqual(selectApprovedCatalogueSeries([item], [rejected]), []);
@@ -120,7 +135,7 @@ for (const flag of ["clear", "watermarkFree", "completeContour", "consistentFram
 }
 
 test("missing quality review, invalid image size, checksum or filename prevents listing", () => {
-  const item = series[0];
+  const item = series.find(item => item.models.length > 0)!;
   const review = approvals.find(review => review.series === item.code)!;
   const invalidReviews: CatalogueImageApproval[] = [
     { ...review, quality: undefined as unknown as CatalogueImageApproval["quality"] },
@@ -135,13 +150,13 @@ test("missing quality review, invalid image size, checksum or filename prevents 
 });
 
 test("conflicting duplicate image approvals prevent listing", () => {
-  const item = series[0];
+  const item = series.find(item => item.models.length > 0)!;
   const review = approvals.find(review => review.series === item.code)!;
   assert.deepEqual(selectApprovedCatalogueSeries([item], [review, { ...review }]), []);
 });
 
 test("new unreviewed models stay out of a previously approved series", () => {
-  const item = series[0];
+  const item = series.find(item => item.models.length > 0)!;
   const review = approvals.find(review => review.series === item.code)!;
   const unreviewed = { ...item.models[0], model: "UNREVIEWED-MODEL" };
   assert.deepEqual(selectApprovedCatalogueSeries([{ ...item, models: [...item.models, unreviewed] }], [review]), [item]);
@@ -176,7 +191,7 @@ test("selected models remain searchable, while image captions do not claim every
   for (const row of rows) assert.ok(filterCatalogueRows(rows, row.model).some(found => found.model === row.model));
   const component = readFileSync("components/catalogue-range.tsx", "utf8");
   assert.doesNotMatch(component, /extracted from catalogue/);
-  assert.match(component, /series reference image/);
+  assert.match(readFileSync("components/catalogue-product-card.tsx", "utf8"), /series reference image/);
   assert.match(component, /photographed model may differ/);
-  assert.match(component, /object-contain/);
+  assert.match(readFileSync("components/catalogue-product-card.tsx", "utf8"), /object-contain/);
 });

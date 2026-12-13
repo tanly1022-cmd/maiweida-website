@@ -82,7 +82,7 @@ test("metadata route handlers are explicitly static and use the range page inven
   assert.match(robots,/userAgent: "\*", allow: "\/"/);
   assert.match(robots,/absoluteUrl\("\/sitemap\.xml"\)/);
   assert.doesNotMatch(sitemap,/import \{ products \}/);
-  assert.match(sitemap,/buildSitemapEntries\(\)/);
+  assert.match(sitemap,/buildSitemapEntries\(undefined, getAllCatalogueSeries\(\)\)/);
 });
 
 test("site uses the owner-supplied public token by default, with a validated environment override", () => {

@@ -14,16 +14,16 @@ function preflight(cwd: string) {
   });
 }
 
-test("build preflight accepts the approved sparse catalogue and all seven real PDF paths", () => {
-  assert.equal(source.filter(item => item.category === "solid-carbide" || item.category === "inserts").length, 0);
+test("build preflight accepts the expanded reviewed inserts and all seven real PDF paths", () => {
+  assert.equal(source.filter(item => item.category === "solid-carbide").length, 0);
   assert.equal(source.filter(item => item.category === "tool-system").length, 2);
   const result = preflight(project);
   assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /13 featured series, seven PDFs/);
+  assert.match(result.stdout, /357 featured series, seven PDFs/);
 });
 
 test("allowing sparse ranges still rejects missing PDFs and changed or missing reviewed images", async t => {
-  for (const failure of ["missing-pdf", "missing-image", "changed-image"] as const) {
+  for (const failure of ["missing-pdf", "missing-image", "changed-image", "missing-sheet", "changed-sheet"] as const) {
     await t.test(failure, () => {
       const fixture = mkdtempSync(join(tmpdir(), "maivida-preflight-"));
       try {
@@ -34,7 +34,7 @@ test("allowing sparse ranges still rejects missing PDFs and changed or missing r
         };
         for (const file of ["catalogue-series.json", "catalogue-image-approvals.json"])
           put(`data/${file}`, readFileSync(join(project, "data", file)));
-        for (const image of [...source.map(item => item.image), ...catalogueRanges.map(range => range.image)]) {
+        for (const image of [...source.flatMap(item => [item.image, ...(item.technicalSheets ?? []).map(sheet => sheet.src)]), ...catalogueRanges.map(range => range.image)]) {
           const target = join(fixture, "public", image);
           mkdirSync(dirname(target), { recursive: true });
           copyFileSync(join(project, "public", image), target);
@@ -44,11 +44,18 @@ test("allowing sparse ranges still rejects missing PDFs and changed or missing r
         const image = join(fixture, "public", source[0].image);
         if (failure === "missing-pdf") rmSync(join(fixture, "public", catalogueIndex.url));
         else if (failure === "missing-image") rmSync(image);
-        else writeFileSync(image, "unreviewed replacement");
+        else if (failure === "changed-image") writeFileSync(image, "unreviewed replacement");
+        else {
+          const sheet = join(fixture, "public", source.find(item => item.technicalSheets?.length)!.technicalSheets![0].src);
+          if (failure === "missing-sheet") rmSync(sheet);
+          else writeFileSync(sheet, "unreviewed table");
+        }
         const result = preflight(fixture);
         assert.equal(result.status, 1, result.stderr);
         assert.match(result.stderr, failure === "missing-pdf" ? /Missing catalogue:/
-          : failure === "missing-image" ? /Missing series image:/ : /Changed reviewed image:/);
+          : failure === "missing-image" ? /Missing series image:/
+          : failure === "changed-image" ? /Changed reviewed image:/
+          : failure === "missing-sheet" ? /Missing technical sheet:/ : /Changed technical sheet:/);
       } finally {
         assert.equal(dirname(resolve(fixture)), resolve(tmpdir()));
         rmSync(fixture, { recursive: true, force: true });

@@ -6,24 +6,32 @@ import { existsSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { catalogueIndex, catalogueRanges, catalogueUrl, type CatalogueSeries } from "../lib/catalogue";
 import { selectApprovedCatalogueSeries, type CatalogueImageApproval } from "../lib/catalogue-image-policy";
+import { seriesPath } from "../lib/catalogue-products";
 const series = JSON.parse(readFileSync("data/catalogue-series.json", "utf8")) as CatalogueSeries[];
 const approvals = JSON.parse(readFileSync("data/catalogue-image-approvals.json", "utf8")) as CatalogueImageApproval[];
 assert.deepEqual(selectApprovedCatalogueSeries(series, approvals), series, "Every listed series and model must have an approved photograph");
 assert.equal(new Set(series.map(item => item.code)).size, series.length, "Duplicate series codes");
+assert.equal(new Set(series.map(seriesPath)).size, series.length, "Duplicate product detail paths");
 for (const item of series) {
   assert.ok(catalogueRanges.some(range => range.id === item.category), `Unknown catalogue range: ${item.category}`);
+  assert.ok(item.models.every(model => model.specifications?.length), `Missing readable model parameters: ${item.code}`);
+  assert.equal(Boolean(item.pdfPage), Boolean(item.printedPages), `Incomplete catalogue page reference: ${item.code}`);
 }
 for (const range of catalogueRanges) {
   const selected = series.filter(item => item.category === range.id);
-  // Ranges without reviewed photographs intentionally retain only their PDF and enquiry.
-  assert.ok(selected.length <= 5, `${range.id}: expected at most 5 featured series`);
+  // Expanded ranges are paginated; approval and matching data determine inclusion.
   assert.ok(existsSync(join("public", range.image)), `Missing range cover: ${range.image}`);
   for (const item of selected) {
     const image = join("public", item.image);
     assert.ok(existsSync(image), `Missing series image: ${item.image}`);
     const review = approvals.find(review => review.series === item.code && review.image === item.image)!;
     assert.equal(createHash("sha256").update(readFileSync(image)).digest("hex"), review.sha256, `Changed reviewed image: ${item.image}`);
-    assert.ok(item.models.length > 0, `Missing model rows: ${item.code}`);
+    assert.ok(item.models.length > 0 || (item.specificationMode === "table" && item.technicalSheets?.length), `Missing model rows or matched parameter table: ${item.code}`);
+    for (const sheet of review.technicalSheets ?? []) {
+      const file = join("public", sheet.src);
+      assert.ok(existsSync(file), `Missing technical sheet: ${sheet.src}`);
+      assert.equal(createHash("sha256").update(readFileSync(file)).digest("hex"), sheet.sha256, `Changed technical sheet: ${sheet.src}`);
+    }
   }
 }
 for (const url of [catalogueIndex.url, ...catalogueRanges.map(catalogueUrl)]) {

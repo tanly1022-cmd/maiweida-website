@@ -1,0 +1,158 @@
+{
+  "reviewedAt": "2026-12-13",
+  "policy": "Withdraw the whole photographed group and its models when detail is visibly blurred. Retain original catalogue evidence privately.",
+  "records": [
+    {
+      "series": "CNMG-PF4",
+      "family": "p12-t1-g6",
+      "image": "/images/series/cnmg-pf4-turning-insert.webp",
+      "models": [
+        "CNMG120408-PF4"
+      ],
+      "reason": "Blocky edges and compression obscure the chipbreaker detail."
+    },
+    {
+      "series": "CNMG120404-SF3",
+      "family": "p13-t1-g2",
+      "image": "/images/series/cnmg120404-sf3-insert.webp",
+      "models": [
+        "CNMG120404-SF3"
+      ],
+      "reason": "Severe pixelation obscures the cutting edge and top-face detail."
+    },
+    {
+      "series": "DNMG150608-SF3",
+      "family": "p14-t1-g3",
+      "image": "/images/series/dnmg150608-sf3-insert.webp",
+      "models": [
+        "DNMG150608-SF3"
+      ],
+      "reason": "Severe pixelation obscures the cutting edge and chipbreaker."
+    },
+    {
+      "series": "SNMG120408-SM4",
+      "family": "p15-t1-g3",
+      "image": "/images/series/snmg120408-sm4-insert.webp",
+      "models": [
+        "SNMG120408-SM4"
+      ],
+      "reason": "Blocky compression makes the chipbreaker and perimeter indistinct."
+    },
+    {
+      "series": "VNMG160408-SM4",
+      "family": "p16-t2-g6",
+      "image": "/images/series/vnmg160408-sm4-insert.webp",
+      "models": [
+        "VNMG160408-SM4"
+      ],
+      "reason": "Blurred, compressed edges obscure the narrow tip and chipbreaker."
+    },
+    {
+      "series": "VNMG160408-SF3",
+      "family": "p16-t2-g7",
+      "image": "/images/series/vnmg160408-sf3-insert.webp",
+      "models": [
+        "VNMG160408-SF3"
+      ],
+      "reason": "Severe pixelation obscures the cutting edge and top-face detail."
+    },
+    {
+      "series": "WNMG080408-SF3",
+      "family": "p17-t1-g5",
+      "image": "/images/series/wnmg080408-sf3-insert.webp",
+      "models": [
+        "WNMG080408-SF3"
+      ],
+      "reason": "Blocky compression makes the chipbreaker and perimeter indistinct."
+    },
+    {
+      "series": "DCMT-SM3",
+      "family": "p18-t2-g3",
+      "image": "/images/series/dcmt-sm3-insert.webp",
+      "models": [
+        "DCMT070204-SM3",
+        "DCMT070208-SM3",
+        "DCMT11T304-SM3",
+        "DCMT11T308-SM3"
+      ],
+      "reason": "Soft edges and low-detail surfaces remain indistinct at detail-page size."
+    },
+    {
+      "series": "CCGT-SF2",
+      "family": "p20-t1-g1",
+      "image": "/images/series/ccgt-sf2-insert.webp",
+      "models": [
+        "CCGT060204-SF2",
+        "CCGT09T304-SF2"
+      ],
+      "reason": "Severe pixelation obscures the edge and hole transitions."
+    },
+    {
+      "series": "DCGT-SF2",
+      "family": "p20-t2-g1",
+      "image": "/images/series/dcgt-sf2-insert.webp",
+      "models": [
+        "DCGT070202-SF2",
+        "DCGT11T304-SF2"
+      ],
+      "reason": "Severe pixelation obscures the edge and hole transitions."
+    },
+    {
+      "series": "VCGT110204-SF2",
+      "family": "p21-t1-g1",
+      "image": "/images/series/vcgt110204-sf2-insert.webp",
+      "models": [
+        "VCGT110204-SF2"
+      ],
+      "reason": "Severe pixelation obscures the narrow cutting tip."
+    },
+    {
+      "series": "RCMX-PR8-16-20",
+      "family": "p22-t2-g2",
+      "image": "/images/series/rcmx-pr8-16-20-insert.webp",
+      "models": [
+        "RCMX160600-PR8",
+        "RCMX200600-PR8"
+      ],
+      "reason": "Blurred chipbreaker recesses and rim remain indistinct at detail-page size."
+    },
+    {
+      "series": "T11IR-A60",
+      "family": "p33-t2-g1",
+      "image": "/images/series/t11ir-a60-insert.webp",
+      "models": [
+        "T11IR-A60"
+      ],
+      "reason": "Blur and blocky surfaces obscure the thread-cutting tip."
+    },
+    {
+      "series": "APKT1003PDTR",
+      "family": "p51-t1-g1",
+      "image": "/images/series/apkt1003pdtr-insert.webp",
+      "models": [
+        "APKT1003PDTR"
+      ],
+      "reason": "Blur obscures the cutting edge and repeated chipbreaker recesses."
+    },
+    {
+      "series": "TPMT-22",
+      "family": "p61-t1-g2",
+      "image": "/images/series/tpmt-22-insert.webp",
+      "models": [
+        "TPMT16T312R-22",
+        "TPMT220612R-22"
+      ],
+      "reason": "Blurred perimeter and face detail remain indistinct at detail-page size."
+    },
+    {
+      "series": "TPMT-23",
+      "family": "p61-t1-g1",
+      "image": "/images/series/tpmt-23-insert.webp",
+      "models": [
+        "TPMT16T312R-23",
+        "TPMT220612R-23"
+      ],
+      "reason": "Blurred perimeter and face detail remain indistinct at detail-page size."
+    }
+  ]
+}

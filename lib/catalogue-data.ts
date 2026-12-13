@@ -15,6 +15,14 @@ export function getCatalogueSeries(category: RangeId): CatalogueSeries[] {
     const path = join(process.cwd(), "public", series.image);
     if (!existsSync(path)) return false;
     const review = approvals.find(item => item.series === series.code && item.image === series.image)!;
-    return createHash("sha256").update(readFileSync(path)).digest("hex") === review.sha256;
+    if (createHash("sha256").update(readFileSync(path)).digest("hex") !== review.sha256) return false;
+    return (review.technicalSheets ?? []).every(sheet => {
+      const file = join(process.cwd(), "public", sheet.src);
+      return existsSync(file) && createHash("sha256").update(readFileSync(file)).digest("hex") === sheet.sha256;
+    });
   });
+}
+
+export function getAllCatalogueSeries(): CatalogueSeries[] {
+  return [...new Set((source as CatalogueSeries[]).map(item => item.category))].flatMap(getCatalogueSeries);
 }

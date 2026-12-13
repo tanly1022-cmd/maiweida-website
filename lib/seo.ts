@@ -4,6 +4,8 @@ import { absoluteUrl, site } from "./site";
 import { CATALOGS_PATH } from "./catalog-downloads";
 import { endMillHeading, endMillSummary } from "./end-mill-catalog";
 import { catalogueRanges, rangePath } from "./catalogue";
+import { seriesPath } from "./catalogue-products";
+import type { CatalogueSeries } from "./catalogue";
 
 export const STATIC_PAGE_PATHS = ["/", "/products/", ...catalogueRanges.map(range => rangePath(range.id)), CATALOGS_PATH, "/custom/", "/about/", "/industries/", "/contact/"] as const;
 export const DEFAULT_SEO_TITLE = "MAIVIDA | Solid Carbide Tools, U Drills & Custom Tooling";
@@ -58,9 +60,10 @@ export function productMetadata(product: Product): Metadata {
   return pageMetadata(title, description, productPath(product.id), product.image);
 }
 
-export function buildSitemapEntries(_legacyProducts?: Pick<Product, "id">[]): MetadataRoute.Sitemap {
-  // Series tables replace per-model pages. Historical data must not republish retired URLs.
+export function buildSitemapEntries(_legacyProducts?: Pick<Product, "id">[], reviewedSeries: CatalogueSeries[] = []): MetadataRoute.Sitemap {
+  // Only reviewed series get new detail URLs; retired per-model URLs stay retired.
   const paths = new Set<string>(STATIC_PAGE_PATHS);
+  for (const item of reviewedSeries) paths.add(seriesPath(item));
   return [...paths].map(path => ({ url: canonicalUrl(path) }));
 }
 
