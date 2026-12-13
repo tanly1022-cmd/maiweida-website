@@ -8,6 +8,7 @@ import approvals from "../data/catalogue-image-approvals.json";
 import { homeVideo } from "../lib/home-video";
 import { DEFAULT_SEO_TITLE } from "../lib/seo";
 import { seriesPath } from "../lib/catalogue-products";
+import { checkCatalogueRange } from "./lib/check-catalogue-range";
 
 const root = "out";
 assert.ok(existsSync(root), "Run npm run build first.");
@@ -55,25 +56,9 @@ const approvedSeries = selectApprovedCatalogueSeries(source as CatalogueSeries[]
 for (const range of catalogueRanges) {
   const page = `products/${range.id}/index.html`;
   assert.ok(inventory.has(page), `Missing range page: ${page}`);
-  // React separates interpolated text with comments; compare the visible label.
-  const html = readFileSync(join(root, page), "utf8").replace(/<!--[\s\S]*?-->/g, "");
+  const html = readFileSync(join(root, page), "utf8");
   const selected = approvedSeries.filter(series => series.category === range.id);
-  for (const id of ["range-download", "range-enquiry"]) assert.ok(html.includes(`id="${id}"`), `${range.id}: missing ${id}`);
-  assert.equal(html.includes('id="specifications"'), selected.length > 0, `${range.id}: model table must match reviewed series`);
-  if (selected.length) {
-    assert.match(html, /overflow-x-auto/);
-    for (const item of selected) {
-      assert.ok(html.includes(item.image), `${range.id}: missing reviewed series image ${item.code}`);
-      assert.ok(html.includes(`href="${seriesPath(item)}"`), `${range.id}: missing detail link ${item.code}`);
-      for (const model of item.models) assert.ok(html.includes(model.model), `${range.id}: missing model ${model.model}`);
-    }
-  } else {
-    assert.ok(html.includes('id="range-availability"'), `${range.id}: missing catalogue-only notice`);
-    assert.match(html, /No models currently listed/);
-    assert.ok(!html.includes('id="featured-series"'), `${range.id}: unexpected empty product grid`);
-  }
-  assert.ok(html.includes(catalogueUrl(range)), `${range.id}: wrong book`);
-  assert.ok(html.includes(`PDF · ${range.pages} pages`));
+  checkCatalogueRange(html, range, selected);
 }
 for (const item of approvedSeries) {
   const path = seriesPath(item);
@@ -83,6 +68,10 @@ for (const item of approvedSeries) {
   assert.ok(html.includes(item.image), `Missing detail image: ${item.code}`);
   assert.ok(html.includes('id="model-specifications"'), `Missing online specifications: ${item.code}`);
   assert.ok(html.includes('"@type":"ProductGroup"'), `Missing product schema: ${item.code}`);
+  for (const sheet of item.technicalSheets ?? []) {
+    assert.ok(html.includes('id="technical-specifications"'), `Missing technical section: ${item.code}`);
+    assert.ok(html.includes(`src="${sheet.src}"`), `Missing technical sheet: ${item.code} ${sheet.src}`);
+  }
   for (const model of item.models) assert.ok(html.includes(model.model), `Missing detail model: ${model.model}`);
   assert.match(html, /\/contact\/\?model=/, `Missing contextual enquiry: ${item.code}`);
 }

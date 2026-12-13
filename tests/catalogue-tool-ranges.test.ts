@@ -7,6 +7,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { CatalogueProductCard } from "../components/catalogue-product-card";
 import { CatalogueTableEnquiry } from "../components/catalogue-table-enquiry";
+import { CatalogueTechnicalSheets } from "../components/catalogue-technical-sheets";
 import type { CatalogueSeries } from "../lib/catalogue";
 import { selectApprovedCatalogueSeries, type CatalogueImageApproval } from "../lib/catalogue-image-policy";
 import { seriesPath, seriesSchema } from "../lib/catalogue-products";
@@ -19,6 +20,22 @@ const provenance: {
   coverage: { key: string; status: string; series?: string; reason?: string }[];
 } = JSON.parse(readFileSync("tests/fixtures/tool-range-sources.json", "utf8"));
 const tables = series.filter(item => item.specificationMode === "table");
+
+test("inline and enlarged parameter images preserve source dimensions and load lazily", () => {
+  const sheets = tables.find(item => item.technicalSheets!.length > 1)!.technicalSheets!;
+  const html = renderToStaticMarkup(createElement(CatalogueTechnicalSheets, { sheets }));
+  const images = html.match(/<img\b[^>]*>/g)!;
+  assert.equal(images.length, sheets.length + 1);
+  for (const image of images) assert.match(image, /loading="lazy"/);
+  for (const sheet of sheets) {
+    const image = images.find(image => image.includes(`src="${sheet.src}"`))!;
+    assert.ok(image);
+    assert.ok(image.includes(`width="${sheet.width}"`));
+    assert.ok(image.includes(`height="${sheet.height}"`));
+  }
+  assert.match(html, /<dialog\b/);
+  assert.match(html, /Original size/);
+});
 
 test("all included tool families have matched native-resolution parameter sheets", () => {
   assert.equal(provenance.records.length, 188);
