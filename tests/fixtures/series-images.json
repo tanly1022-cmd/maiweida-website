@@ -9172,5 +9172,997 @@
     "height": 600,
     "sha256": "692653102a42268bae2a91317f1eea71a48d2ad2ce1f037a0fb5bec7b11bff9f",
     "bytes": 19664
+  },
+  {
+    "series": "SD-2E",
+    "image": "/images/series/sd-2e-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-3-object-8378",
+    "sourceTitle": "SD-2E SD-2E 2-flute square end mills with straight shank",
+    "sourceSize": [
+      512,
+      59
+    ],
+    "crop": [
+      0,
+      0,
+      512,
+      59
+    ],
+    "scale": 1.25,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "b38511f4af1540b3050762c0175861578c3ade9db9ab4de7f68c78fb5fc885ab",
+    "bytes": 14428,
+    "extraction": "embedded-image",
+    "originalPdfPage": 3,
+    "pdfBounds": [
+      705.728515625,
+      215.22564697265625,
+      889.8140258789062,
+      236.43603515625
+    ]
+  },
+  {
+    "series": "SD-4E",
+    "image": "/images/series/sd-4e-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-4-object-8510",
+    "sourceTitle": "SD-4E SD-4E 4-flute square end mills with straight shank",
+    "sourceSize": [
+      410,
+      53
+    ],
+    "crop": [
+      0,
+      0,
+      410,
+      53
+    ],
+    "scale": 1.5609756097560976,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "46accafbdfdacaac03aaec0835966cd94718227b4fbcf9fd9d74bd6f6e0285ee",
+    "bytes": 16812,
+    "extraction": "embedded-image",
+    "originalPdfPage": 4,
+    "pdfBounds": [
+      118.64208984375,
+      211.95318603515625,
+      266.01043701171875,
+      230.9517822265625
+    ]
+  },
+  {
+    "series": "SD-4EL",
+    "image": "/images/series/sd-4el-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-4-object-8511",
+    "sourceTitle": "SD-4EL SD-4EL 4-flute square end mills with long cutting edge",
+    "sourceSize": [
+      544,
+      55
+    ],
+    "crop": [
+      0,
+      0,
+      544,
+      55
+    ],
+    "scale": 1.1764705882352942,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "36f88ceeb4c5fef5664f4c377437ae6f67793ce2c8f993ea3c65dc9b6630c888",
+    "bytes": 14828,
+    "extraction": "embedded-image",
+    "originalPdfPage": 4,
+    "pdfBounds": [
+      722.212890625,
+      222.6807098388672,
+      917.9566040039062,
+      242.29937744140625
+    ]
+  },
+  {
+    "series": "SD-2B",
+    "image": "/images/series/sd-2b-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-5-object-8531",
+    "sourceTitle": "SD-2B SD-2B 2-flute ball-nose end mills with straight shank",
+    "sourceSize": [
+      434,
+      54
+    ],
+    "crop": [
+      0,
+      0,
+      434,
+      54
+    ],
+    "scale": 1.4746543778801844,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "c9e7be77a58bf216e7976059cc04561e5453e4dda4a3fd339f0dfbaef0e9c337",
+    "bytes": 17338,
+    "extraction": "embedded-image",
+    "originalPdfPage": 5,
+    "pdfBounds": [
+      128.0888671875,
+      205.7866973876953,
+      284.2060546875,
+      225.06982421875
+    ]
+  },
+  {
+    "series": "SD-2BL",
+    "image": "/images/series/sd-2bl-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-5-object-8519",
+    "sourceTitle": "SD-2BL SD-2BL 2-flute ball-nose end mills with long shank",
+    "sourceSize": [
+      527,
+      54
+    ],
+    "crop": [
+      0,
+      0,
+      527,
+      54
+    ],
+    "scale": 1.2144212523719164,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "c76f51e1cd9ab5e1ffdacccee2beccaa7deb017d40baaa9121a32488e8f70fc4",
+    "bytes": 17072,
+    "extraction": "embedded-image",
+    "originalPdfPage": 5,
+    "pdfBounds": [
+      714.169921875,
+      213.38482666015625,
+      903.71337890625,
+      232.66595458984375
+    ]
+  },
+  {
+    "series": "SD-4B",
+    "image": "/images/series/sd-4b-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-6-object-8640",
+    "sourceTitle": "SD-4B SD-4B 4-flute ball-nose end mills with straight shank",
+    "sourceSize": [
+      423,
+      54
+    ],
+    "crop": [
+      0,
+      0,
+      423,
+      54
+    ],
+    "scale": 1.5130023640661938,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "3297994e083dd3a06ea42f2f73a6e9ebbd762835a130603e22ae56aed7c9907d",
+    "bytes": 16610,
+    "extraction": "embedded-image",
+    "originalPdfPage": 6,
+    "pdfBounds": [
+      135.7294921875,
+      209.8667449951172,
+      287.8030700683594,
+      229.28741455078125
+    ]
+  },
+  {
+    "series": "SD-4BL",
+    "image": "/images/series/sd-4bl-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-6-object-8641",
+    "sourceTitle": "SD-4BL SD-4BL 4-flute ball-nose end mills with long shank",
+    "sourceSize": [
+      562,
+      57
+    ],
+    "crop": [
+      0,
+      0,
+      562,
+      57
+    ],
+    "scale": 1.1387900355871887,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "75d1b106dd31dabacf64e71c65938a413684c0f9f3059240622ee92e2e967163",
+    "bytes": 15580,
+    "extraction": "embedded-image",
+    "originalPdfPage": 6,
+    "pdfBounds": [
+      717.3134765625,
+      215.30667114257812,
+      919.5570068359375,
+      235.7855224609375
+    ]
+  },
+  {
+    "series": "SD-2R",
+    "image": "/images/series/sd-2r-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-7-object-8715",
+    "sourceTitle": "SD-2R SD-2R 2-flute corner-radius end mills with straight shank",
+    "sourceSize": [
+      470,
+      56
+    ],
+    "crop": [
+      0,
+      0,
+      470,
+      56
+    ],
+    "scale": 1.3617021276595744,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "2b221f610223eea5c7c9c6a244b8a6862b37a311efe5dcb3690b780780a8d370",
+    "bytes": 16726,
+    "extraction": "embedded-image",
+    "originalPdfPage": 7,
+    "pdfBounds": [
+      119.3701171875,
+      212.1621551513672,
+      288.3388671875,
+      232.1939697265625
+    ]
+  },
+  {
+    "series": "SD-4R",
+    "image": "/images/series/sd-4r-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-7-object-8714",
+    "sourceTitle": "SD-4R SD-4R 4-flute corner-radius end mills with straight shank",
+    "sourceSize": [
+      436,
+      53
+    ],
+    "crop": [
+      0,
+      0,
+      436,
+      53
+    ],
+    "scale": 1.4678899082568808,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "e891651aba121911fc45d7c04917aa9a1423fbcfaf6aeb590a8dfd0fdde71761",
+    "bytes": 16668,
+    "extraction": "embedded-image",
+    "originalPdfPage": 7,
+    "pdfBounds": [
+      735.84033203125,
+      211.93463134765625,
+      892.7545166015625,
+      230.957763671875
+    ]
+  },
+  {
+    "series": "SD-4RL",
+    "image": "/images/series/sd-4rl-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-8-object-8714",
+    "sourceTitle": "SD-4RL SD-4RL 4-flute corner-radius end mills with long cutting edge",
+    "sourceSize": [
+      436,
+      53
+    ],
+    "crop": [
+      0,
+      0,
+      436,
+      53
+    ],
+    "scale": 1.4678899082568808,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "e891651aba121911fc45d7c04917aa9a1423fbcfaf6aeb590a8dfd0fdde71761",
+    "bytes": 16668,
+    "extraction": "embedded-image",
+    "originalPdfPage": 8,
+    "pdfBounds": [
+      138.1318359375,
+      209.80584716796875,
+      295.0460510253906,
+      228.8289794921875
+    ]
+  },
+  {
+    "series": "SG-2E",
+    "image": "/images/series/sg-2e-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-8-object-8378",
+    "sourceTitle": "SG-2E SG-2E 2-flute square end mills with straight shank",
+    "sourceSize": [
+      512,
+      59
+    ],
+    "crop": [
+      0,
+      0,
+      512,
+      59
+    ],
+    "scale": 1.25,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "b38511f4af1540b3050762c0175861578c3ade9db9ab4de7f68c78fb5fc885ab",
+    "bytes": 14428,
+    "extraction": "embedded-image",
+    "originalPdfPage": 8,
+    "pdfBounds": [
+      705.8603515625,
+      219.84686279296875,
+      889.9458618164062,
+      241.0572509765625
+    ]
+  },
+  {
+    "series": "SG-4E",
+    "image": "/images/series/sg-4e-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-9-object-8510",
+    "sourceTitle": "SG-4E SG-4E 4-flute square end mills with straight shank",
+    "sourceSize": [
+      410,
+      53
+    ],
+    "crop": [
+      0,
+      0,
+      410,
+      53
+    ],
+    "scale": 1.5609756097560976,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "46accafbdfdacaac03aaec0835966cd94718227b4fbcf9fd9d74bd6f6e0285ee",
+    "bytes": 16812,
+    "extraction": "embedded-image",
+    "originalPdfPage": 9,
+    "pdfBounds": [
+      118.64208984375,
+      211.95318603515625,
+      266.01043701171875,
+      230.9517822265625
+    ]
+  },
+  {
+    "series": "SG-4EL",
+    "image": "/images/series/sg-4el-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-9-object-8511",
+    "sourceTitle": "SG-4EL SG-4EL 4-flute square end mills with long cutting edge",
+    "sourceSize": [
+      544,
+      55
+    ],
+    "crop": [
+      0,
+      0,
+      544,
+      55
+    ],
+    "scale": 1.1764705882352942,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "36f88ceeb4c5fef5664f4c377437ae6f67793ce2c8f993ea3c65dc9b6630c888",
+    "bytes": 14828,
+    "extraction": "embedded-image",
+    "originalPdfPage": 9,
+    "pdfBounds": [
+      722.212890625,
+      222.6807098388672,
+      917.9566040039062,
+      242.29937744140625
+    ]
+  },
+  {
+    "series": "SG-2B",
+    "image": "/images/series/sg-2b-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-10-object-8531",
+    "sourceTitle": "SG-2B SG-2B 2-flute ball-nose end mills with straight shank",
+    "sourceSize": [
+      434,
+      54
+    ],
+    "crop": [
+      0,
+      0,
+      434,
+      54
+    ],
+    "scale": 1.4746543778801844,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "c9e7be77a58bf216e7976059cc04561e5453e4dda4a3fd339f0dfbaef0e9c337",
+    "bytes": 17338,
+    "extraction": "embedded-image",
+    "originalPdfPage": 10,
+    "pdfBounds": [
+      128.0888671875,
+      205.7866973876953,
+      284.2060546875,
+      225.06982421875
+    ]
+  },
+  {
+    "series": "SG-2BL",
+    "image": "/images/series/sg-2bl-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-10-object-8519",
+    "sourceTitle": "SG-2BL SG-2BL 2-flute ball-nose end mills with long shank",
+    "sourceSize": [
+      527,
+      54
+    ],
+    "crop": [
+      0,
+      0,
+      527,
+      54
+    ],
+    "scale": 1.2144212523719164,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "c76f51e1cd9ab5e1ffdacccee2beccaa7deb017d40baaa9121a32488e8f70fc4",
+    "bytes": 17072,
+    "extraction": "embedded-image",
+    "originalPdfPage": 10,
+    "pdfBounds": [
+      714.169921875,
+      213.38482666015625,
+      903.71337890625,
+      232.66595458984375
+    ]
+  },
+  {
+    "series": "SG-4B",
+    "image": "/images/series/sg-4b-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-11-object-8640",
+    "sourceTitle": "SG-4B SG-4B 4-flute ball-nose end mills with straight shank",
+    "sourceSize": [
+      423,
+      54
+    ],
+    "crop": [
+      0,
+      0,
+      423,
+      54
+    ],
+    "scale": 1.5130023640661938,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "3297994e083dd3a06ea42f2f73a6e9ebbd762835a130603e22ae56aed7c9907d",
+    "bytes": 16610,
+    "extraction": "embedded-image",
+    "originalPdfPage": 11,
+    "pdfBounds": [
+      135.7294921875,
+      209.8667449951172,
+      287.8030700683594,
+      229.28741455078125
+    ]
+  },
+  {
+    "series": "SG-4BL",
+    "image": "/images/series/sg-4bl-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-11-object-8641",
+    "sourceTitle": "SG-4BL SG-4BL 4-flute ball-nose end mills with long shank",
+    "sourceSize": [
+      562,
+      57
+    ],
+    "crop": [
+      0,
+      0,
+      562,
+      57
+    ],
+    "scale": 1.1387900355871887,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "75d1b106dd31dabacf64e71c65938a413684c0f9f3059240622ee92e2e967163",
+    "bytes": 15580,
+    "extraction": "embedded-image",
+    "originalPdfPage": 11,
+    "pdfBounds": [
+      717.3134765625,
+      215.30667114257812,
+      919.5570068359375,
+      235.7855224609375
+    ]
+  },
+  {
+    "series": "SG-2R",
+    "image": "/images/series/sg-2r-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-12-object-8715",
+    "sourceTitle": "SG-2R SG-2R 2-flute corner-radius end mills with straight shank",
+    "sourceSize": [
+      470,
+      56
+    ],
+    "crop": [
+      0,
+      0,
+      470,
+      56
+    ],
+    "scale": 1.3617021276595744,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "2b221f610223eea5c7c9c6a244b8a6862b37a311efe5dcb3690b780780a8d370",
+    "bytes": 16726,
+    "extraction": "embedded-image",
+    "originalPdfPage": 12,
+    "pdfBounds": [
+      118.80908203125,
+      212.7891082763672,
+      287.77783203125,
+      232.8209228515625
+    ]
+  },
+  {
+    "series": "SG-4R",
+    "image": "/images/series/sg-4r-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-12-object-8714",
+    "sourceTitle": "SG-4R SG-4R 4-flute corner-radius end mills with straight shank",
+    "sourceSize": [
+      436,
+      53
+    ],
+    "crop": [
+      0,
+      0,
+      436,
+      53
+    ],
+    "scale": 1.4678899082568808,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "e891651aba121911fc45d7c04917aa9a1423fbcfaf6aeb590a8dfd0fdde71761",
+    "bytes": 16668,
+    "extraction": "embedded-image",
+    "originalPdfPage": 12,
+    "pdfBounds": [
+      735.84033203125,
+      211.93463134765625,
+      892.7545166015625,
+      230.957763671875
+    ]
+  },
+  {
+    "series": "AL-2E",
+    "image": "/images/series/al-2e-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-13-object-6489",
+    "sourceTitle": "AL-2E AL-2E 2-flute square end mills with straight shank",
+    "sourceSize": [
+      672,
+      77
+    ],
+    "crop": [
+      0,
+      0,
+      672,
+      77
+    ],
+    "scale": 0.9523809523809523,
+    "rotation": 205,
+    "width": 800,
+    "height": 600,
+    "sha256": "1aaaef5d41b2ef6e69437625a70f405a566aaadaff27ce71e0d2fbf83085b822",
+    "bytes": 11416,
+    "extraction": "embedded-image",
+    "originalPdfPage": 13,
+    "pdfBounds": [
+      112.26417541503906,
+      220.1263427734375,
+      273.484375,
+      238.5693817138672
+    ]
+  },
+  {
+    "series": "AL-2EL",
+    "image": "/images/series/al-2el-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-13-object-6491",
+    "sourceTitle": "AL-2EL AL-2EL 2-flute square end mills with long cutting edge",
+    "sourceSize": [
+      798,
+      71
+    ],
+    "crop": [
+      0,
+      0,
+      798,
+      71
+    ],
+    "scale": 0.8020050125313283,
+    "rotation": 205,
+    "width": 800,
+    "height": 600,
+    "sha256": "f89c6cd4e52eba2a906b24e98c9a22e49d6d6de3259fb9ab93db5276f593dd0a",
+    "bytes": 13570,
+    "extraction": "embedded-image",
+    "originalPdfPage": 13,
+    "pdfBounds": [
+      707.84765625,
+      219.38397216796875,
+      899.1865234375,
+      236.3906707763672
+    ]
+  },
+  {
+    "series": "AL-3E",
+    "image": "/images/series/al-3e-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-14-object-6727",
+    "sourceTitle": "AL-3E AL-3E 3-flute square end mills with straight shank",
+    "sourceSize": [
+      671,
+      77
+    ],
+    "crop": [
+      0,
+      0,
+      671,
+      77
+    ],
+    "scale": 0.9538002980625931,
+    "rotation": 205,
+    "width": 800,
+    "height": 600,
+    "sha256": "2068ce0ad18201d9f4a85910fcc82f3b1cc51436b8f6d793e62cc74210498929",
+    "bytes": 18360,
+    "extraction": "embedded-image",
+    "originalPdfPage": 14,
+    "pdfBounds": [
+      115.24853515625,
+      218.31329345703125,
+      276.2080078125,
+      236.7295379638672
+    ]
+  },
+  {
+    "series": "AL-3EL",
+    "image": "/images/series/al-3el-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-14-object-6729",
+    "sourceTitle": "AL-3EL AL-3EL 3-flute square end mills with long cutting edge",
+    "sourceSize": [
+      782,
+      78
+    ],
+    "crop": [
+      0,
+      0,
+      782,
+      78
+    ],
+    "scale": 0.8184143222506394,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "0b14cbbd783473f0bdb5a779ac583d9d2001aa535a2831094d96c66c27591d0a",
+    "bytes": 13556,
+    "extraction": "embedded-image",
+    "originalPdfPage": 14,
+    "pdfBounds": [
+      719.0537109375,
+      222.30233764648438,
+      906.53662109375,
+      240.8062744140625
+    ]
+  },
+  {
+    "series": "AL-2B",
+    "image": "/images/series/al-2b-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-15-object-6898",
+    "sourceTitle": "AL-2B AL-2B 2-flute ball-nose end mills with straight shank",
+    "sourceSize": [
+      687,
+      77
+    ],
+    "crop": [
+      0,
+      0,
+      687,
+      77
+    ],
+    "scale": 0.9315866084425036,
+    "rotation": 205,
+    "width": 800,
+    "height": 600,
+    "sha256": "62480f4aca22ff83cbaa71b21999d4590a9c9dc74ce61529a2b1a8f86eab8f8a",
+    "bytes": 13206,
+    "extraction": "embedded-image",
+    "originalPdfPage": 15,
+    "pdfBounds": [
+      114.42739868164062,
+      206.0517578125,
+      279.0751953125,
+      224.47708129882812
+    ]
+  },
+  {
+    "series": "SD03",
+    "image": "/images/series/sd03-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-15-object-8835",
+    "sourceTitle": "SD03 SD03 3D external coolant solid carbide drills",
+    "sourceSize": [
+      521,
+      49
+    ],
+    "crop": [
+      0,
+      0,
+      521,
+      49
+    ],
+    "scale": 1.2284069097888675,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "9740ff6b61589549dca269514a2e0ea12a5d3f71a5487c9e68ae646588dbff6a",
+    "bytes": 14644,
+    "extraction": "embedded-image",
+    "originalPdfPage": 15,
+    "pdfBounds": [
+      709.0925903320312,
+      166.48248291015625,
+      896.5556640625,
+      183.99224853515625
+    ]
+  },
+  {
+    "series": "SD05",
+    "image": "/images/series/sd05-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-15-object-8835",
+    "sourceTitle": "SD05 SD05 5D external coolant solid carbide drills",
+    "sourceSize": [
+      521,
+      49
+    ],
+    "crop": [
+      0,
+      0,
+      521,
+      49
+    ],
+    "scale": 1.2284069097888675,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "9740ff6b61589549dca269514a2e0ea12a5d3f71a5487c9e68ae646588dbff6a",
+    "bytes": 14644,
+    "extraction": "embedded-image",
+    "originalPdfPage": 15,
+    "pdfBounds": [
+      709.0925903320312,
+      166.48248291015625,
+      896.5556640625,
+      183.99224853515625
+    ]
+  },
+  {
+    "series": "SD03C",
+    "image": "/images/series/sd03c-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-15-object-8834",
+    "sourceTitle": "SD03C SD03C 3D internal coolant solid carbide drills",
+    "sourceSize": [
+      528,
+      42
+    ],
+    "crop": [
+      0,
+      0,
+      528,
+      42
+    ],
+    "scale": 1.2121212121212122,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "8a9a6163b257a1db6bd34d8ff8e7e855594cefc5d2bf88de7c00cad764730cdb",
+    "bytes": 14566,
+    "extraction": "embedded-image",
+    "originalPdfPage": 15,
+    "pdfBounds": [
+      709.2009887695312,
+      233.11529541015625,
+      899.251953125,
+      248.1939239501953
+    ]
+  },
+  {
+    "series": "SD05C",
+    "image": "/images/series/sd05c-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-15-object-8834",
+    "sourceTitle": "SD05C SD05C 5D internal coolant solid carbide drills",
+    "sourceSize": [
+      528,
+      42
+    ],
+    "crop": [
+      0,
+      0,
+      528,
+      42
+    ],
+    "scale": 1.2121212121212122,
+    "rotation": 25,
+    "width": 800,
+    "height": 600,
+    "sha256": "8a9a6163b257a1db6bd34d8ff8e7e855594cefc5d2bf88de7c00cad764730cdb",
+    "bytes": 14566,
+    "extraction": "embedded-image",
+    "originalPdfPage": 15,
+    "pdfBounds": [
+      709.2009887695312,
+      233.11529541015625,
+      899.251953125,
+      248.1939239501953
+    ]
+  },
+  {
+    "series": "TD03",
+    "image": "/images/series/td03-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-34-object-9041",
+    "sourceTitle": "TD03 TD03 3D external coolant solid carbide drills",
+    "sourceSize": [
+      473,
+      48
+    ],
+    "crop": [
+      0,
+      0,
+      473,
+      48
+    ],
+    "scale": 1.3530655391120507,
+    "rotation": 205,
+    "width": 800,
+    "height": 600,
+    "sha256": "e51169e7e5c6ffc26a725c7dce6d8b1740a34ee840a7a6131c576f1674aa5a3c",
+    "bytes": 13964,
+    "extraction": "embedded-image",
+    "originalPdfPage": 34,
+    "pdfBounds": [
+      111.94921875,
+      167.8364715576172,
+      282.0277099609375,
+      184.8443603515625
+    ]
+  },
+  {
+    "series": "TD05",
+    "image": "/images/series/td05-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-34-object-9041",
+    "sourceTitle": "TD05 TD05 5D external coolant solid carbide drills",
+    "sourceSize": [
+      473,
+      48
+    ],
+    "crop": [
+      0,
+      0,
+      473,
+      48
+    ],
+    "scale": 1.3530655391120507,
+    "rotation": 205,
+    "width": 800,
+    "height": 600,
+    "sha256": "e51169e7e5c6ffc26a725c7dce6d8b1740a34ee840a7a6131c576f1674aa5a3c",
+    "bytes": 13964,
+    "extraction": "embedded-image",
+    "originalPdfPage": 34,
+    "pdfBounds": [
+      111.94921875,
+      167.8364715576172,
+      282.0277099609375,
+      184.8443603515625
+    ]
+  },
+  {
+    "series": "TD03C",
+    "image": "/images/series/td03c-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-34-object-9041",
+    "sourceTitle": "TD03C TD03C 3D internal coolant solid carbide drills",
+    "sourceSize": [
+      473,
+      48
+    ],
+    "crop": [
+      0,
+      0,
+      473,
+      48
+    ],
+    "scale": 1.3530655391120507,
+    "rotation": 205,
+    "width": 800,
+    "height": 600,
+    "sha256": "e51169e7e5c6ffc26a725c7dce6d8b1740a34ee840a7a6131c576f1674aa5a3c",
+    "bytes": 13964,
+    "extraction": "embedded-image",
+    "originalPdfPage": 34,
+    "pdfBounds": [
+      111.94921875,
+      167.8364715576172,
+      282.0277099609375,
+      184.8443603515625
+    ]
+  },
+  {
+    "series": "TD05C",
+    "image": "/images/series/td05c-solid-carbide.webp",
+    "sourcePage": "catalogue:solid-carbide-end-mills-drills",
+    "sourceImage": "page-34-object-9041",
+    "sourceTitle": "TD05C TD05C 5D internal coolant solid carbide drills",
+    "sourceSize": [
+      473,
+      48
+    ],
+    "crop": [
+      0,
+      0,
+      473,
+      48
+    ],
+    "scale": 1.3530655391120507,
+    "rotation": 205,
+    "width": 800,
+    "height": 600,
+    "sha256": "e51169e7e5c6ffc26a725c7dce6d8b1740a34ee840a7a6131c576f1674aa5a3c",
+    "bytes": 13964,
+    "extraction": "embedded-image",
+    "originalPdfPage": 34,
+    "pdfBounds": [
+      111.94921875,
+      167.8364715576172,
+      282.0277099609375,
+      184.8443603515625
+    ]
   }
 ]

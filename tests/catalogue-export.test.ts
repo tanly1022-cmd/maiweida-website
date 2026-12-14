@@ -16,7 +16,7 @@ function rangeHtml(range: CatalogueRange, items: CatalogueSeries[]) {
   const cards = items.length > 12 ? renderToStaticMarkup(createElement(CatalogueInsertBrowser, { items }))
     : items.map(item => renderToStaticMarkup(createElement(CatalogueProductCard, { item }))).join("");
   const rows = catalogueRows(items);
-  const comparison = range.id !== "inserts" && rows.length
+  const comparison = range.id !== "inserts" && range.id !== "solid-carbide" && rows.length
     ? `<section id="specifications">${renderToStaticMarkup(createElement(CatalogueSpecifications, { rows, category: range.title }))}</section>` : "";
   return `<script type="application/ld+json">${JSON.stringify(schema)}</script>`
     + (items.length ? `<section id="featured-series">${cards}</section>` : '<section id="range-availability">No models currently listed</section>')

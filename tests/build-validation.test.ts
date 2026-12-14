@@ -14,12 +14,12 @@ function preflight(cwd: string) {
   });
 }
 
-test("build preflight accepts the expanded reviewed inserts and all seven real PDF paths", () => {
-  assert.equal(source.filter(item => item.category === "solid-carbide").length, 0);
+test("build preflight accepts the reviewed end mills, drills and inserts and all seven real PDF paths", () => {
+  assert.equal(source.filter(item => item.category === "solid-carbide").length, 32);
   assert.equal(source.filter(item => item.category === "tool-system").length, 2);
   const result = preflight(project);
   assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /357 featured series, seven PDFs/);
+  assert.match(result.stdout, /389 featured series, seven PDFs/);
 });
 
 test("allowing sparse ranges still rejects missing PDFs and changed or missing reviewed images", async t => {

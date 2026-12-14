@@ -6,13 +6,13 @@ import { catalogueRanges, rangePath } from "@/lib/catalogue";
 import { getCatalogueSeries } from "@/lib/catalogue-data";
 import { pageMetadata } from "@/lib/seo";
 
-export const metadata = pageMetadata("CNC Cutting Tools, Carbide Inserts & Toolholders", "Browse carbide inserts, turning tools, milling cutters, U drills and toolholders. Compare model images and dimensions, or explore the solid carbide catalogue.", "/products/");
+export const metadata = pageMetadata("CNC Cutting Tools, Carbide Inserts & Toolholders", "Browse solid carbide end mills, drills, carbide inserts, milling cutters and toolholders. Compare product images, model options and dimensions with MAIVIDA.", "/products/");
 export default function Products() {
   const ranges = catalogueRanges.map(range => ({ ...range, series: getCatalogueSeries(range.id) }));
   const populated = ranges.filter(range => range.series.length > 0);
   return <>
     <Container><Breadcrumbs items={[{ label: "Products" }]} /></Container>
-    <PageIntro label="Products / Find your tool" title="CNC cutting tools, with model details.">Browse carbide inserts, turning tools, indexable milling cutters, U drills and toolholders. Open a listed product for clear images and dimensions, then select the model you need. The solid carbide range offers catalogue references and selection guidance.</PageIntro>
+    <PageIntro label="Products / Find your tool" title="CNC cutting tools, with model details.">Browse solid carbide end mills and drills, carbide inserts, turning tools, indexable milling cutters and toolholders. Open a product for its image, model options, dimensions and technical drawing, then select the model you need.</PageIntro>
     <section className="border-b border-line py-8"><Container><nav aria-label="Product categories" className="flex flex-wrap gap-3">{ranges.map(range => <Link key={range.id} href={range.series.length ? `#${range.id}` : rangePath(range.id)} className="inline-flex min-h-12 items-center gap-3 border border-line px-4 py-3 text-sm font-semibold">{range.title}<span className="font-mono text-xs text-muted">{range.series.length || "Reference"}</span></Link>)}</nav></Container></section>
     {populated.map(range => <section key={range.id} id={range.id} className="scroll-mt-6 border-b border-line py-12 md:py-16"><Container>
       <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end"><div><Eyebrow>{range.series.length} product series / {range.series.some(item => !item.models.length) ? "model tables online" : `${range.series.reduce((sum, item) => sum + item.models.length, 0)} model options`}</Eyebrow><h2 className="mt-4 text-3xl">{range.heading}</h2></div><Link href={rangePath(range.id)} className="inline-flex min-h-11 items-center gap-3 text-sm font-semibold">View all {range.title.toLowerCase()} <Arrow /></Link></div>

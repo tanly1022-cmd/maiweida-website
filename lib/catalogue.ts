@@ -8,7 +8,7 @@ export const catalogueIndex = {
 export const catalogueRanges = [
   { id: "solid-carbide", number: "01", title: "Solid Carbide", chinese: "立铣刀及钻头", heading: "Solid carbide end mills & drills", pages: 40, contentPages: 40,
     filename: "Maivida_Catalogue_01_EndMills_Drills.pdf", image: "/images/range-covers/solid-carbide-tools-cover.webp",
-    description: "Explore square, ball-nose and corner-radius solid carbide end mills and drills. Review selection guidance and send a catalogue model or drawing to MAIVIDA.",
+    description: "Compare SD, SG and AL solid carbide end mills and SD/TD drills. View product images, choose a model and check dimensions online before enquiring with MAIVIDA.",
     positioning: "Choose a cutting geometry first, then compare the shank, reach and cutting diameter against the same catalogue row." },
   { id: "holemaking", number: "02", title: "Holemaking", chinese: "孔加工刀具", heading: "Holemaking tools", pages: 22, contentPages: 20,
     filename: "Maivida_Catalogue_02_Holemaking.pdf", image: "/images/range-covers/indexable-u-drills-cover.webp",
@@ -45,6 +45,7 @@ export function catalogueEnquiryHref(category: string, model?: string): string {
 
 export type CatalogueModel = {
   model: string; dimensions: string; material: string; grades?: string[];
+  pdfPage?: number; printedPages?: string;
   specifications?: { label: string; value: string }[];
   gradeRecommendations?: { grade: string; recommendation: "main" | "general" | "available" }[];
 };
@@ -57,7 +58,7 @@ export type CatalogueSeries = {
 };
 export type CatalogueRow = CatalogueModel & { series: string; pdfPage?: number; printedPages?: string };
 export function catalogueRows(series: CatalogueSeries[]): CatalogueRow[] {
-  return series.flatMap(item => item.models.map(model => ({ ...model, series: item.code, pdfPage: item.pdfPage, printedPages: item.printedPages })));
+  return series.flatMap(item => item.models.map(model => ({ ...model, series: item.code, pdfPage: model.pdfPage ?? item.pdfPage, printedPages: model.printedPages ?? item.printedPages })));
 }
 export function filterCatalogueRows(rows: CatalogueRow[], query = "", series = "", material = ""): CatalogueRow[] {
   const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);

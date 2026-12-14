@@ -19,12 +19,13 @@ export function CatalogueModelSelector({ series }: { series: CatalogueSeries }) 
     <select id={`${id}-model`} className="input" value={model.model} onChange={event => { setModelCode(event.target.value); setGradeChoice(""); }}>
       {series.models.map(item => <option key={item.model} value={item.model}>{item.model}</option>)}
     </select>
-    {model.grades?.length ? <><label htmlFor={`${id}-grade`} className="field-label mt-5">Grade</label><select id={`${id}-grade`} className="input" value={grade} onChange={event => setGradeChoice(event.target.value)}>{model.grades.map(item => <option key={item} value={item}>{item}</option>)}</select></> : <p className="mt-4 text-sm leading-6 text-muted">Insert / cutting grade: confirm for your application.</p>}
+    {model.grades?.length ? <><label htmlFor={`${id}-grade`} className="field-label mt-5">Grade</label><select id={`${id}-grade`} className="input" value={grade} onChange={event => setGradeChoice(event.target.value)}>{model.grades.map(item => <option key={item} value={item}>{item}</option>)}</select></> : <p className="mt-4 text-sm leading-6 text-muted">{series.category === "solid-carbide" ? "Cutting grade / coating" : "Insert / cutting grade"}: confirm for your application.</p>}
     <div className="mt-6 border-t border-line pt-5" aria-live="polite" aria-atomic="true">
       <p className="break-words text-base font-semibold">{model.model}</p>
       <dl className="mt-4 divide-y divide-line text-sm leading-7">
         {(model.specifications ?? [{ label: "Dimensions", value: model.dimensions }]).map(spec => <div key={spec.label} className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-4 py-2"><dt className="text-muted">{spec.label}</dt><dd className="break-words font-medium">{spec.value}</dd></div>)}
         <div className="py-3"><dt className="text-muted">Workpiece / application</dt><dd>{model.material}</dd></div>
+        {model.pdfPage && <div className="py-3"><dt className="text-muted">Catalogue reference</dt><dd>PDF page {model.pdfPage}{model.printedPages ? ` / printed ${model.printedPages}` : ""}</dd></div>}
         {grade && <div className="flex justify-between gap-4 py-2"><dt className="text-muted">Selected grade</dt><dd className="font-medium">{grade}</dd></div>}
         {recommendation && <div className="flex justify-between gap-4 py-2"><dt className="text-muted">Catalogue recommendation</dt><dd>{recommendationLabels[recommendation]}</dd></div>}
       </dl>

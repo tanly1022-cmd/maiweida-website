@@ -18,9 +18,9 @@ const manifest: ImageSource[] = JSON.parse(readFileSync("tests/fixtures/series-i
 
 test("six catalogue ranges remain, with only reviewed product families individually listed", () => {
   assert.equal(catalogueRanges.length, 6);
-  assert.deepEqual(new Set(series.map(item => item.category)), new Set(["holemaking", "milling", "turning", "tool-system", "inserts"]));
-  assert.equal(series.length, 357);
-  assert.equal(catalogueRows(series).length, 550);
+  assert.deepEqual(new Set(series.map(item => item.category)), new Set(["holemaking", "milling", "turning", "tool-system", "inserts", "solid-carbide"]));
+  assert.equal(series.length, 389);
+  assert.equal(catalogueRows(series).length, 2438);
   assert.equal(new Set(series.map(item => item.code)).size, series.length);
   for (const item of series) {
     assert.ok(existsSync(join("public", item.image)), item.image);
@@ -39,7 +39,7 @@ test("refreshed images use model-based filenames and match their reviewed source
     assert.equal(series.find(row => row.code === item.series)?.image, item.image);
     assert.match(item.image, /^\/images\/series\/[a-z0-9]+(?:-[a-z0-9]+)*\.webp$/);
     assert.doesNotMatch(item.image, /sant|jgcarbide|supplier|item-\d/);
-    assert.match(item.sourcePage, /^(?:https:\/\/www\.(?:hnsant|jgcarbide)\.com\/product\/\d+\.html|https:\/\/en\.hnsant\.com\/.*|catalogue:jinggong-cnc-2025-2026)$/);
+    assert.match(item.sourcePage, /^(?:https:\/\/www\.(?:hnsant|jgcarbide)\.com\/product\/\d+\.html|https:\/\/en\.hnsant\.com\/.*|catalogue:jinggong-cnc-2025-2026|catalogue:solid-carbide-end-mills-drills)$/);
     if (item.sourceImage.startsWith("https://")) assert.equal(new URL(item.sourceImage).protocol, "https:");
     else assert.match(item.sourceImage, /^page-\d+-(?:thumbnail|object-\d+)$/);
     const bytes = readFileSync(join("public", item.image));
@@ -62,7 +62,9 @@ test("reviewed crops preserve source bounds and record honest catalogue-native s
       assert.match(item.sourceImage, /^page-\d+-object-\d+$/);
       assert.ok(item.originalPdfPage && item.pdfBounds?.length === 4);
       assert.ok(item.sourceSize[0] > 0 && item.sourceSize[1] > 0);
-      assert.ok(Math.abs(item.scale - Math.min(470 / (right - left), 420 / (bottom - top))) < 0.00001);
+      const expectedScale = item.sourcePage === "catalogue:solid-carbide-end-mills-drills"
+        ? 640 / (right - left) : Math.min(470 / (right - left), 420 / (bottom - top));
+      assert.ok(Math.abs(item.scale - expectedScale) < 0.00001);
     } else {
       assert.ok(item.scale <= 1, item.series);
       assert.ok(item.sourceSize[0] >= 750, item.series);
@@ -89,14 +91,14 @@ test("catalogue dimensions match the selected AF06 insert size and BT holder con
   assert.equal(fmb.printedPages, "294");
 });
 
-test("unmatched SD models stay unlisted and only exact reviewed insert families are listed", () => {
-  assert.deepEqual(series.filter(item => item.category === "solid-carbide"), []);
-  for (const code of ["SD-4E", "SD-4EL", "SD-4B", "SD-4BL", "SD Drills", "CNMG", "DNMG", "WNMG", "CCMT"])
+test("only exact reviewed tool and insert families are listed", () => {
+  assert.equal(series.filter(item => item.category === "solid-carbide").length, 32);
+  for (const code of ["SD Drills", "CNMG", "DNMG", "WNMG", "CCMT"])
     assert.ok(!series.some(item => item.code === code), code);
   assert.equal(series.filter(item => item.category === "inserts").length, 167);
   assert.equal(catalogueRows(series.filter(item => item.category === "inserts")).length, 514);
   assert.equal(new Set(series.filter(item => item.category === "inserts").map(item => item.subcategory)).size, 7);
-  assert.ok(!series.some(item => item.code.startsWith("SG") || item.models.some(model => model.model.startsWith("SG"))));
+  assert.equal(series.filter(item => item.category === "solid-carbide" && item.code.startsWith("SG-")).length, 9);
 });
 
 test("every listed photograph and model has one explicit approval matching the source manifest", () => {

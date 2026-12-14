@@ -8,7 +8,7 @@ export function checkCatalogueRange(html: string, range: CatalogueRange, selecte
   for (const id of ["range-download", "range-enquiry"])
     assert.ok(html.includes(`id="${id}"`), `${range.id}: missing ${id}`);
 
-  const hasComparison = range.id !== "inserts" && selected.some(item => item.models.length > 0);
+  const hasComparison = range.id !== "inserts" && range.id !== "solid-carbide" && selected.some(item => item.models.length > 0);
   assert.equal(html.includes('id="specifications"'), hasComparison, `${range.id}: comparison table must match verified model rows`);
   if (hasComparison) {
     assert.match(html, /overflow-x-auto/);

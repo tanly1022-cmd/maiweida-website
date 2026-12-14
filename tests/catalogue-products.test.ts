@@ -14,7 +14,7 @@ const series = source as CatalogueSeries[];
 const cnmg = series.find(item => item.code === "CNMG-PM4")!;
 
 test("each approved family has one stable detail URL, not a separate card per size", () => {
-  assert.equal(series.length, 357);
+  assert.equal(series.length, 389);
   assert.equal(new Set(series.map(seriesPath)).size, series.length);
   assert.equal(seriesPath(cnmg), "/products/inserts/cnmg-pm4/");
   assert.equal(seriesSlug("BT-ER"), "bt-er");
