@@ -6,6 +6,7 @@ import { endMillHeading, endMillSummary } from "./end-mill-catalog";
 import { catalogueRanges, rangePath } from "./catalogue";
 import { seriesPath } from "./catalogue-products";
 import type { CatalogueSeries } from "./catalogue";
+import { solidCarbideSummary } from "./solid-carbide-content";
 
 export const STATIC_PAGE_PATHS = ["/", "/products/", ...catalogueRanges.map(range => rangePath(range.id)), CATALOGS_PATH, "/custom/", "/about/", "/industries/", "/contact/"] as const;
 export const DEFAULT_SEO_TITLE = "MAIVIDA | Solid Carbide End Mills & CNC Cutting Tools";
@@ -61,6 +62,8 @@ export function productMetadata(product: Product): Metadata {
 }
 
 export function seriesMetadata(series: CatalogueSeries): Metadata {
+  const summary = solidCarbideSummary(series);
+  if (summary) return pageMetadata(summary.title, summary.description, seriesPath(series), series.image);
   const details = series.models.length
     ? `Compare ${series.models.length} model options and dimensions.`
     : "View model codes and technical tables.";
@@ -71,7 +74,8 @@ export function buildSitemapEntries(_legacyProducts?: Pick<Product, "id">[], rev
   // Only reviewed series get new detail URLs; retired per-model URLs stay retired.
   const paths = new Set<string>(STATIC_PAGE_PATHS);
   for (const item of reviewedSeries) paths.add(seriesPath(item));
-  return [...paths].map(path => ({ url: canonicalUrl(path) }));
+  const images = new Map(reviewedSeries.map(item => [seriesPath(item), absoluteUrl(item.image)]));
+  return [...paths].map(path => ({ url: canonicalUrl(path), ...(images.has(path) ? { images: [images.get(path)!] } : {}) }));
 }
 
 export function googleVerification(value?: string): string | undefined {

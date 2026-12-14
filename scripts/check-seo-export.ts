@@ -26,6 +26,10 @@ const urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match=>match[1]);
 assert.equal(urls.length,expected.size,"Sitemap URL count differs from public page inventory.");
 assert.equal(new Set(urls).size,urls.length,"Sitemap contains duplicate URLs.");
 assert.deepEqual(new Set(urls),new Set(expected.keys()),"Sitemap contains missing or unexpected URLs.");
+for (const item of approvedSeries) {
+  const entry = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].find(match => match[1].includes(`<loc>${canonicalUrl(seriesPath(item))}</loc>`));
+  assert.ok(entry?.[1].includes(`<image:loc>${absoluteUrl(item.image)}</image:loc>`), "Sitemap image missing: " + item.code);
+}
 const robots=read(join(root,"robots.txt"));
 assert.match(robots,/User-Agent: \*/i); assert.match(robots,/Allow: \//);
 assert.doesNotMatch(robots,/Disallow:\s*\//i);
@@ -68,6 +72,13 @@ for(const [url,path] of expected){
     // without inventing structured variants from uncertain raster-table OCR.
     if (detail && (approvedSeries.find(item => seriesPath(item) === path)?.models.length ?? 0) > 0)
       assert.ok(product.hasVariant?.length > 0, "Product variants missing: " + url);
+    const breadcrumb = schemas.find(item => item["@type"] === "BreadcrumbList");
+    assert.ok(breadcrumb?.itemListElement?.length >= 3, "Breadcrumb structured data missing: " + url);
+    if (detail && path.startsWith("/products/solid-carbide/")) {
+      const item = approvedSeries.find(item => seriesPath(item) === path)!;
+      assert.deepEqual(product.variesBy, ["https://schema.org/size"]);
+      assert.deepEqual(product.hasVariant.map((variant: { sku: string; size: string }) => [variant.sku, variant.size]), item.models.map(model => [model.model, model.dimensions]));
+    }
   }
 }
 assert.equal(staticDescriptions.size,STATIC_PAGE_PATHS.length,"Static page descriptions must be distinct.");

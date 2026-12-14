@@ -8,6 +8,7 @@ import type { Product } from "../lib/catalog-core";
 import type { CatalogueSeries } from "../lib/catalogue";
 import { selectApprovedCatalogueSeries } from "../lib/catalogue-image-policy";
 import { seriesPath } from "../lib/catalogue-products";
+import { solidCarbideSummary } from "../lib/solid-carbide-content";
 import source from "../data/catalogue-series.json";
 import approvals from "../data/catalogue-image-approvals.json";
 
@@ -64,10 +65,11 @@ test("reviewed series have distinct searchable snippets without inventing varian
   const descriptions = new Set<string>();
   for (const item of series) {
     const metadata = seriesMetadata(item);
-    assert.equal(metadata.title, item.name);
+    const summary = solidCarbideSummary(item);
+    assert.equal(metadata.title, summary?.title ?? item.name);
     assert.equal(metadata.alternates?.canonical, canonicalUrl(seriesPath(item)));
     assert.equal(metadata.openGraph?.url, metadata.alternates?.canonical);
-    assert.ok(metadata.description!.startsWith(item.name + "."), item.code);
+    assert.ok(metadata.description!.startsWith((summary?.title ?? item.name) + "."), item.code);
     assert.doesNotMatch(metadata.description!, /in stock|certified|guaranteed|manufacturer|USD|\$/i);
     if (item.models.length) assert.ok(metadata.description!.includes(`${item.models.length} model options`), item.code);
     else {

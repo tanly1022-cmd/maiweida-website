@@ -12,6 +12,7 @@ import { getAllCatalogueSeries, getCatalogueSeries } from "@/lib/catalogue-data"
 import { modelEnquiryPath, seriesPath, seriesSchema, seriesSlug } from "@/lib/catalogue-products";
 import { jsonLdString } from "@/lib/catalog-core";
 import { seriesMetadata } from "@/lib/seo";
+import { solidCarbideSummary } from "@/lib/solid-carbide-content";
 import { siteOrigin } from "@/lib/site";
 
 export const dynamicParams = false;
@@ -34,12 +35,14 @@ export async function generateMetadata({ params }: Props) {
 export default async function ProductDetail({ params }: Props) {
   const { range, item } = await lookup(params);
   const solidCarbide = range.id === "solid-carbide";
+  const summary = solidCarbideSummary(item);
   const related = getCatalogueSeries(range.id).filter(other => other.code !== item.code).sort((a, b) => Number(b.subcategory === item.subcategory) - Number(a.subcategory === item.subcategory)).slice(0, 3);
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(seriesSchema(item, siteOrigin)) }} />
     <Container><Breadcrumbs items={[{ label: "Products", href: "/products/" }, { label: range.title, href: rangePath(range.id) }, { label: item.code }]} /></Container>
     <section className="border-b border-line"><Container className="py-8 md:py-12">
       <Eyebrow>{range.title} / {item.code}</Eyebrow><h1 className="mt-4 max-w-4xl text-3xl md:text-4xl">{item.name}</h1><p className="mt-5 max-w-3xl text-base leading-8 text-muted">{item.description}</p>
+      {summary && <p className="mt-3 max-w-3xl text-sm leading-7 text-muted">{summary.facts.join(" / ")}. Check the selected model for its exact dimensions.</p>}
       <div className="mt-8 grid min-w-0 items-start gap-7 lg:grid-cols-[1.15fr_1fr] lg:gap-10">
         <div className="min-w-0"><a href={item.image} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size ${item.code} image`} className="flex aspect-[4/3] items-center justify-center border border-line bg-white p-5 md:p-8"><Image src={item.image} alt={`${item.code} ${item.name} - series reference image`} width={800} height={600} unoptimized loading="lazy" className="h-full w-full object-contain" /></a><p className="mt-4 text-sm leading-6 text-muted">Click the image to enlarge. Same-appearance sizes share one series photograph. Use the model table and technical drawing for exact dimensions.</p></div>
         {item.models.length ? <CatalogueModelSelector series={item} /> : <CatalogueTableEnquiry code={item.code} />}
