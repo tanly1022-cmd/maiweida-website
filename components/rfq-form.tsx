@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { rfqAttachmentHref, rfqFields, rfqModel, validateRfq, type RfqErrors, type RfqField } from "@/lib/rfq";
 import { Arrow } from "./ui";
 import { Icon } from "./icon";
+import { browserEnquirySource } from "@/lib/enquiry-source";
 
 const FORMSPREE_ENDPOINT = process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT?.trim() || "https://formspree.io/f/xjywkpzg";
 const GENERIC_SUBMISSION_ERROR = "We could not send your enquiry. Please try again.";
@@ -42,6 +43,8 @@ export function RfqForm({ initialModel = "" }: { initialModel?: string }) {
     }
 
     for (const field of rfqFields) data.set(field.name, values[field.name]);
+    const source = browserEnquirySource();
+    if (source) data.set("enquiry_source", source);
     setSubmitting(true);
     try {
       const response = await fetch(FORMSPREE_ENDPOINT, {
@@ -98,6 +101,7 @@ export function RfqForm({ initialModel = "" }: { initialModel?: string }) {
         <div className="border-t border-line pt-6">
           <button type="submit" disabled={submitting} className="button button-dark w-full sm:w-auto"><span className="inline-flex items-center gap-2"><Icon name="quote" />{submitting ? "Sending..." : "Send Enquiry"}</span> <Arrow /></button>
           <p className="mt-3 text-xs leading-6 text-muted">We will reply to the email address you provide.</p>
+          <p className="mt-1 text-xs leading-6 text-muted">If available, an AI referral channel is included with your enquiry to help us understand how you found us.</p>
         </div>
       </fieldset>
     </form>

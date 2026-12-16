@@ -10,6 +10,7 @@ import approvals from "../data/catalogue-image-approvals.json";
 import type { CatalogueSeries } from "../lib/catalogue";
 import { selectApprovedCatalogueSeries } from "../lib/catalogue-image-policy";
 import { seriesPath } from "../lib/catalogue-products";
+import { reachablePagePaths } from "../lib/crawl-links";
 
 const root="out";
 assert.ok(existsSync(root),"Run npm run build first.");
@@ -39,10 +40,12 @@ function attr(tag:string,name:string):string|undefined {return tag.match(new Reg
 const descriptions=new Set<string>();
 const snippetPages=new Map<string,string[]>();
 const staticDescriptions=new Set<string>();
+const pageHtml = new Map<string, string>();
 for(const [url,path] of expected){
   const file=join(root,decodeURIComponent(path),"index.html");
   assert.ok(existsSync(file),"Sitemap points at a missing HTML file: "+url);
   const html=read(file), head=html.match(/<head>([\s\S]*?)<\/head>/)?.[1];
+  pageHtml.set(path, html);
   assert.ok(head,"Missing HTML head: "+url);
   const canonical=(head.match(/<link\b[^>]*>/g)??[]).filter(tag=>attr(tag,"rel")==="canonical");
   assert.equal(canonical.length,1,"Expected exactly one canonical: "+url);
@@ -82,6 +85,9 @@ for(const [url,path] of expected){
   }
 }
 assert.equal(staticDescriptions.size,STATIC_PAGE_PATHS.length,"Static page descriptions must be distinct.");
+const reachable = reachablePagePaths(pageHtml, siteOrigin);
+const unlinked = [...expected.values()].filter(path => !reachable.has(path));
+assert.deepEqual(unlinked, [], "Every public page must be reachable from Home through ordinary HTML links.");
 const whatsapp=whatsappContact(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER);
 for(const path of ["/", "/products/", "/contact/"]){
   const html=read(join(root,path,"index.html"));

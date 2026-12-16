@@ -11,6 +11,14 @@ export const solidCarbideGuide = {
     { title: "Dimensions and machine setup", description: "Send cutting diameter, cutting length, shank diameter and overall length. Add required reach, holder details and coolant setup; include flute count when specified." },
     { title: "Grade, coating and quantity", description: "Keep any catalogue grade or coating code with the model. If these are undecided, send the application details, quantity and delivery destination for review." },
   ],
+  questions: [
+    { question: "Which end mill shapes can I compare?", answer: "The listed end mill series include square, ball-nose and corner-radius tools. Start with the feature on your drawing, then compare the cutting diameter, cutting length, reach and corner requirement in the matching model table." },
+    { question: "Which listed end mills are for aluminum?", answer: "AL series model rows are listed for aluminum machining. Open the exact AL series to compare its geometry, flute count and dimensions. Send your aluminum grade, operation and machine setup before confirming a tool." },
+    { question: "How should I compare SD and SG end mills?", answer: "SD and SG are catalogue series references. Compare the exact model rows and drawings; the prefix alone does not establish a coating, hardness limit or cutting speed. Send your workpiece grade and machining conditions for a recommendation." },
+    { question: "Does the product photo show my exact tool size?", answer: "The photo identifies a series. Use the selected model row for cutting diameter, cutting length, shank diameter and overall length, and check the corner radius where listed. A similar photo does not confirm the same specification." },
+    { question: "Where can I check grade, coating and cutting parameters?", answer: "Start with the linked catalogue and the exact model reference. If a grade, coating or cutting parameter is not specified, ask us to confirm it against your workpiece, operation, holder and coolant setup. Unlisted values are not implied by the image or series code." },
+    { question: "Can I enquire without a model number?", answer: "Yes. Describe the feature you need to machine and its dimensions, or email a drawing. Add the workpiece material and quantity if known. We will review the application before confirming a model, price or lead time." },
+  ],
 };
 
 export const toolingApplications = [
